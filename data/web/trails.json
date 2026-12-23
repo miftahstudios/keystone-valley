@@ -1,0 +1,145 @@
+{
+  "_status": "proposed",
+  "_note": "The pacing pass's Sealed Letters: four more steps for each trail of three and three more for each of four, put in just before the last errand so that a letter already opened goes on, and two trails more. Bearings are worked out by the game and maps are drawn by it. What is found at each new step is for the owner to write. The two new names are working ones. Rewards are fixed.",
+  "items": {
+    "pen_case": {"name": "Carved pen case", "short": "Case", "color": [0.5, 0.34, 0.2], "single": true, "kept": true, "display": true, "examine": "A long wooden case for reed pens. A piece to put on show."},
+    "ink_stand": {"name": "Brass ink stand", "short": "Ink", "color": [0.78, 0.6, 0.28], "single": true, "kept": true, "display": true, "examine": "A brass stand with two wells and a rest for a pen. A piece to put on show."}
+  },
+  "steps": {
+    "v1": [
+      {"type":"bearing","from":"survey_fields","at":[66,63.2],"xp":{"Cartography":90},"lines":"letter_v1_3"},
+      {"type":"errand","npc":"aisha","text":"Show what you have found to Aisha, by the library, in Town.","xp":{"Scholarship":90},"lines":"letter_v1_4"},
+      {"type":"map","at":[44.8,12.5],"text":"A sketch, and a cross on it.","xp":{"Cartography":90},"lines":"letter_v1_5"},
+      {"type":"bearing","from":"survey_fields","at":[3.5,62.7],"xp":{"Cartography":90},"lines":"letter_v1_6"}
+    ],
+    "v2": [
+      {"type":"bearing","from":"survey_fields","at":[38.8,39.2],"xp":{"Cartography":90},"lines":"letter_v2_3"},
+      {"type":"errand","npc":"abu_omar","text":"Show what you have found to Abu Omar, at his garden in the fields.","xp":{"Scholarship":90},"lines":"letter_v2_4"},
+      {"type":"map","at":[69.8,19.9],"text":"A sketch, and a cross on it.","xp":{"Cartography":90},"lines":"letter_v2_5"},
+      {"type":"bearing","from":"survey_fields","at":[68.5,38.1],"xp":{"Cartography":90},"lines":"letter_v2_6"}
+    ],
+    "p1": [
+      {"type":"bearing","from":"survey_port","at":[77,-10.5],"xp":{"Cartography":160},"lines":"letter_p1_3"},
+      {"type":"errand","npc":"omar","text":"Show what you have found to Omar, at his shop, in Town.","xp":{"Scholarship":160},"lines":"letter_p1_4"},
+      {"type":"map","at":[33.2,2.2],"text":"A sketch, and a cross on it.","xp":{"Cartography":160},"lines":"letter_p1_5"},
+      {"type":"bearing","from":"survey_port","at":[98.7,-10.5],"xp":{"Cartography":160},"lines":"letter_p1_6"}
+    ],
+    "p2": [
+      {"type":"bearing","from":"survey_port","at":[84.4,22.1],"xp":{"Cartography":160},"lines":"letter_p2_3"},
+      {"type":"errand","npc":"nura","text":"Show what you have found to Nura, at the Port.","xp":{"Scholarship":160},"lines":"letter_p2_4"},
+      {"type":"map","at":[26.8,11.9],"text":"A sketch, and a cross on it.","xp":{"Cartography":160},"lines":"letter_p2_5"},
+      {"type":"bearing","from":"survey_port","at":[78.4,10.2],"xp":{"Cartography":160},"lines":"letter_p2_6"}
+    ],
+    "m1": [
+      {"type":"bearing","from":"survey_pass_w","at":[26.6,-28.8],"xp":{"Cartography":250},"lines":"letter_m1_3"},
+      {"type":"errand","npc":"bilal","text":"Show what you have found to Bilal, at the workshop, in Town.","xp":{"Scholarship":250},"lines":"letter_m1_4"},
+      {"type":"map","at":[44.6,-14.7],"text":"A sketch, and a cross on it.","xp":{"Cartography":250},"lines":"letter_m1_5"},
+      {"type":"bearing","from":"survey_pass_e","at":[64,-27.2],"xp":{"Cartography":250},"lines":"letter_m1_6"}
+    ],
+    "m2": [
+      {"type":"bearing","from":"survey_pass_w","at":[26.3,-60.6],"xp":{"Cartography":250},"lines":"letter_m2_3"},
+      {"type":"errand","npc":"umm_layla","text":"Show what you have found to Umm Layla, by her house, in Town.","xp":{"Scholarship":250},"lines":"letter_m2_4"},
+      {"type":"map","at":[27,-8.8],"text":"A sketch, and a cross on it.","xp":{"Cartography":250},"lines":"letter_m2_5"},
+      {"type":"bearing","from":"survey_pass_e","at":[42.3,-56.5],"xp":{"Cartography":250},"lines":"letter_m2_6"}
+    ],
+    "o1": [
+      {"type":"errand","npc":"fadi","text":"Show what you have found to Fadi, at the Port market.","xp":{"Scholarship":360},"lines":"letter_o1_4"},
+      {"type":"bearing","from":"survey_oasis_e","at":[98.1,47.1],"xp":{"Cartography":360},"lines":"letter_o1_5"},
+      {"type":"map","at":[26.9,46],"text":"A sketch, and a cross on it.","xp":{"Cartography":360},"lines":"letter_o1_6"}
+    ],
+    "o2": [
+      {"type":"bearing","from":"survey_oasis_e","at":[99.3,34.5],"xp":{"Cartography":360},"lines":"letter_o2_3"},
+      {"type":"errand","npc":"khadijah","text":"Show what you have found to Khadijah, in the Town square.","xp":{"Scholarship":360},"lines":"letter_o2_4"},
+      {"type":"map","at":[46.2,45],"text":"A sketch, and a cross on it.","xp":{"Cartography":360},"lines":"letter_o2_5"},
+      {"type":"bearing","from":"survey_oasis_e","at":[118.6,43.9],"xp":{"Cartography":360},"lines":"letter_o2_6"}
+    ],
+    "f1": [
+      {"type":"errand","npc":"sakina","text":"Show what you have found to Sakina, at her wheel, in Town.","xp":{"Scholarship":500},"lines":"letter_f1_4"},
+      {"type":"bearing","from":"survey_forest_e","at":[5.1,-37.5],"xp":{"Cartography":500},"lines":"letter_f1_5"},
+      {"type":"map","at":[-22.4,-5.2],"text":"A sketch, and a cross on it.","xp":{"Cartography":500},"lines":"letter_f1_6"}
+    ],
+    "f2": [
+      {"type":"errand","npc":"abu_khalid","text":"Show what you have found to Abu Khalid, in the fields.","xp":{"Scholarship":500},"lines":"letter_f2_4"},
+      {"type":"bearing","from":"survey_forest_e","at":[1.8,-62.8],"xp":{"Cartography":500},"lines":"letter_f2_5"},
+      {"type":"map","at":[-17.8,-15.8],"text":"A sketch, and a cross on it.","xp":{"Cartography":500},"lines":"letter_f2_6"}
+    ]
+  },
+  "list": [
+    {"id": "v3", "name": "The Eleventh Letter", "tier": "valley", "reward": "pen_case", "steps": [
+      {"type":"bearing","from":"survey_fields","at":[-22.3,68.8],"xp":{"Cartography":90},"lines":"letter_v3_1"},
+      {"type":"map","at":[17.7,38.7],"text":"A sketch, and a cross on it.","xp":{"Cartography":90},"lines":"letter_v3_2"},
+      {"type":"errand","npc":"bilal","text":"Show what you have found to Bilal, at the workshop, in Town.","xp":{"Scholarship":90},"lines":"letter_v3_3"},
+      {"type":"bearing","from":"survey_fields","at":[-19.7,36.7],"xp":{"Cartography":90},"lines":"letter_v3_4"},
+      {"type":"map","at":[45.1,20.5],"text":"A sketch, and a cross on it.","xp":{"Cartography":90},"lines":"letter_v3_5"},
+      {"type":"bearing","from":"survey_fields","at":[40.1,50.5],"xp":{"Cartography":90},"lines":"letter_v3_6"},
+      {"type":"errand","npc":"umm_layla","text":"Take what you found to Umm Layla, by her house, in Town. It belongs with them.","xp":{"Scholarship":90},"recover":true,"lines":"letter_v3_7"}
+    ]},
+    {"id": "o3", "name": "The Twelfth Letter", "tier": "oasis", "reward": "ink_stand", "steps": [
+      {"type":"map","at":[35.8,32.5],"text":"A sketch, and a cross on it.","xp":{"Cartography":360},"lines":"letter_o3_1"},
+      {"type":"bearing","from":"survey_oasis_e","at":[91,31.1],"xp":{"Cartography":360},"lines":"letter_o3_2"},
+      {"type":"errand","npc":"idris","text":"Show what you have found to Idris, by the survey posts, in Town.","xp":{"Scholarship":360},"lines":"letter_o3_3"},
+      {"type":"map","at":[82.6,32.5],"text":"A sketch, and a cross on it.","xp":{"Cartography":360},"lines":"letter_o3_4"},
+      {"type":"bearing","from":"survey_oasis_w","at":[89.8,61.9],"xp":{"Cartography":360},"lines":"letter_o3_5"},
+      {"type":"bearing","from":"survey_oasis_e","at":[103.5,27.9],"xp":{"Cartography":360},"lines":"letter_o3_6"},
+      {"type":"errand","npc":"fatimah","text":"Take what you found to Fatimah, in Town. It belongs with them.","xp":{"Scholarship":360},"recover":true,"lines":"letter_o3_7"}
+    ]}
+  ],
+  "recall": {"v3": [["grain_kept", "recall_v3_1"], ["grain_shared", "recall_v3_2"]], "o3": [["well_first", "recall_o3_1"], ["road_first", "recall_o3_2"]]},
+  "lines": {
+    "recall_v3_1": [["Keystone Valley","[PLACEHOLDER: one remembered line at the end of the letter, for a player who kept the grain for the bad years. The owner has not written it yet.]"]],
+    "recall_v3_2": [["Keystone Valley","[PLACEHOLDER: one remembered line at the end of the letter, for a player who shared the grain out. The owner has not written it yet.]"]],
+    "recall_o3_1": [["Keystone Valley","[PLACEHOLDER: one remembered line at the end of the letter, for a player who had the well mended first. The owner has not written it yet.]"]],
+    "recall_o3_2": [["Keystone Valley","[PLACEHOLDER: one remembered line at the end of the letter, for a player who had the road mended first. The owner has not written it yet.]"]],
+    "letter_v1_3": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v1_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v1_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v1_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v2_3": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v2_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v2_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v2_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_p1_3": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_p1_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_p1_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_p1_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_p2_3": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_p2_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_p2_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_p2_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_m1_3": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_m1_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_m1_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_m1_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_m2_3": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_m2_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_m2_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_m2_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o1_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o1_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o1_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o2_3": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o2_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o2_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o2_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_f1_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_f1_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_f1_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_f2_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_f2_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_f2_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v3_1": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v3_2": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v3_3": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v3_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v3_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v3_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_v3_7": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o3_1": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o3_2": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o3_3": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o3_4": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o3_5": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o3_6": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]],
+    "letter_o3_7": [["Keystone Valley","[PLACEHOLDER: what is found at this step of the letter, and how it points to the next. The owner has not written it yet.]"]]
+  }
+}

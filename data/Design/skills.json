@@ -1,0 +1,26 @@
+{
+  "_status": "proposed",
+  "_note": "What each skill is for, in the Skills tab (playtest pass, I). Carpentry makes, Construction builds: the split is the owner's. components = what Carpentry makes for building; every build and repair takes at least one of them.",
+  "components": ["planks", "beam", "frame", "old_oak_beam"],
+  "skills": {
+    "Woodcutting": "Fell trees for logs. Harder timber asks for a better hatchet.",
+    "Carpentry": "Carpentry makes. At the workbench, logs become planks, beams and frames, and those become furniture, boats and bridges.",
+    "Mining": "Break stone, clay and ore out of the ground. Harder rock asks for a better pickaxe.",
+    "Smithing": "Smelt ore into bars, and forge the bars into tools and fittings.",
+    "Fishing": "Catch fish, from the pond to deep water.",
+    "Cooking": "Turn fish, wheat and meat into food that restores Resolve, at the bakery or in your own kitchen.",
+    "Farming": "Grow and gather what the fields give: wheat, flax and more.",
+    "Animal Care": "Look after animals. A steady hand earns wool and milk.",
+    "Herbalism": "Gather herbs, and brew the tea that raises your Resolve.",
+    "Crafting": "Shape clay into pots, bind books, and cut stones.",
+    "Weaving": "Weave flax and wool into cloth at the loom, and cloth into rugs and sails.",
+    "Construction": "Construction builds. It raises and repairs what stands in the world: the masjid, fences, your kitchen, the roads. It uses up what Carpentry makes.",
+    "Hunting": "Take game for the table, once you have learned the lesson that goes with it.",
+    "Trading": "Buy and sell well, and see goods safely down the road.",
+    "Cartography": "Map the land as you walk it.",
+    "Scholarship": "Read, learn, and bring old knowledge back into use.",
+    "Attack": "Land a steady blow when you defend yourself. Nobody is ever killed.",
+    "Strength": "Make a held blow count, so a raider gives up sooner.",
+    "Defence": "Stand firm: lose less Resolve, and wear better armour."
+  }
+}

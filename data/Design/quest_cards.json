@@ -1,0 +1,79 @@
+{
+  "_note": "The one source for a quest's card, what is taken, what is given and granted, and the Quest Completed popup (playtest pass, C3 and B1). Nothing else restates these numbers. Coins, XP and Quest Points are Godot's, unchanged. order = the tutorial chain (owner's ruling, 12 Dec 2026); after = quests that must be done first. needs = the items the giver asks for; takes = they are handed over (false: shown, and kept). given = items handed to the player on the way, by whom. along = XP earned before the end. levels are advice only: nobody is refused. teaches = stations that open once the quest is accepted. opens = skills that open once it is accepted (owner, 20 Dec 2026: no system before the quest that introduces it); a save that already has XP in the skill keeps it open. A quest of the new design that Godot does not have gives its own name, giver_name, desc and reward; its numbers are proposed.",
+  "_status": "proposed: levels, the 5 planks and 3 stone of Beams and Nails (was 5 logs and 3 stone), the keys given at the start of New Keys, the starter tools",
+  "order": ["new_keys", "beams_nails", "first_catch", "full_table", "first_harvest"],
+  "student_bonus": { "Scholarship": 25 },
+  "quests": {
+    "new_keys": {
+      "giver": "yusuf",
+      "place": "by the masjid",
+      "after": [],
+      "line": "Collect your tools from Bilal, gather a log and a stone, and bring word back to Imam Yusuf.",
+      "levels": {},
+      "needs": { "logs": 1, "stone": 1 },
+      "takes": false,
+      "given": { "yusuf": { "masjid_key": 1, "house_key": 1 }, "bilal": { "starter_axe": 1, "starter_pickaxe": 1 } },
+      "rewards": { "coins": 50, "qp": 1 }
+    },
+    "beams_nails": {
+      "giver": "bilal",
+      "place": "at his workbench in Town",
+      "after": ["new_keys"],
+      "line": "The masjid courtyard fence is falling down. Bring Bilal planks and stone, then set the rails yourself.",
+      "levels": { "Woodcutting": 1, "Carpentry": 1 },
+      "tools": ["axe", "pickaxe"],
+      "teaches": ["workbench", "board_work"],
+      "needs": { "planks": 5, "stone": 3 },
+      "takes": true,
+      "given": {},
+      "along": { "xp": { "Construction": 25 }, "for": "for setting the rails" },
+      "rewards": { "coins": 150, "qp": 1, "xp": { "Woodcutting": 40, "Mining": 40 } }
+    },
+    "full_table": {
+      "giver": "hassan",
+      "place": "by the market in Town",
+      "after": ["first_catch"],
+      "opens": ["Cooking"],
+      "line": "Hassan is cooking for the whole town tonight and needs fish and bread on the table.",
+      "levels": { "Fishing": 1, "Cooking": 1 },
+      "needs": { "cooked_fish": 3, "bread": 2 },
+      "takes": true,
+      "given": { "khadijah": { "bread": 2 } },
+      "rewards": { "coins": 120, "qp": 1, "xp": { "Cooking": 50, "Fishing": 30 } }
+    },
+    "first_catch": {
+      "_note": "Owner's rulings of 20 Dec 2026: the Valley quest that teaches fishing, given after Beams and Nails and before A Full Table (which needs trout you catch yourself), at level 1; it opens fishing (opens Fishing). The Harbour's Table stays the later Port quest. A new quest, not in Godot's quests.json. Its coins, Quest Point and XP are proposed [P].",
+      "name": "First Catch",
+      "giver_name": "Salim",
+      "desc": "Salim fishes the pond by the masjid. Catch two trout and show him, and you will know how.",
+      "reward": "40 coins · Fishing +30 XP · 1 Quest Point",
+      "giver": "salim",
+      "place": "at the pond by the masjid",
+      "after": ["beams_nails"],
+      "line": "Salim fishes the pond by the masjid. Catch two trout and show him, and you will know how.",
+      "levels": { "Fishing": 1 },
+      "opens": ["Fishing"],
+      "needs": { "raw_fish": 2 },
+      "takes": false,
+      "given": {},
+      "rewards": { "coins": 40, "qp": 1, "xp": { "Fishing": 30 } }
+    },
+    "first_harvest": {
+      "_note": "Owner's rulings of 20 Dec 2026: the Valley quest that teaches farming, given after A Full Table, at level 1; it opens the wheat plots (opens Farming). A new quest, so it is not in Godot's quests.json: name, giver_name, desc and reward are given here. Its coins, Quest Point and XP are proposed [P].",
+      "name": "First Harvest",
+      "giver_name": "Abu Khalid",
+      "desc": "Abu Khalid's wheat plots have stood bare too long. Plant some, and bring in the first harvest with him.",
+      "reward": "60 coins · Farming +40 XP · 1 Quest Point",
+      "giver": "abu_khalid",
+      "place": "at his fields, south of the masjid",
+      "after": ["full_table"],
+      "line": "Abu Khalid's wheat plots have stood bare too long. Plant some and bring in the first harvest.",
+      "levels": { "Farming": 1 },
+      "opens": ["Farming"],
+      "needs": { "wheat": 2 },
+      "takes": false,
+      "given": {},
+      "rewards": { "coins": 60, "qp": 1, "xp": { "Farming": 40 } }
+    }
+  }
+}

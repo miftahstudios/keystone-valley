@@ -1,0 +1,106 @@
+{
+  "_note": "Owner-approved 10 Dec 2026 (Docs/COMBAT-PROPOSALS.md B2-B4). Drops: one roll per successful gather on top of the normal yield, checked in order; chance = 1 / one_in. XP bands: node XP x band, then the class +10%, rounded; the band uses the level before the action. Levels 1-30 are exactly Godot.",
+  "nodes": {
+    "silver_rock": {
+      "skill": "Mining",
+      "item": "silver_ore",
+      "xp": 65,
+      "req": 30,
+      "charges": 2,
+      "respawn": 32.0,
+      "verb": "Mine",
+      "_note": "Mountain Pass (Stage 3)."
+    }
+  },
+  "drops": {
+    "rock": [
+      [
+        "gem",
+        300
+      ]
+    ],
+    "copper_rock": [
+      [
+        "gem",
+        200
+      ],
+      [
+        "turquoise",
+        250
+      ]
+    ],
+    "iron_rock": [
+      [
+        "gem",
+        150
+      ],
+      [
+        "onyx",
+        200
+      ],
+      [
+        "agate",
+        200
+      ]
+    ],
+    "silver_rock": [
+      [
+        "turquoise",
+        80
+      ],
+      [
+        "onyx",
+        80
+      ],
+      [
+        "agate",
+        80
+      ],
+      [
+        "gem",
+        120
+      ]
+    ],
+    "gold_rock": [
+      [
+        "gem",
+        60
+      ]
+    ],
+    "tree": [
+      [
+        "birds_nest",
+        250
+      ]
+    ],
+    "old_oak": [
+      [
+        "birds_nest",
+        120
+      ]
+    ]
+  },
+  "xp_bands": {
+    "skills": [
+      "Woodcutting",
+      "Mining",
+      "Fishing",
+      "Farming",
+      "Herbalism"
+    ],
+    "bands": [
+      {
+        "min_level": 31,
+        "start": 1.0,
+        "per_level": 0.02,
+        "from": 30
+      },
+      {
+        "min_level": 61,
+        "start": 1.6,
+        "per_level": 0.035,
+        "from": 60
+      }
+    ]
+  }
+}

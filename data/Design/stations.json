@@ -1,0 +1,44 @@
+{
+  "_status": "proposed",
+  "_note": "More work for stations, on top of Godot's table (../stations.json, frozen). 'at' = the station it is done at: it shows there as one more action. 'also' = what else one takes; 'once' = made one at a time (furniture, home.json). 'stage' = shut until that stage of the masjid's restoration is done (masjid_stages.json). Beam and frame are the Carpentry components that buildings need (owner's brief, E and I). The book table binds books as Godot's binding table does (../recipes_craft.json: 2 cloth, 40 Crafting XP).",
+  "workbench_beam": {
+    "at": "workbench", "in": "planks", "in_n": 3, "out": "beam", "skill": "Carpentry", "xp": 30, "interval": 1.2,
+    "verb": "Shape", "menu": "Shape beams", "need": "A beam takes 3 planks. Saw logs here first."
+  },
+  "workbench_frame": {
+    "at": "workbench", "in": "planks", "in_n": 2, "out": "frame", "skill": "Carpentry", "xp": 20, "interval": 1.0,
+    "verb": "Join", "menu": "Join frames", "need": "A frame takes 2 planks. Saw logs here first."
+  },
+  "workbench_stool": {
+    "at": "workbench", "once": true, "in": "planks", "in_n": 2, "out": "wood_stool", "skill": "Carpentry", "level": 1, "xp": 20, "interval": 1.2,
+    "verb": "Make", "menu": "Make a stool"
+  },
+  "workbench_table": {
+    "at": "workbench", "once": true, "in": "planks", "in_n": 4, "also": { "frame": 1 }, "out": "wood_table", "skill": "Carpentry", "level": 2, "xp": 60, "interval": 1.6,
+    "verb": "Make", "menu": "Make a table"
+  },
+  "workbench_shelves": {
+    "at": "workbench", "once": true, "in": "planks", "in_n": 5, "also": { "frame": 1 }, "out": "wood_shelves", "skill": "Carpentry", "level": 3, "xp": 70, "interval": 1.6,
+    "verb": "Make", "menu": "Make shelves"
+  },
+  "workbench_dresser": {
+    "at": "workbench", "once": true, "in": "planks", "in_n": 4, "also": { "frame": 2, "clay_pot": 1 }, "out": "kitchen_dresser", "skill": "Carpentry", "level": 4, "xp": 80, "interval": 1.8,
+    "verb": "Make", "menu": "Make a kitchen dresser"
+  },
+  "workbench_bed": {
+    "at": "workbench", "once": true, "in": "beam", "in_n": 2, "also": { "frame": 2, "cloth": 2 }, "out": "wood_bed", "skill": "Carpentry", "level": 5, "xp": 120, "interval": 2.0,
+    "verb": "Make", "menu": "Make a bed"
+  },
+  "loom_rug": {
+    "at": "loom", "once": true, "in": "cloth", "in_n": 4, "out": "woven_rug", "skill": "Weaving", "level": 3, "xp": 80, "interval": 1.8,
+    "verb": "Weave", "menu": "Weave a rug"
+  },
+  "kitchen_meal": {
+    "at": "home_kitchen", "in": "cooked_fish", "in_n": 1, "also": { "bread": 1 }, "out": "road_meal", "skill": "Cooking", "level": 1, "xp": 25, "interval": 1.0,
+    "verb": "Pack", "menu": "Pack a road meal"
+  },
+  "book_table": {
+    "at": "book_table", "stage": 3, "in": "cloth", "in_n": 2, "out": "bound_book", "skill": "Crafting", "xp": 40, "interval": 1.0,
+    "verb": "Bind", "menu": "Bind a book", "need": "Binding a book takes 2 cloth. The loom in Town weaves it."
+  }
+}

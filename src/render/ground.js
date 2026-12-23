@@ -1,0 +1,37 @@
+// The ground: painted once per 12-metre tile at the present zoom, then reused.
+import { C, KZ, css, hex, lift, mix, mul, rng } from './pen.js'; import { pathDist } from '../core/world.js';
+export const TILE = 12; const G = { masjid: '#93a55f', town: '#9aa163', fields: '#a3a65c', port: '#b7b183', pass: '#a19a88', forest: '#64794a', oasis: '#dcc08c' };
+export class Ground {
+  constructor(world) { this.w = world; this.tiles = new Map(); this.key = ''; }
+  tile(i, j, k, state) {
+    const all = k + '|' + state; if (all !== this.key) { this.tiles.clear(); this.key = all; } const id = i * 1000 + j; let t = this.tiles.get(id); if (t) { this.tiles.delete(id); this.tiles.set(id, t); return t; }
+    t = this.paint(i, j, k, state); this.tiles.set(id, t); this.painted = 1; if (this.tiles.size > (this.keep || 90)) this.tiles.delete(this.tiles.keys().next().value); return t;
+  }
+  /** Paint one tile just out of sight, on a frame that had none to paint, so walking never waits for the ground. */
+  ahead(i0, j0, i1, j1, k, state) {
+    const n = (i1 - i0 + 3) * (j1 - j0 + 3); this.keep = Math.max(60, Math.ceil(n * 1.3)); if (this.painted) { this.painted = 0; return; }
+    for (let j = j0 - 1; j <= j1 + 1; j++) for (let i = i0 - 1; i <= i1 + 1; i++) if (!this.tiles.has(i * 1000 + j)) { this.tile(i, j, k, state); this.painted = 0; return; }
+  }
+  paint(i, j, k, state) {
+    const cv = document.createElement('canvas'), x0 = i * TILE, z0 = j * TILE; cv.width = Math.ceil(TILE * k) + 1; cv.height = Math.ceil(TILE * k * KZ) + 1; const c = cv.getContext('2d'); c.setTransform(k, 0, 0, k * KZ, -x0 * k, -z0 * k * KZ); c.lineCap = c.lineJoin = 'round';
+    const R = this.w.R, W = this.w, see = (a, b, r) => a + r > x0 && a - r < x0 + TILE && b + r > z0 && b - r < z0 + TILE, rect = (r, f) => { c.fillStyle = f; c.fillRect(r[0], r[1], r[2] - r[0], r[3] - r[1]); }, oval = (x, z, a, b, f, rot = 0) => { c.fillStyle = f; c.beginPath(); c.ellipse(x, z, a, b, rot, 0, 7); c.fill(); };
+    rect([x0 - 1, z0 - 1, x0 + 13, z0 + 13], '#51643f'); for (const [id, r] of Object.entries(R.regions)) rect([r.rect[0] === -24 ? -99 : r.rect[0], r.rect[1] === -72 ? -99 : r.rect[1], r.rect[2] === 120 ? 199 : r.rect[2], r.rect[3] === 72 ? 199 : r.rect[3]], G[id]);
+    // seams: patches of one ground straying into the next
+    const seam = rng(99); for (let n = 0; n < 420; n++) { const v = seam() < .5, a = -24 + seam() * 144, line = v ? [24, 72][seam() * 2 | 0] : [-24, 24][seam() * 2 | 0], off = (seam() - .5) * 2.4, p = v ? [line + off, a - 48] : [a, line + off], q = v ? [line - Math.sign(off) * 1.5, a - 48] : [a, line - Math.sign(off) * 1.5], s = .5 + seam() * 1.1; if (!see(p[0], p[1], 2)) continue; const id = W.regionAt(q[0], q[1]); if (id) oval(p[0], p[1], s, s * .7, G[id]); }
+    const r = rng((i + 60) * 977 + (j + 60) * 131 + 5); // mottling and blades
+    for (let a = -1; a < 2; a++) for (let b = -1; b < 2; b++) { const r = rng((i + a + 60) * 977 + (j + b + 60) * 131 + 9); for (let n = 0; n < 60; n++) { const x = x0 + (a + r()) * TILE, z = z0 + (b + r()) * TILE; oval(x, z, .5 + r() * 1.7, .4 + r() * 1.1, r() < .5 ? 'rgba(255,240,170,.055)' : 'rgba(30,45,25,.055)', r() * 3); } }
+    for (let n = 0; n < 230; n++) { const x = x0 + r() * TILE, z = z0 + r() * TILE, id = W.regionAt(x, z), green = id !== 'pass' && id !== 'oasis' && id !== 'port'; c.lineWidth = .035; if (green) { c.strokeStyle = r() < .5 ? 'rgba(52,72,34,.42)' : 'rgba(215,218,140,.4)'; c.beginPath(); for (const d of [-.07, 0, .07]) { c.moveTo(x + d, z); c.lineTo(x + d * 2.1, z - .2 - r() * .12); } c.stroke(); if (r() < .05) oval(x, z - .2, .07, .08, ['#f3ead2', '#dfae5a', '#c7809a'][r() * 3 | 0]); } else if (n % 3 === 0) { if (id === 'oasis') { c.strokeStyle = 'rgba(150,115,65,.3)'; c.beginPath(); c.moveTo(x - .5, z); c.quadraticCurveTo(x, z - .16, x + .5, z); c.stroke(); } else oval(x, z, .06 + r() * .12, .05 + r() * .07, r() < .5 ? 'rgba(70,64,55,.32)' : 'rgba(245,238,220,.35)'); } }
+    const stroke = (p, w, f) => { c.strokeStyle = f; c.lineWidth = w; c.beginPath(); p.forEach(([a, b], n) => n ? c.lineTo(a, b) : c.moveTo(a, b)); c.stroke(); };
+    // sea and shore
+    const sea = R.sea; if (x0 + TILE > sea[0] - 6) { const edge = (n, o) => { c.beginPath(); c.moveTo(200, sea[1] - 1.5 - o); for (let z = sea[1] - 1.5 - o; z <= sea[3] + o * .3; z += 1) c.lineTo(sea[0] - o + Math.sin(z * .7) * .35 + Math.sin(z * .23 + 1) * .4, z); c.lineTo(200, sea[3] + o * .3); c.closePath(); c.fillStyle = n; c.fill(); }; edge('#e2cf9d', 4); edge('#cdb887', .9); edge('#7fb3ae', .35); edge('#4d8c97', -.7); edge('#3d7787', -4.5); }
+    for (const s of W.streams) { stroke(s, R.stream_width + 1, '#7f7a50'); stroke(s, R.stream_width + .3, '#b3a878'); } for (const s of W.streams) { stroke(s, R.stream_width, '#4d8c97'); stroke(s, R.stream_width * .5, 'rgba(48,104,122,.6)'); }
+    const P = R.pond; oval(P.pos[0], P.pos[1], P.r + .55, P.r + .55, '#7f7a50'); oval(P.pos[0], P.pos[1], P.r + .15, P.r + .15, '#b3a878'); oval(P.pos[0], P.pos[1], P.r, P.r, '#4d8c97'); oval(P.pos[0] + .2, P.pos[1] + .3, P.r * .68, P.r * .66, 'rgba(48,104,122,.7)');
+    const path = { masjid: '#c9ad7c', forest: '#8d7a55', pass: '#b9ad97', oasis: '#ecd6a4' }; for (const q of W.roads) stroke(q.p, q.w + .5, 'rgba(92,74,46,.35)'); for (const q of W.roads) stroke(q.p, q.w, '#cdb07c'); for (const q of W.roads) { stroke(q.p, q.w * .55, 'rgba(240,220,170,.45)'); }
+    for (const q of W.roads) q.p.forEach(([a, b], n) => { if (see(a, b, 2)) { const m = rng(n * 77 + 13); for (let d = 0; d < 2; d++) oval(a + (m() - .5) * q.w, b + (m() - .5) * q.w, .05 + m() * .1, .04 + m() * .06, m() < .5 ? 'rgba(110,86,52,.45)' : 'rgba(255,246,214,.5)'); } });
+    const pave = (q, a, b, sz = .8) => { if (q[2] < x0 || q[0] > x0 + TILE || q[3] < z0 || q[1] > z0 + TILE) return; rect([q[0] - .15, q[1] - .15, q[2] + .15, q[3] + .15], b); let n = 0; for (let z = q[1]; z < q[3] - .05; z += sz, n++) for (let x = q[0] - (n % 2) * sz * .5; x < q[2]; x += sz) { const h = Math.abs(Math.sin(x * 12.9 + z * 78.2) * 43758) % 1, l = Math.max(q[0], x + .03), e = Math.min(q[2], x + sz - .03); if (e > l) { c.fillStyle = css(mix(hex(a), h < .5 ? [.45, .36, .25] : [1, .97, .87], Math.abs(h - .5) * .35)); c.fillRect(l, z + .03, e - l, Math.min(sz, q[3] - z) - .06); } } };
+    pave([-6.2, -9.7, 7.6, -3.4], '#d8c69b', '#a38d64'); pave(R.square, '#d3be92', '#a08a62', .95); pave([105.6, 52.6, 118.9, 65.6], '#dcc79c', '#ab9268', .95); pave([57.6, 8.3, 62, 9.6], '#cbb68c', '#9c865f', .6); pave([53.6, -52.8, 59.6, -47.6], '#a59c8c', '#7d7567', .7);
+    for (const b of W.bridges) if (see(b.x, b.z, 6)) { c.save(); c.translate(b.x, b.z); c.rotate(Math.atan2(b.dz, b.dx)); const l = b.len / 2, w = b.w / 2; rect([-l - .1, -w - .12, l + .1, w + .2], 'rgba(40,30,20,.35)'); for (let x = -l; x < l; x += .34) rect([x, -w, x + .3, w], css(mix(C.pale, C.wood, Math.abs(Math.sin(x * 9))))); for (const s of [-w, w - .14]) rect([-l, s, l, s + .14], css(C.dark)); c.restore(); }
+    for (const d of R.docks) { rect([d[0] + .1, d[1] + .25, d[2] + .15, d[3] + .35], 'rgba(20,40,50,.35)'); for (let x = d[0]; x < d[2]; x += .36) rect([x, d[1], x + .31, d[3]], css(mix(C.pale, C.wood, Math.abs(Math.sin(x * 7))))); for (let x = d[0] + .3; x < d[2]; x += 1.8) for (const z of [d[1], d[3]]) oval(x, z, .13, .13, css(C.dark)); }
+    if (+state >= 5) pave([-16.2, 5.2, -9.9, 11], '#d9c9a4', '#a8946c', .7); return cv;
+  }
+}

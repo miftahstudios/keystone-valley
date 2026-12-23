@@ -1,0 +1,10 @@
+{
+  "_note": "Godot's wheat plots (main.gd _build_fields_zone, _add_plot, _farm_plot), the Farming trainer, built in the Valley (owner's ruling of 20 Dec 2026, item 2). Positions are Godot metres: the eight plots of Abu Khalid's farm in the fields south of the masjid, two rows of four, and the scarecrow. Every number is Godot's: planting costs 1 Resolve and gives 10 Farming XP; the wheat ripens in GROW_TIME (tuning.json, 45 seconds of play); harvesting gives 2 wheat and 30 Farming XP. The plots open with First Harvest, the Valley quest that teaches farming (quest_cards.json: opens Farming); a save that already has Farming XP keeps them open. Saved under Godot's own key, plots: id -> [state, seconds left].",
+  "plots": {
+    "plot_1": [1.5, 0, 42.0], "plot_2": [5.0, 0, 42.0], "plot_3": [8.5, 0, 42.0], "plot_4": [12.0, 0, 42.0],
+    "plot_5": [1.5, 0, 46.5], "plot_6": [5.0, 0, 46.5], "plot_7": [8.5, 0, 46.5], "plot_8": [12.0, 0, 46.5]
+  },
+  "scarecrow": [6.7, 0, 44.2],
+  "plant": { "resolve": 1, "xp": 10 },
+  "harvest": { "item": "wheat", "count": 2, "xp": 30 }
+}

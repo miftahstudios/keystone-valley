@@ -1,0 +1,131 @@
+{
+    "tree":  {
+                 "skill":  "Woodcutting",
+                 "item":  "logs",
+                 "xp":  25,
+                 "charges":  3,
+                 "respawn":  14.0,
+                 "verb":  "Chop"
+             },
+    "rock":  {
+                 "skill":  "Mining",
+                 "item":  "stone",
+                 "xp":  20,
+                 "charges":  4,
+                 "respawn":  14.0,
+                 "verb":  "Mine"
+             },
+    "fish_spot":  {
+                      "skill":  "Fishing",
+                      "item":  "raw_fish",
+                      "xp":  30,
+                      "charges":  6,
+                      "respawn":  20.0,
+                      "verb":  "Fish"
+                  },
+    "herb":  {
+                 "skill":  "Herbalism",
+                 "item":  "herbs",
+                 "xp":  25,
+                 "charges":  3,
+                 "respawn":  16.0,
+                 "verb":  "Pick"
+             },
+    "flax":  {
+                 "skill":  "Weaving",
+                 "item":  "flax",
+                 "xp":  20,
+                 "charges":  4,
+                 "respawn":  14.0,
+                 "verb":  "Pick"
+             },
+    "copper_rock":  {
+                        "skill":  "Mining",
+                        "item":  "copper_ore",
+                        "xp":  30,
+                        "charges":  3,
+                        "respawn":  18.0,
+                        "verb":  "Mine"
+                    },
+    "clay":  {
+                 "skill":  "Mining",
+                 "item":  "clay",
+                 "xp":  15,
+                 "charges":  4,
+                 "respawn":  12.0,
+                 "verb":  "Dig"
+             },
+    "deep_fish":  {
+                      "skill":  "Fishing",
+                      "item":  "raw_deep_fish",
+                      "xp":  45,
+                      "charges":  6,
+                      "respawn":  22.0,
+                      "verb":  "Fish"
+                  },
+    "iron_rock":  {
+                      "skill":  "Mining",
+                      "item":  "iron_ore",
+                      "xp":  40,
+                      "charges":  3,
+                      "respawn":  20.0,
+                      "verb":  "Mine"
+                  },
+    "gem_rock":  {
+                     "skill":  "Mining",
+                     "item":  "gem",
+                     "xp":  60,
+                     "charges":  2,
+                     "respawn":  30.0,
+                     "verb":  "Mine"
+                 },
+    "palm":  {
+                 "skill":  "Farming",
+                 "item":  "dates",
+                 "xp":  40,
+                 "charges":  4,
+                 "respawn":  24.0,
+                 "verb":  "Pick"
+             },
+    "desert_herb":  {
+                        "skill":  "Herbalism",
+                        "item":  "herbs",
+                        "xp":  45,
+                        "charges":  3,
+                        "respawn":  20.0,
+                        "verb":  "Pick"
+                    },
+    "old_oak":  {
+                    "skill":  "Woodcutting",
+                    "item":  "logs",
+                    "xp":  60,
+                    "charges":  4,
+                    "respawn":  26.0,
+                    "verb":  "Chop"
+                },
+    "rare_herb":  {
+                      "skill":  "Herbalism",
+                      "item":  "herbs",
+                      "xp":  75,
+                      "charges":  2,
+                      "respawn":  45.0,
+                      "verb":  "Pick"
+                  },
+    "game_trail":  {
+                       "skill":  "Hunting",
+                       "item":  "raw_meat",
+                       "xp":  45,
+                       "charges":  2,
+                       "respawn":  40.0,
+                       "verb":  "Track"
+                   },
+    "gold_rock":  {
+                      "skill":  "Mining",
+                      "item":  "gold_ore",
+                      "xp":  90,
+                      "charges":  2,
+                      "respawn":  36.0,
+                      "verb":  "Mine",
+                      "req":  40
+                  }
+}

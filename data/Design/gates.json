@@ -1,0 +1,7 @@
+{
+  "_about": "Owner rulings on region gates. These replace the same gate in ../gate_reqs.json (the frozen Godot data). Nothing reads the gates until Stage 2 builds them.",
+  "_ruling": "Port: Construction 15 alone, as the brief says (owner, 12 Dec 2026). Godot also asked for Carpentry 10.",
+  "port": [["Construction", 15]],
+  "_valley_levels": "Owner's rulings of 20 Dec 2026: these levels must be reachable in the Valley alone, before the region that asks for them. The soft-lock check (KVSoftLock::Solve) fails if one is not. Construction 15: the Port's gate and masjid stage 2. Farming 25: the Oasis gate (the wheat plots).",
+  "valley_levels": { "Construction": 15, "Farming": 25 }
+}

@@ -1,0 +1,862 @@
+{
+ "_note": "E11, the Old Cistern (owner's order of 22 Dec 2026). A place of its own under the valley, with its own floor plan in metres. Levels, supplies, rewards and timings are PROPOSED [P]. No combat. The falls keep a fixed beat and nothing here is rolled. Finds go back to an owner for a stated reward: that is Recovery. Everybody may go to the deepest chamber; its marks take Stewardship 80 to read (approved by the owner on 22 Dec 2026).",
+ "level": 30,
+ "lift": {
+  "pit_prop": 2
+ },
+ "lift_xp": 300,
+ "lamp": {
+  "item": "lamp_oil",
+  "seconds": 180
+ },
+ "dark": 1.4,
+ "wade": 1.1,
+ "fall": {
+  "beat": 2,
+  "warn": 1.2,
+  "cost": 12
+ },
+ "bounds": [-1, -9, 61, 63],
+ "start": [30, 56.6],
+ "chambers": {
+  "stair": {
+   "name": "The stair",
+   "rect": [26, 52, 34, 60]
+  },
+  "basin": {
+   "name": "The first basin",
+   "rect": [21, 38, 39, 48]
+  },
+  "west": {
+   "name": "The west gallery",
+   "rect": [5, 39, 16, 49]
+  },
+  "east": {
+   "name": "The east gallery",
+   "rect": [44, 39, 55, 49]
+  },
+  "hall": {
+   "name": "The settling hall",
+   "rect": [21, 24, 39, 34]
+  },
+  "store": {
+   "name": "The coopers' store",
+   "rect": [5, 24, 16, 34]
+  },
+  "sluice": {
+   "name": "The sluice room",
+   "rect": [44, 24, 55, 34]
+  },
+  "long": {
+   "name": "The long basin",
+   "rect": [17, 9, 43, 20]
+  },
+  "seed": {
+   "name": "The seed vault",
+   "rect": [2, 9, 12, 20]
+  },
+  "count": {
+   "name": "The counting room",
+   "rect": [48, 9, 58, 20]
+  },
+  "deep": {
+   "name": "The deep chamber",
+   "rect": [23, -6, 37, 5]
+  }
+ },
+ "ways": {
+  "w1": [28.5, 48, 31.5, 52],
+  "w2": [16, 42, 21, 46],
+  "w3": [39, 42, 44, 46],
+  "w4": [28.5, 34, 31.5, 38],
+  "w5": [8.5, 34, 12.5, 39],
+  "w6": [16, 27, 21, 31],
+  "w7": [39, 27, 44, 31],
+  "w8": [47.5, 34, 51.5, 39],
+  "w9": [28.5, 20, 31.5, 24],
+  "w10": [12, 12.5, 17, 16.5],
+  "w11": [43, 12.5, 48, 16.5],
+  "w12": [28.5, 5, 31.5, 9]
+ },
+ "pools": [
+  [23.5, 40.5, 27, 45.5],
+  [33, 40.5, 36.5, 45.5],
+  [20, 11.5, 27, 17.5],
+  [33, 11.5, 40, 17.5]
+ ],
+ "pillars": [
+  [25.2, 39.2],
+  [34.8, 39.2],
+  [25.2, 46.8],
+  [34.8, 46.8],
+  [24.5, 27],
+  [24.5, 31],
+  [35.5, 27],
+  [35.5, 31],
+  [19, 10.4],
+  [28.2, 10.4],
+  [31.8, 10.4],
+  [41, 10.4],
+  [19, 18.6],
+  [28.2, 18.6],
+  [31.8, 18.6],
+  [41, 18.6],
+  [26, -3],
+  [34, -3],
+  [26, 2],
+  [34, 2]
+ ],
+ "works": {
+  "valve_1": {
+   "verb": "Open",
+   "skill": "Construction",
+   "level": 30,
+   "items": {
+    "iron_fittings": 2
+   },
+   "xp": {
+    "Construction": 300
+   },
+   "ticks": 5,
+   "opens": ["flood_1"],
+   "done": "The wheel turns. Water goes down in the passage north, and the steps come up out of it one by one."
+  },
+  "roof_1": {
+   "verb": "Shore",
+   "skill": "Carpentry",
+   "level": 30,
+   "items": {
+    "pit_prop": 3
+   },
+   "xp": {
+    "Carpentry": 220
+   },
+   "ticks": 4,
+   "done": "Three props, wedged tight. The west passage will not drop another stone."
+  },
+  "rubble_1": {
+   "verb": "Clear",
+   "skill": "Mining",
+   "level": 35,
+   "items": {},
+   "tool": "pickaxe",
+   "xp": {
+    "Mining": 260
+   },
+   "ticks": 8,
+   "opens": ["fallen_1"],
+   "done": "The fall is cleared. The east gallery is open."
+  },
+  "valve_2": {
+   "verb": "Open",
+   "skill": "Construction",
+   "level": 40,
+   "items": {
+    "iron_fittings": 3
+   },
+   "xp": {
+    "Construction": 450
+   },
+   "ticks": 6,
+   "opens": ["flood_2"],
+   "done": "The passage to the coopers' store drains with a long breath of air."
+  },
+  "roof_2": {
+   "verb": "Shore",
+   "skill": "Carpentry",
+   "level": 45,
+   "items": {
+    "pit_prop": 4
+   },
+   "xp": {
+    "Carpentry": 480
+   },
+   "ticks": 5,
+   "done": "Four props under the cracked vault. It has stopped talking to itself."
+  },
+  "rubble_2": {
+   "verb": "Clear",
+   "skill": "Mining",
+   "level": 50,
+   "items": {},
+   "tool": "pickaxe",
+   "xp": {
+    "Mining": 560
+   },
+   "ticks": 12,
+   "opens": ["fallen_2"],
+   "done": "The last block rolls aside. Behind it is the sluice room."
+  },
+  "valve_3": {
+   "verb": "Open",
+   "skill": "Construction",
+   "level": 55,
+   "items": {
+    "iron_fittings": 4
+   },
+   "xp": {
+    "Construction": 800
+   },
+   "ticks": 8,
+   "opens": ["flood_3", "wade_1"],
+   "done": "Two gates lift together. The way to the long basin is clear, and the side passage is dry underfoot."
+  },
+  "roof_3": {
+   "verb": "Shore",
+   "skill": "Carpentry",
+   "level": 60,
+   "items": {
+    "pit_prop": 6
+   },
+   "xp": {
+    "Carpentry": 1000
+   },
+   "ticks": 6,
+   "done": "Six props, in pairs, as the builders would have done it."
+  },
+  "lock_1": {
+   "verb": "Open",
+   "skill": "Smithing",
+   "level": 60,
+   "items": {
+    "iron_bar": 3
+   },
+   "xp": {
+    "Smithing": 900
+   },
+   "ticks": 6,
+   "marks": 5,
+   "opens": ["door_1"],
+   "done": "Five marks, five teeth. The key you cut turns once, and the counting room's door swings in."
+  },
+  "valve_4": {
+   "verb": "Open",
+   "skill": "Construction",
+   "level": 75,
+   "items": {
+    "iron_fittings": 6,
+    "cut_stone": 4
+   },
+   "xp": {
+    "Construction": 2200
+   },
+   "ticks": 10,
+   "opens": ["flood_4"],
+   "done": "The oldest gate in the valley opens. Under the long basin, the last water goes down."
+  }
+ },
+ "blocks": {
+  "flood_1": [28.5, 34.6, 31.5, 37.4],
+  "flood_2": [8.5, 34.6, 12.5, 38.4],
+  "flood_3": [28.5, 20.6, 31.5, 23.4],
+  "flood_4": [28.5, 5.6, 31.5, 8.4],
+  "fallen_1": [40.4, 42, 42.6, 46],
+  "fallen_2": [40.4, 27, 42.6, 31],
+  "door_1": [43.2, 12.5, 43.8, 16.5]
+ },
+ "wades": {
+  "wade_1": [47.5, 34, 51.5, 39]
+ },
+ "falls": {
+  "roof_1": [16, 42, 21, 46],
+  "roof_2": [16, 27, 21, 31],
+  "roof_3": [12, 12.5, 17, 16.5]
+ },
+ "marks": {
+  "cmark_1": {
+   "xp": 400,
+   "text": "A builder's mark: a square, and a bar through it. Behind the third course the wall is hollow."
+  },
+  "cmark_2": {
+   "xp": 450,
+   "text": "A builder's mark: two bars. Under it a small arrow points along the floor, to the drain."
+  },
+  "cmark_3": {
+   "xp": 500,
+   "text": "A builder's mark: a bar and a notch. The staves here were stacked against a false wall."
+  },
+  "cmark_4": {
+   "xp": 600,
+   "text": "A builder's mark: three notches. A line is scratched level right round the room, true to a finger's width."
+  },
+  "cmark_5": {
+   "xp": 900,
+   "text": "A builder's mark: a circle, closed. It is the last of the five, and the finest cut."
+  }
+ },
+ "finds": {
+  "cist_ewer": {
+   "owner": "sakina",
+   "coins": 150,
+   "xp": {
+    "Crafting": 200
+   },
+   "back": "Sakina turns the ewer to the light and finds the potter's thumbprint under the glaze. She asks you to keep it where people can see it."
+  },
+  "cist_measure": {
+   "owner": "omar",
+   "after": "cmark_1",
+   "coins": 200,
+   "xp": {
+    "Trading": 300
+   },
+   "back": "Omar fills the brass measure with grain and levels it with his hand. It is exact. He pays you what is fair, and asks you to keep it on show."
+  },
+  "cist_float": {
+   "owner": "salim",
+   "after": "cmark_2",
+   "coins": 220,
+   "xp": {
+    "Fishing": 350
+   },
+   "back": "Salim holds the green glass up to the sea and looks through it for a while before he pays you."
+  },
+  "cist_drawknife": {
+   "owner": "bilal",
+   "coins": 260,
+   "xp": {
+    "Carpentry": 450
+   },
+   "back": "Bilal tries the drawknife's edge on his thumb, and nods. It wants an hour on the stone, he shows you, and nothing else."
+  },
+  "cist_seedjar": {
+   "owner": "abu_khalid",
+   "after": "cmark_3",
+   "coins": 320,
+   "xp": {
+    "Farming": 600
+   },
+   "back": "Abu Khalid opens the jar over a cloth. The wheat is dry and sound. He keeps a handful to sow, and gives you back the jar."
+  },
+  "cist_plumb": {
+   "owner": "hamza",
+   "after": "cmark_4",
+   "coins": 380,
+   "xp": {
+    "Construction": 800
+   },
+   "back": "Hamza hangs the plumb bob from two fingers and waits until it is still. Then he counts out your reward without being asked."
+  },
+  "cist_lamp": {
+   "owner": "yusuf",
+   "coins": 450,
+   "xp": {
+    "Crafting": 1000
+   },
+   "back": "Imam Yusuf holds the glass lamp in both hands. It once hung in the masjid. He asks you to keep it safe and seen."
+  },
+  "cist_herbs": {
+   "owner": "fatimah",
+   "after": "cmark_5",
+   "coins": 500,
+   "xp": {
+    "Herbalism": 1200
+   },
+   "back": "Fatimah reads the labels on the jars aloud, one after another, and writes down two that she did not know."
+  },
+  "cist_weights": {
+   "owner": "yasir",
+   "coins": 700,
+   "xp": {
+    "Trading": 1800
+   },
+   "back": "Yasir sets the nested weights in a row, largest to least. Not one is missing. He pays you as a caravan master pays, in full and at once."
+  },
+  "cist_plan": {
+   "owner": "idris",
+   "coins": 1200,
+   "xp": {
+    "Cartography": 3000
+   },
+   "back": "Idris unrolls the lead sheet across the library table. Every channel under the valley is on it, down to the last drain."
+  }
+ },
+ "silt": {
+  "coins": 40,
+  "xp": {
+   "Construction": 90
+  },
+  "ticks": 4
+ },
+ "slab": "A slab of pale stone, set by the people who first kept this water. The cutting on it is fine, and worn. [PLACEHOLDER: what the first keepers cut here about the care of the valley. The owner has not written it yet.]",
+ "deep": {
+  "marks": {
+   "dmark_1": { "xp": 30000, "text": "A builder's mark: a line with seven notches. One notch is cut deeper than the rest. It marks the day the water was let down and the floor was swept." },
+   "dmark_2": { "xp": 30000, "text": "A builder's mark: two hands, one above the other. Below it is a row of small strokes, too many to count. They stop, and a different chisel goes on." },
+   "dmark_3": { "xp": 30000, "text": "A builder's mark: the plan of the whole works, no bigger than a palm. Every channel ends at a well that still stands." }
+  }
+ },
+ "ents": [
+  {
+   "kind": "cave_stair",
+   "id": "way_up",
+   "name": "The stair up",
+   "at": [27.9, 53.4],
+   "foot": [1.3, 0.8]
+  },
+  {
+   "kind": "cave_sluice",
+   "id": "valve_1",
+   "name": "Sluice wheel",
+   "at": [37.6, 39],
+   "foot": [0.5, 0.4]
+  },
+  {
+   "kind": "cave_prop",
+   "id": "roof_1",
+   "name": "Cracked vault",
+   "at": [21.9, 41.2],
+   "foot": [0.35, 0.35]
+  },
+  {
+   "kind": "cave_rubble",
+   "id": "rubble_1",
+   "name": "Fallen stone",
+   "at": [41.5, 44],
+   "foot": [1.1, 1.9],
+   "block": "fallen_1"
+  },
+  {
+   "kind": "cave_sluice",
+   "id": "valve_2",
+   "name": "Sluice wheel",
+   "at": [6.2, 47.8],
+   "foot": [0.5, 0.4]
+  },
+  {
+   "kind": "cave_prop",
+   "id": "roof_2",
+   "name": "Cracked vault",
+   "at": [21.9, 26.2],
+   "foot": [0.35, 0.35]
+  },
+  {
+   "kind": "cave_rubble",
+   "id": "rubble_2",
+   "name": "Fallen stone",
+   "at": [41.5, 29],
+   "foot": [1.1, 1.9],
+   "block": "fallen_2"
+  },
+  {
+   "kind": "cave_sluice",
+   "id": "valve_3",
+   "name": "Great sluice",
+   "at": [53.6, 25.2],
+   "foot": [0.6, 0.4]
+  },
+  {
+   "kind": "cave_prop",
+   "id": "roof_3",
+   "name": "Cracked vault",
+   "at": [17.9, 11.8],
+   "foot": [0.35, 0.35]
+  },
+  {
+   "kind": "cave_door",
+   "id": "lock_1",
+   "name": "Iron-bound door",
+   "at": [43.5, 14.5],
+   "foot": [0.3, 2],
+   "block": "door_1"
+  },
+  {
+   "kind": "cave_sluice",
+   "id": "valve_4",
+   "name": "The oldest sluice",
+   "at": [56.6, 18.6],
+   "foot": [0.6, 0.4]
+  },
+  {
+   "kind": "cave_mark",
+   "id": "cmark_1",
+   "name": "Builders' mark",
+   "at": [5.6, 42],
+   "foot": [0.3, 0.3]
+  },
+  {
+   "kind": "cave_mark",
+   "id": "cmark_2",
+   "name": "Builders' mark",
+   "at": [54.4, 41],
+   "foot": [0.3, 0.3]
+  },
+  {
+   "kind": "cave_mark",
+   "id": "cmark_3",
+   "name": "Builders' mark",
+   "at": [5.6, 26],
+   "foot": [0.3, 0.3]
+  },
+  {
+   "kind": "cave_mark",
+   "id": "cmark_4",
+   "name": "Builders' mark",
+   "at": [46, 24.6],
+   "foot": [0.3, 0.3]
+  },
+  {
+   "kind": "cave_mark",
+   "id": "cmark_5",
+   "name": "Builders' mark",
+   "at": [2.6, 11],
+   "foot": [0.3, 0.3]
+  },
+  {
+   "kind": "cave_find",
+   "id": "f_cist_ewer",
+   "name": "Something in the silt",
+   "at": [22.2, 47],
+   "foot": [0.35, 0.35],
+   "item": "cist_ewer"
+  },
+  {
+   "kind": "cave_find",
+   "id": "f_cist_measure",
+   "name": "Loose brick",
+   "at": [14.6, 47.8],
+   "foot": [0.35, 0.35],
+   "item": "cist_measure"
+  },
+  {
+   "kind": "cave_find",
+   "id": "f_cist_float",
+   "name": "Something in the drain",
+   "at": [53.4, 47.6],
+   "foot": [0.35, 0.35],
+   "item": "cist_float"
+  },
+  {
+   "kind": "cave_find",
+   "id": "f_cist_drawknife",
+   "name": "Old tool rack",
+   "at": [14.4, 25.2],
+   "foot": [0.35, 0.35],
+   "item": "cist_drawknife"
+  },
+  {
+   "kind": "cave_find",
+   "id": "f_cist_seedjar",
+   "name": "False wall",
+   "at": [6.4, 32.6],
+   "foot": [0.35, 0.35],
+   "item": "cist_seedjar"
+  },
+  {
+   "kind": "cave_find",
+   "id": "f_cist_plumb",
+   "name": "Ledge",
+   "at": [53.8, 32.6],
+   "foot": [0.35, 0.35],
+   "item": "cist_plumb"
+  },
+  {
+   "kind": "cave_find",
+   "id": "f_cist_lamp",
+   "name": "Something wrapped in lead",
+   "at": [41.4, 14.5],
+   "foot": [0.35, 0.35],
+   "item": "cist_lamp"
+  },
+  {
+   "kind": "cave_find",
+   "id": "f_cist_herbs",
+   "name": "Sealed niche",
+   "at": [3.2, 18.6],
+   "foot": [0.35, 0.35],
+   "item": "cist_herbs"
+  },
+  {
+   "kind": "cave_find",
+   "id": "f_cist_weights",
+   "name": "Strongbox",
+   "at": [56.8, 10.2],
+   "foot": [0.35, 0.35],
+   "item": "cist_weights"
+  },
+  {
+   "kind": "cave_find",
+   "id": "f_cist_plan",
+   "name": "Lead case",
+   "at": [35.6, -4.6],
+   "foot": [0.35, 0.35],
+   "item": "cist_plan"
+  },
+  {
+   "kind": "cave_lamp",
+   "id": "lamp_basin",
+   "name": "Wall lamp",
+   "at": [21.6, 43],
+   "foot": [0.25, 0.25],
+   "lights": "basin"
+  },
+  {
+   "kind": "cave_lamp",
+   "id": "lamp_west",
+   "name": "Wall lamp",
+   "at": [10.5, 39.6],
+   "foot": [0.25, 0.25],
+   "lights": "west"
+  },
+  {
+   "kind": "cave_lamp",
+   "id": "lamp_east",
+   "name": "Wall lamp",
+   "at": [49.5, 48.4],
+   "foot": [0.25, 0.25],
+   "lights": "east"
+  },
+  {
+   "kind": "cave_lamp",
+   "id": "lamp_hall",
+   "name": "Wall lamp",
+   "at": [38.4, 25],
+   "foot": [0.25, 0.25],
+   "lights": "hall"
+  },
+  {
+   "kind": "cave_lamp",
+   "id": "lamp_store",
+   "name": "Wall lamp",
+   "at": [10.5, 24.6],
+   "foot": [0.25, 0.25],
+   "lights": "store"
+  },
+  {
+   "kind": "cave_lamp",
+   "id": "lamp_sluice",
+   "name": "Wall lamp",
+   "at": [49.5, 24.6],
+   "foot": [0.25, 0.25],
+   "lights": "sluice"
+  },
+  {
+   "kind": "cave_lamp",
+   "id": "lamp_long",
+   "name": "Wall lamp",
+   "at": [30, 9.6],
+   "foot": [0.25, 0.25],
+   "lights": "long"
+  },
+  {
+   "kind": "cave_lamp",
+   "id": "lamp_seed",
+   "name": "Wall lamp",
+   "at": [7, 19.4],
+   "foot": [0.25, 0.25],
+   "lights": "seed"
+  },
+  {
+   "kind": "cave_lamp",
+   "id": "lamp_count",
+   "name": "Wall lamp",
+   "at": [53, 9.6],
+   "foot": [0.25, 0.25],
+   "lights": "count"
+  },
+  {
+   "kind": "cave_lamp",
+   "id": "lamp_deep",
+   "name": "Wall lamp",
+   "at": [30, 4.4],
+   "foot": [0.25, 0.25],
+   "lights": "deep"
+  },
+  {
+   "kind": "cave_drain",
+   "id": "silt_basin",
+   "name": "Silted drain",
+   "at": [30, 43],
+   "foot": [0.4, 0.4],
+   "flat": 1
+  },
+  {
+   "kind": "cave_drain",
+   "id": "silt_east",
+   "name": "Silted drain",
+   "at": [47, 45],
+   "foot": [0.4, 0.4],
+   "flat": 1
+  },
+  {
+   "kind": "cave_drain",
+   "id": "silt_hall",
+   "name": "Silted drain",
+   "at": [30, 29],
+   "foot": [0.4, 0.4],
+   "flat": 1
+  },
+  {
+   "kind": "cave_drain",
+   "id": "silt_sluice",
+   "name": "Silted drain",
+   "at": [49.5, 29],
+   "foot": [0.4, 0.4],
+   "flat": 1
+  },
+  {
+   "kind": "cave_drain",
+   "id": "silt_long",
+   "name": "Silted drain",
+   "at": [30, 14.5],
+   "foot": [0.4, 0.4],
+   "flat": 1
+  },
+  { "kind": "cave_mark", "id": "dmark_1", "name": "Keepers' mark", "at": [23.8, 0], "foot": [0.3, 0.3] },
+  { "kind": "cave_mark", "id": "dmark_2", "name": "Keepers' mark", "at": [36.2, 0], "foot": [0.3, 0.3] },
+  { "kind": "cave_mark", "id": "dmark_3", "name": "Keepers' mark", "at": [24.6, -4.9], "foot": [0.3, 0.3] },
+  {
+   "kind": "cave_slab",
+   "id": "deep_slab",
+   "name": "The keepers' slab",
+   "at": [30, -5],
+   "foot": [1.2, 0.35]
+  }
+ ],
+ "items": {
+  "lamp_oil": {
+   "name": "Lamp oil",
+   "short": "Oil",
+   "color": [0.85, 0.68, 0.25],
+   "examine": "Clear pressed oil. One flask keeps a hand lamp burning for three minutes underground."
+  },
+  "pit_prop": {
+   "name": "Pit props",
+   "short": "Prop",
+   "color": [0.55, 0.38, 0.2],
+   "examine": "A short post and a pair of wedges, to hold up what would rather come down."
+  },
+  "cist_ewer": {
+   "name": "Glazed ewer",
+   "short": "ewer",
+   "color": [0.2, 0.5, 0.52],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "Blue-green glaze, and not a chip on it."
+  },
+  "cist_measure": {
+   "name": "Brass grain measure",
+   "short": "measure",
+   "color": [0.8, 0.62, 0.28],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "It was the measure all the others were checked against."
+  },
+  "cist_float": {
+   "name": "Green glass float",
+   "short": "float",
+   "color": [0.3, 0.6, 0.42],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "A net float, blown when the harbour was young."
+  },
+  "cist_drawknife": {
+   "name": "Coopers' drawknife",
+   "short": "drawknife",
+   "color": [0.5, 0.52, 0.56],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "For shaping staves. The handles are worn to another person's hands."
+  },
+  "cist_seedjar": {
+   "name": "Sealed seed jar",
+   "short": "jar",
+   "color": [0.72, 0.45, 0.28],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "Wheat, put by for a bad year that never came."
+  },
+  "cist_plumb": {
+   "name": "Builders' plumb bob",
+   "short": "bob",
+   "color": [0.55, 0.56, 0.5],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "Lead and brass. It has hung true for longer than anyone remembers."
+  },
+  "cist_lamp": {
+   "name": "Blown glass lamp",
+   "short": "lamp",
+   "color": [0.55, 0.72, 0.8],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "A masjid lamp, wrapped in lead sheet against the damp."
+  },
+  "cist_herbs": {
+   "name": "Labelled herb jars",
+   "short": "jars",
+   "color": [0.45, 0.55, 0.3],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "Nine small jars, each with a name in a careful hand."
+  },
+  "cist_weights": {
+   "name": "Nested weights",
+   "short": "weights",
+   "color": [0.7, 0.5, 0.25],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "Seven weights, each sitting in the next. All honest."
+  },
+  "cist_plan": {
+   "name": "The water plan",
+   "short": "plan",
+   "color": [0.6, 0.63, 0.68],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "Every channel under the valley, scratched on a sheet of lead."
+  }
+ },
+ "recipes": [
+  {
+   "at": "craft_table",
+   "out": "lamp_oil",
+   "out_n": 2,
+   "in": [
+    ["olives", 3]
+   ],
+   "xp": 25,
+   "level": 15,
+   "skill": "Crafting"
+  },
+  {
+   "at": "workbench",
+   "out": "pit_prop",
+   "in": [
+    ["planks", 2],
+    ["nails", 1]
+   ],
+   "xp": 30,
+   "level": 20,
+   "skill": "Carpentry"
+  }
+ ],
+ "shop_buy": {
+  "omar": {
+   "lamp_oil": 14
+  }
+ },
+ "place": [
+  {
+   "zone": "masjid",
+   "kind": "cistern_stair",
+   "id": "cistern_stair",
+   "name": "Stair to the old cistern",
+   "pos": [-16, 0, 13.6],
+   "foot": [1, 1.2, 1]
+  }
+ ],
+ "examine": {
+  "cistern_stair": "Worn steps, going down under the courtyard. The air that comes up is cold and smells of stone."
+ }
+}

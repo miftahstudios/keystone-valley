@@ -1,0 +1,14 @@
+{
+    "stone":  {
+                  "item":  "stone",
+                  "n":  5,
+                  "xp":  60,
+                  "label":  "Haul stone for the road crew"
+              },
+    "planks":  {
+                   "item":  "planks",
+                   "n":  5,
+                   "xp":  75,
+                   "label":  "Saw planks for the road crew"
+               }
+}

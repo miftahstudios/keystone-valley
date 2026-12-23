@@ -1,0 +1,35 @@
+{
+    "omar":  [
+                 "cloth",
+                 "planks",
+                 "bound_book",
+                 "cooked_fish",
+                 "copper_bar"
+             ],
+    "port":  [
+                 "cut_gem",
+                 "sailcloth",
+                 "iron_bar",
+                 "logs",
+                 "pelt"
+             ],
+    "oasis":  [
+                  "raw_deep_fish",
+                  "cloth",
+                  "cooked_deep_fish",
+                  "dates",
+                  "herbs"
+              ],
+    "town":  [
+                 "cooked_meat",
+                 "cooked_fish",
+                 "bread",
+                 "dates"
+             ],
+    "forest":  [
+                   "pelt",
+                   "cooked_meat",
+                   "herbs",
+                   "logs"
+               ]
+}

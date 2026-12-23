@@ -1,0 +1,1105 @@
+{
+ "_source": "Extracted by tools/extract-godot.mjs from main.gd (SHA-1 e689ad65a64a0abafe6618d18b26fa529484a10f). Do not edit.",
+ "lines": {
+  "_play_intro#0": [
+   [
+    "Keystone Valley",
+    "The caravan you rode in with left at dawn. You stayed."
+   ],
+   [
+    "Keystone Valley",
+    "Thirty years of silted roads and rising tolls have pulled this valley apart. The courtyard fence is down, the market is quiet, and nobody travels far any more."
+   ],
+   [
+    "Keystone Valley",
+    "You are nobody special — just the person who showed up and started fixing things."
+   ],
+   [
+    "Imam Yusuf",
+    "Peace be upon you, traveler, and welcome. I am Yusuf. If you mean to stay a while, there is honest work here — come and see me by the masjid."
+   ]
+  ],
+  "_talk_to#0": [
+   [
+    "Huda",
+    "Peace be upon you. Yasir walks the road; I keep the stall and the caravanserai's accounts. Both are honest work."
+   ],
+   [
+    "Huda",
+    "Left-click me to trade. The Oasis pays most for fish and cloth — bring either across the desert and you will eat well on the difference."
+   ]
+  ],
+  "_talk_to#1": [
+   [
+    "Road crew",
+    "Working off what the road took, friend — stone by stone, like the shaykh says a debt of honour is paid. No complaints. The well made the difference."
+   ]
+  ],
+  "_talk_to#2": [
+   [
+    "Fadi",
+    "Guild prices, posted plain — I do not set them and I cannot bend them. Timber, cloth and gems, the harbour pays well for. Fish, we have."
+   ],
+   [
+    "Fadi",
+    "Left-click me to trade. And traveller — if Karim by the guild hall offers you a private arrangement... weigh it carefully."
+   ]
+  ],
+  "_talk_to#3": [
+   [
+    "Omar",
+    "You met my uncle. Then you have seen the guild's price with your own eyes — they buy our fish for a song and sell our own cloth back to us dear."
+   ],
+   [
+    "Omar",
+    "Here is my ask: trade at the Port. Sell ten goods at Fadi's counter, at the posted price, in the open. Let the harbour see honest trade done in daylight. Then tell Karim what you think of his arrangement."
+   ]
+  ],
+  "_talk_to#4": [
+   [
+    "Omar",
+    "My uncle Karim works for the traders' guild, and the guild's prices squeeze this valley dry. Not at my stall."
+   ],
+   [
+    "Omar",
+    "Here the weights are honest and the price is the price. Left-click me to trade — sell what you gather, buy what you need."
+   ]
+  ],
+  "_talk_to#5": [
+   [
+    "Fatimah",
+    "Mind where you step — the herbs are young. Pick them gently and they will keep coming back."
+   ],
+   [
+    "Fatimah",
+    "Two handfuls of herbs in my kettle make a tea that steadies you for a long expedition. It raises what you can hold, mind — it does not fill you by itself. Eat and rest as well."
+   ]
+  ],
+  "_talk_to#6": [
+   [
+    "Zaynab",
+    "I walk the town every day — someone always needs a bandage, a remedy, or a kind word carried across the square."
+   ],
+   [
+    "Zaynab",
+    "Fatimah's teas do the heavy lifting. My part is knowing who needs one. Drink before a long day's work, not after you have already worn yourself out."
+   ]
+  ],
+  "_talk_to#7": [
+   [
+    "Aisha",
+    "Careful with that spine — it is older than the masjid. I restore the valley's books here, one page at a time."
+   ],
+   [
+    "Aisha",
+    "Two pieces of Umm Layla's cloth bind a book at my table. And Sakina's wheel by the kitchen turns cistern clay into pots, if your hands want learning."
+   ]
+  ],
+  "_talk_to#8": [
+   [
+    "Sakina",
+    "Tariq grows it, I preserve it — that is how our household works. Nothing wasted, that is the rule."
+   ],
+   [
+    "Sakina",
+    "The wheel is free if you want to learn. Clay from the pit by the cistern, patience, and a steady foot. Pots sell fairly at Omar's stall."
+   ]
+  ],
+  "_talk_to#9": [
+   [
+    "Tariq",
+    "These trees were saplings when my grandfather was a boy. Fell them steady and the valley keeps giving."
+   ],
+   [
+    "Tariq",
+    "Sakina and I keep this corner. One day we will keep animals too — pens and hives, when the valley is ready for them."
+   ]
+  ],
+  "_talk_to#10": [
+   [
+    "",
+    "..."
+   ]
+  ],
+  "_talk_yusuf#0": [
+   [
+    "Imam Yusuf",
+    "Peace be upon you. So the traveler stays — good. The valley can use willing hands."
+   ],
+   [
+    "Imam Yusuf",
+    "Take these keys to the masjid. While you settle in, learn the land: chop one log from any tree, and mine one stone from the rocks by the old cistern."
+   ],
+   [
+    "Imam Yusuf",
+    "Bring word back to me when you have both. Mind Maroosh — the cat has supervised this courtyard for years."
+   ]
+  ],
+  "_talk_yusuf#1": [
+   [
+    "Imam Yusuf",
+    "A log and a stone — you learn fast. Keep the keys; the masjid door is yours to open now."
+   ],
+   [
+    "Imam Yusuf",
+    "When you are ready, cross east into Town. Hassan is cooking the evening meal and could use help — tell him I sent you."
+   ]
+  ],
+  "_talk_yusuf#2": [
+   [
+    "Imam Yusuf",
+    "One log from a tree, one stone from the cistern rocks. The trees are west of here; the cistern is south-west."
+   ]
+  ],
+  "_talk_yusuf#3": [
+   [
+    "Imam Yusuf",
+    "The courtyard already looks better for having you in it, friend. The elders remember when every road out of this valley was busy — perhaps they will be again."
+   ]
+  ],
+  "_talk_hassan#0": [
+   [
+    "Hassan",
+    "Peace be upon you! I'm Hassan — I cook for half the town. Settle in with Imam Yusuf first, then come and find me."
+   ]
+  ],
+  "_talk_hassan#1": [
+   [
+    "Hassan",
+    "Yusuf sent you? Perfect timing. Tonight the whole town eats together, and my pot is empty."
+   ],
+   [
+    "Hassan",
+    "Catch me 3 trout from the pond by the masjid, cook them at Khadijah's oven, and fetch bread from her too. Then we'll have a full table."
+   ]
+  ],
+  "_talk_hassan#2": [
+   [
+    "Hassan",
+    "Trout, still warm — and Khadijah's bread! Sit, sit. Tonight nobody in this town eats alone."
+   ],
+   [
+    "Hassan",
+    "Take this for your work. And hear this: a shared table is how a valley remembers it is one valley."
+   ]
+  ],
+  "_talk_hassan#3": [
+   [
+    "Hassan",
+    "The meal, friend: {stage_text}"
+   ]
+  ],
+  "_talk_hassan#4": [
+   [
+    "Hassan",
+    "People are still talking about that meal. Cook like that and you'll never lack for friends here."
+   ]
+  ],
+  "_talk_khadijah#0": [
+   [
+    "Khadijah",
+    "Bread for Hassan's table? I baked extra this morning — here, two loaves, still warm."
+   ],
+   [
+    "Khadijah",
+    "My oven is yours whenever you need it. Raw fish in, cooked fish out — just click the oven."
+   ]
+  ],
+  "_talk_khadijah#1": [
+   [
+    "Khadijah",
+    "Peace be upon you. Mind the oven — it's hot. Bring me raw trout any time and cook them here."
+   ],
+   [
+    "Khadijah",
+    "A cooked trout restores more Resolve than anything else in this valley. Eat before a long walk."
+   ]
+  ],
+  "_talk_bilal#0": [
+   [
+    "Bilal",
+    "Mind the beams — measure twice, cut once. Hassan's meal comes first, friend; find me after."
+   ]
+  ],
+  "_talk_bilal#1": [
+   [
+    "Bilal",
+    "You saw the masjid courtyard fence? Half down, and the rest leaning. It has stood since before the roads went quiet."
+   ],
+   [
+    "Bilal",
+    "Bring me 5 logs and 3 stones and I'll show you how we mend things here. Then the last of the work is yours."
+   ]
+  ],
+  "_talk_bilal#2": [
+   [
+    "Bilal",
+    "Good timber, sound stone. I've cut the rails to length — now go and set them. The fence is by the masjid courtyard; click it and work."
+   ]
+  ],
+  "_talk_bilal#3": [
+   [
+    "Bilal",
+    "Straight posts, true rails — I saw it from the road. Fine work, traveler."
+   ],
+   [
+    "Bilal",
+    "Thirty years that fence leaned, and nobody mended it. That's how a valley drifts apart: one small job at a time. And how it comes back, too."
+   ]
+  ],
+  "_talk_bilal#4": [
+   [
+    "Bilal",
+    "For the fence: {stage_text}"
+   ]
+  ],
+  "_talk_bilal#5": [
+   [
+    "Bilal",
+    "The fence will outlast us both now. Next, the roads themselves — but that's a bigger story."
+   ]
+  ],
+  "_talk_abu_omar#0": [
+   [
+    "Abu Omar",
+    "Mind the garden beds, young one. Old men and old fences — we both need mending, in our time. Finish helping Bilal first."
+   ]
+  ],
+  "_talk_abu_omar#1": [
+   [
+    "Abu Omar",
+    "You mended the masjid fence straight and true — the whole valley saw it. So hear an old man's trouble."
+   ],
+   [
+    "Abu Omar",
+    "The fence between my garden and my daughter Layla's sewing garden fell in the winter storms. Her household says the fence is mine to rebuild. I say a shared fence is shared work. Now we barely speak."
+   ],
+   [
+    "Abu Omar",
+    "Go and hear her side — Umm Layla, at her loom in Town. Then tell me this valley still knows how to settle things."
+   ]
+  ],
+  "_talk_abu_omar#2": [
+   [
+    "Abu Omar",
+    "The fence stands again — and straighter than my pride did. Layla sent over dates this morning. First time in months."
+   ],
+   [
+    "Abu Omar",
+    "A shared fence is shared work. I knew it all along; I only needed someone patient enough to make me say it. Take this for your trouble."
+   ]
+  ],
+  "_talk_abu_omar#3": [
+   [
+    "Abu Omar",
+    "The garden, friend: {stage_text}"
+   ]
+  ],
+  "_talk_abu_omar#4": [
+   [
+    "Abu Omar",
+    "Layla and I share the watering again. A garden argues less than people do — it just grows."
+   ]
+  ],
+  "_talk_umm_layla#0": [
+   [
+    "Umm Layla",
+    "My father sent you? Stubborn old gardener. Very well — my side is short."
+   ],
+   [
+    "Umm Layla",
+    "The fence kept his goats'-worth of weeds out of my sewing garden and my grandson's feet out of his beds. It served us both. I will not rebuild it alone, and neither should he."
+   ],
+   [
+    "Umm Layla",
+    "You have the hands for it: 3 planks and 2 stone, there in the fields between our gardens. Set it straight, and this family can stop being foolish. My loom is yours for the flax, by the way — weaving waits for no argument."
+   ]
+  ],
+  "_talk_umm_layla#1": [
+   [
+    "Umm Layla",
+    "Peace be upon you. The loom is free — bring flax from the fields and I will show your hands the pattern. Cloth sells well, and Aisha binds books with it."
+   ],
+   [
+    "Umm Layla",
+    "Half the neighbourhood wears my sewing. A valley that clothes itself is a valley that lasts."
+   ]
+  ],
+  "_talk_hamza#0": [
+   [
+    "Hamza",
+    "See the road east, buried in silt? That was the river road — carts, caravans, the whole valley moving. The river took it back a little more every year."
+   ],
+   [
+    "Hamza",
+    "Clearing it is heavy Construction work — level 15 heavy. Train up first: the restoration board in the market square is the best teacher in the valley. Then come back to me."
+   ]
+  ],
+  "_talk_hamza#1": [
+   [
+    "Hamza",
+    "Your hands know building now — good. Then hear the job: five silt wash-outs block the river road east of town."
+   ],
+   [
+    "Hamza",
+    "Clear all five, then bring me 6 planks and 4 stone and we will lay the road proper again. When it stands clear, the way toward the Port is open — for the first time in thirty years."
+   ]
+  ],
+  "_talk_hamza#2": [
+   [
+    "Hamza",
+    "Planks true, stone sound. We laid the last of it this morning — walk it yourself: clear road, all the way to the valley's edge."
+   ],
+   [
+    "Hamza",
+    "Thirty years that road slept under the river's leavings. Act by act, traveler, this valley is coming back. The Port is next — when the valley is ready."
+   ]
+  ],
+  "_talk_hamza#3": [
+   [
+    "Hamza",
+    "The road, friend: {stage_text}"
+   ]
+  ],
+  "_talk_hamza#4": [
+   [
+    "Hamza",
+    "I walk the east road some evenings just to feel it under my boots again. Clear, straight, ours."
+   ]
+  ],
+  "_talk_karim#0": [
+   [
+    "Karim",
+    "The barrier keeps its own hours, friend. Roads first — then business."
+   ]
+  ],
+  "_talk_karim#1": [
+   [
+    "Karim",
+    "So the valley sends its road-mender to my harbour. Karim, of the traders' guild — my nephew Omar minds a stall in your market, I believe."
+   ],
+   [
+    "Karim",
+    "You have seen our prices by now. The guild buys the valley's catch for little, and sells the valley's own cloth back dear. That is not cruelty, traveller. That is simply the road being closed — a closed road makes everything on it precious."
+   ],
+   [
+    "Karim",
+    "Now the road is open, and I find myself... planning ahead. I could use a friend with the valley's ear. Sell through me, quietly, at my weights — and there is a good price in it for you. No one need know."
+   ]
+  ],
+  "_talk_karim#2": [
+   [
+    "Karim",
+    "The harbour, friend: {stage_text}"
+   ]
+  ],
+  "_talk_karim#3": [
+   [
+    "Karim",
+    "The day-book grows, the road stays open, and my family's balance sits in a guild ledger like a stone in a shoe. Walk carefully, traveller — and trade honestly. One of us should."
+   ]
+  ],
+  "_talk_karim#line_0": [
+   [
+    "Karim",
+    "Ten sales at the posted price, in the open, and half the harbour watched you do it. Fadi has written it all in the day-book."
+   ]
+  ],
+  "_talk_karim#line_1": [
+   [
+    "Karim",
+    "You took my quiet price once — and then traded in daylight anyway. Hm. Perhaps that is the shape of you: you take a man's measure before you judge him. The guild will not forget either thing. I am not sure I will, either."
+   ]
+  ],
+  "_talk_karim#line_2": [
+   [
+    "Karim",
+    "You named our practice in the open square, and the fishers repeated it at their nets. Prices are already... being discussed, upstairs. You are either brave or new. Possibly both."
+   ]
+  ],
+  "_talk_karim#line_3": [
+   [
+    "Karim",
+    "Honest weights. You refused me to my face and then proved the refusal at the counter. My father traded so, before the guild held our family's balance over him. I had almost forgotten a man could."
+   ]
+  ],
+  "_talk_karim#line_4": [
+   [
+    "Karim",
+    "Take the guild's coin for your trouble — earned, whatever else we are. We will speak again, traveller. The road sees to that."
+   ]
+  ],
+  "_on_karim_choice#0": [
+   [
+    "Karim",
+    "Smart. The guild remembers who eats at its table. Sell at Fadi's counter when you trade here — the day-book is... flexible, for friends."
+   ],
+   [
+    "Karim",
+    "Run along to your market now. Give my nephew my regards. Tell him his uncle prospers."
+   ]
+  ],
+  "_on_karim_choice#1": [
+   [
+    "Karim",
+    "Careful, traveller. Men have lost their stalls for less than naming the guild's weights in the open."
+   ],
+   [
+    "Karim",
+    "...And yet. Say it again where the fishers can hear you, sometime. Go on — Omar will want to hear how his uncle took it."
+   ]
+  ],
+  "_on_karim_choice#2": [
+   [
+    "Karim",
+    "Honest weights? In this market? ...My father traded on honest weights, before the guild held our family's balance over him. I had almost forgotten the sound of it."
+   ],
+   [
+    "Karim",
+    "Go on, then. Omar will enjoy this story more than I did."
+   ]
+  ],
+  "_talk_nura#0": [
+   [
+    "Nura",
+    "A month off the boat, and the guild already charges me harbour prices for harbour thread. Deal with Karim by the guild hall first — then we will talk sails."
+   ]
+  ],
+  "_talk_nura#1": [
+   [
+    "Nura",
+    "You are the road-mender Omar writes about. I am Nura — I came in on the last boat that bothered, and I mean to weave this port's sails myself."
+   ],
+   [
+    "Nura",
+    "The loft is up, but the guild sells sailcloth like it was silk, so the fishers patch rags and curse. Weave me 3 sailcloth at my loft — Umm Layla's cloth, doubled — and catch 5 mackerel off the docks for the crews, and we will show this harbour another way to work."
+   ]
+  ],
+  "_talk_nura#2": [
+   [
+    "Nura",
+    "Sailcloth — true, tight, and ours. And mackerel for the crews! You should have seen old Yusuf-the-younger's face — no relation — when I handed him a whole sail and a hot supper both."
+   ],
+   [
+    "Nura",
+    "The fishers are talking, traveller. A port that feeds and clothes itself does not need the guild's permission. Take this — you have earned it twice over."
+   ]
+  ],
+  "_talk_nura#3": [
+   [
+    "Nura",
+    "The sails, friend: {stage_text}"
+   ]
+  ],
+  "_talk_nura#4": [
+   [
+    "Nura",
+    "Three boats fly my sails already. The guild factor asked who wove them, and the whole dock answered at once. I could get used to this harbour."
+   ]
+  ],
+  "_talk_idris#0": [
+   [
+    "Idris",
+    "Mind the cord — there. Peace be upon you. Idris, of the library. I measure the valley's roads, since nobody else has bothered for thirty years."
+   ],
+   [
+    "Idris",
+    "See the brass-plated posts? Six of them — masjid hill, the town's north edge, the fields, the harbour, and two in the Pass. Survey each one for me: stand at the post, take the sighting, note the bearing. My notebook grows, and your feet learn the valley."
+   ],
+   [
+    "Idris",
+    "Survey them all, and no road here will ever feel long again. That is the whole of my craft, traveller — knowing exactly where you are."
+   ]
+  ],
+  "_talk_idris#1": [
+   [
+    "Idris",
+    "Every post surveyed, every bearing true. My notebook is the first honest map of this valley in thirty years — and half of it is your handwriting."
+   ]
+  ],
+  "_talk_idris#2": [
+   [
+    "Idris",
+    "Posts surveyed: %d of %d. The brass plates shine where the work is done. Keep walking, traveller — the valley is smaller than it looks, once it is measured."
+   ]
+  ],
+  "_talk_uthman#0": [
+   [
+    "Master Uthman",
+    "Mind the anvil. Uthman, forge-master — though a master of what, these days? No ore comes down the road, no orders come up it. I keep the forge the way you keep a grave tidy."
+   ],
+   [
+    "Master Uthman",
+    "Hamza in the valley talks of reopening everything. Young men and their roads. We shall see."
+   ]
+  ],
+  "_talk_uthman#1": [
+   [
+    "Master Uthman",
+    "Hamza sent you? Then the boy is serious. Very well — a test of the mountain, traveller. Mine 5 iron ore from the dark rocks here in the Pass, and smelt 3 bars at the great furnace. Bring me the bars, and I will believe in roads again."
+   ]
+  ],
+  "_talk_uthman#2": [
+   [
+    "Master Uthman",
+    "Bright bars, true iron, smelted in my own furnace. Thirty years I have waited to say this: the forge town is open for work."
+   ],
+   [
+    "Master Uthman",
+    "The great fire is lit, traveller, and it will not go out again while I have hands. Every smith in the Pass will hear of this. Take an old man's thanks — and his coin."
+   ]
+  ],
+  "_talk_uthman#3": [
+   [
+    "Master Uthman",
+    "The forge, friend: {stage_text}"
+   ]
+  ],
+  "_talk_uthman#4": [
+   [
+    "Master Uthman",
+    "Hammers by day, bright iron by night — the Pass sounds like itself again. The iron tools on my anvil are yours to make, any time."
+   ]
+  ],
+  "_talk_hamza_p3#0": [
+   [
+    "Hamza",
+    "The Port breathes again — now look north. The spring storms brought half the mountain down across the Pass road, and there it sits."
+   ],
+   [
+    "Hamza",
+    "Clearing it is a miner's work: Mining 20 to read the stone, Smithing 12 to know what your tools can take. Clear the rockfall on the north road, then come back and tell me the forge town has a road again."
+   ]
+  ],
+  "_talk_hamza_p3#1": [
+   [
+    "Hamza",
+    "The rockfall is down and the road runs north! I stood at the town wall and watched the dust settle. The forge town has slept long enough."
+   ],
+   [
+    "Hamza",
+    "Which brings me to the real ask — but first, your reward. Earned, every coin."
+   ]
+  ],
+  "_talk_hamza_p3#2": [
+   [
+    "Hamza",
+    "The Pass, friend: {stage_text}"
+   ]
+  ],
+  "_talk_hamza_p3#3": [
+   [
+    "Hamza",
+    "Now the forge town itself. Master Uthman keeps his forge out of habit — no ore, no orders, no fire worth the name. Go up and speak with him."
+   ],
+   [
+    "Hamza",
+    "If anyone can talk that old mountain into working again, it is the person who has reopened every road it owns."
+   ]
+  ],
+  "_talk_hamza_p3#4": [
+   [
+    "Hamza",
+    "The forge town, friend: {stage_text}"
+   ]
+  ],
+  "_start_cook#0": [
+   [
+    "Bakery oven",
+    "You have nothing to cook. The pond is full of trout, the harbour runs with mackerel, the fields grow wheat, and the Deep Forest holds game — for those who have taken the lesson."
+   ]
+  ],
+  "_talk_abu_khalid#0": [
+   [
+    "Abu Khalid",
+    "Word came down the mountain: the Port road runs again. But south of the Port the desert road is dead — its wells silted, its palms untended. No caravan dares it."
+   ],
+   [
+    "Abu Khalid",
+    "That road is farming country at heart: water, wells and green things. When your Farming reaches 25, come back to me. There is a road to bring back to life."
+   ]
+  ],
+  "_talk_abu_khalid#1": [
+   [
+    "Abu Khalid",
+    "Then you have the hands for it. South of the Port, the Oasis Road waits behind its gate — Farming 25 and Herbalism 15 it asks, and the Port open behind you."
+   ],
+   [
+    "Abu Khalid",
+    "Two wells stand on that road, both dry. Mend them, and the desert becomes a road again. Yasir at the caravanserai will have more work when the water runs."
+   ]
+  ],
+  "_talk_abu_khalid#2": [
+   [
+    "Abu Khalid",
+    "The gate stands open — the carter brought me word. Then to the wells: two of them, along the road. Stone for the first; stone and planks for the second."
+   ]
+  ],
+  "_talk_abu_khalid#3": [
+   [
+    "Abu Khalid",
+    "The Oasis Road gate stands on the Port's south street. Farming 25, Herbalism 15, and the Port open — the road itself will teach you why it asks all three."
+   ]
+  ],
+  "_talk_abu_khalid#4": [
+   [
+    "Abu Khalid",
+    "Two wells, traveller. The road drinks or it dies — it is that simple, and that hard."
+   ]
+  ],
+  "_talk_abu_khalid#5": [
+   [
+    "Abu Khalid",
+    "Both wells. Both! You can taste it in the air off the desert, traveller — green coming back."
+   ],
+   [
+    "Abu Khalid",
+    "Take this, and Yasir's thanks when you reach him. The Oasis Road is a road again."
+   ]
+  ],
+  "_talk_abu_khalid#6": [
+   [
+    "Abu Khalid",
+    "Peace be upon you. These fields fed the whole valley once — wheat, flax, herbs, all of it. The soil is still good. It only wants hands."
+   ],
+   [
+    "Abu Khalid",
+    "Click a plot to plant wheat. It ripens while you work elsewhere — come back and harvest. Saw your logs into planks at Bilal's bench; the valley always needs planks."
+   ]
+  ],
+  "_talk_abdullah#0": [
+   [
+    "Shaykh Abdullah",
+    "Peace be upon you. You have the look of someone the forest has called to. Salim guards his condition well — and he is right to."
+   ],
+   [
+    "Shaykh Abdullah",
+    "Sit, then. The lesson of zabiha — the proper taking of an animal's life for food — is short, and it is not mine to improvise."
+   ],
+   [
+    "Shaykh Abdullah",
+    "[PLACEHOLDER — the zabiha lesson itself, to be supplied by the owner. No religious text is written into the game.]"
+   ],
+   [
+    "Shaykh Abdullah",
+    "That is the lesson, as it was taught to me. Take only what you need, waste nothing, and let no creature suffer needlessly at your hand. Go — Salim will want to hear that you have sat with me."
+   ]
+  ],
+  "_talk_abdullah#1": [
+   [
+    "Shaykh Abdullah",
+    "You carry the lesson with you now. The forest will know it in how you walk there."
+   ],
+   [
+    "Shaykh Abdullah",
+    "And when your hands rest, let your mind work: the study desk in the library is open to you, and Umm Maryam keeps the books. Scholarship is also a road, traveller — it only leads inward."
+   ]
+  ],
+  "_talk_umm_maryam#0": [
+   [
+    "Umm Maryam",
+    "A bound book! Aisha's stitching, unless my eyes deceive me. Knowledge travels best in good covers."
+   ],
+   [
+    "Umm Maryam",
+    "The study desk is yours whenever you wish it. What the valley knows, it keeps here — recipes, yields, and the counsel of people who have already made your mistakes."
+   ]
+  ],
+  "_talk_umm_maryam#1": [
+   [
+    "Umm Maryam",
+    "Welcome to the library, traveller. I keep the valley's books — and, some days, its memory."
+   ],
+   [
+    "Umm Maryam",
+    "Sit at the study desk a while. Scholarship will not mend a fence or survey a road — it does better: it teaches your hands new work, and your tongue the right words for hard conversations."
+   ]
+  ],
+  "_talk_salim#0": [
+   [
+    "Salim",
+    "You have seen the tree line north of the masjid — the Deep Forest. Old oaks, rare herbs... and game, traveller. Real game."
+   ],
+   [
+    "Salim",
+    "...And you have already sat with the shaykh? Then you carry his condition already. The gate still asks Woodcutting 20 of you — the forest is no place for a blunt axe and a soft arm. Open it, and step through."
+   ]
+  ],
+  "_talk_salim#1": [
+   [
+    "Salim",
+    "You have seen the tree line north of the masjid, then. The Deep Forest. Old oaks, herbs that grow nowhere else — and game, traveller. Real game."
+   ],
+   [
+    "Salim",
+    "But hear my condition, because it is not mine alone: no one hunts in that forest untaught. Shaykh Abdullah gives the zabiha lesson at the masjid. Sit with him first. Then Woodcutting 20 for the gate, and the forest is yours."
+   ]
+  ],
+  "_talk_salim#2": [
+   [
+    "Salim",
+    "The shaykh first, traveller. The masjid, any hour. No lesson, no hunting — that is the condition."
+   ]
+  ],
+  "_talk_salim#3": [
+   [
+    "Salim",
+    "The shaykh has taught you — I can hear it in how you speak of it. Now the gate: Woodcutting 20, on the street north of the masjid. Open it and walk in. I will know."
+   ]
+  ],
+  "_talk_salim#4": [
+   [
+    "Salim",
+    "The gate, traveller. North street, through the tree line. The forest is waiting."
+   ]
+  ],
+  "_talk_salim#5": [
+   [
+    "Salim",
+    "The forest provides for the taught and the patient. Track the signs, take only what you need, and cook the meat well."
+   ],
+   [
+    "Salim",
+    "Pelts fetch their best price at the forester's stall, in the trees themselves. Funny, that."
+   ]
+  ],
+  "_talk_salim#6": [
+   [
+    "Salim",
+    "The pond trout bite best when the water is calm. Click a fishing spot and be patient — the fish come to you."
+   ],
+   [
+    "Salim",
+    "Cook your catch at Khadijah's oven in Town. A full belly keeps your Resolve up."
+   ]
+  ],
+  "_talk_omar_p4#0": [
+   [
+    "Omar",
+    "The Pass is open, the furnace lit — and now the guild squeezes the Port road. Their enforcers stop every cart between here and the sea and 'inspect' half the load into their own sacks."
+   ],
+   [
+    "Omar",
+    "I need a caravan run to the Port, run by someone they cannot frighten. Load trade goods at my cart — by the market — and walk the road. If they come, they come. Deliver at the Port cart."
+   ]
+  ],
+  "_talk_omar_p4#1": [
+   [
+    "Omar",
+    "My cart, by the market. Load your trade goods and walk the Port road. If the guild's men stop you — stand, yield, or run, as your Resolve tells you. The goods matter. Your skin matters more."
+   ]
+  ],
+  "_talk_omar_p4#2": [
+   [
+    "Omar",
+    "You faced them. Now finish it — deliver at the Port cart, and the road remembers who kept it open."
+   ]
+  ],
+  "_talk_omar_p4#3": [
+   [
+    "Omar",
+    "Karim was seen near the Port, traveller. Whatever the boy did on that road — hear him before the valley judges him."
+   ]
+  ],
+  "_talk_karim_p4#0": [
+   [
+    "Karim",
+    "You walked the road. Then you saw them — my 'brothers'. Did any of them hesitate, traveller? When the clubs came up... did any of them hesitate?"
+   ],
+   [
+    "Karim",
+    "One did. I know, because it was going to be me, once — standing where they stood, taking from people like you. The debt eats everything. It eats the man last."
+   ],
+   [
+    "Karim",
+    "When the valley talks about that road — and it will — what will you say about me?"
+   ]
+  ],
+  "_talk_karim_p4#1": [
+   [
+    "Karim",
+    "Yasir sent word — two ambushes, and the caravan still got through. The road talks about you now, traveller. Even the guild listens."
+   ],
+   [
+    "Karim",
+    "So hear my ask, plainly: my family's debt is the chain on all of this. I want to settle it honestly — work, coin by coin, in the open. Will you stand with me in that, or is the valley done with Karim?"
+   ]
+  ],
+  "_on_karim_q10_choice#0": [
+   [
+    "Karim",
+    "...You would say that. For me. Then let the road hear this too: Karim's hands stay clean from today. Whatever comes."
+   ]
+  ],
+  "_on_karim_q10_choice#1": [
+   [
+    "Karim",
+    "Silence. Fair. Safer than a lie, kinder than a curse. I will earn the words I want said about me."
+   ]
+  ],
+  "_on_karim_q10_choice#2": [
+   [
+    "Karim",
+    "Discards its tools... Aye. I have watched it happen to better men than me. Then I had best stop being a tool."
+   ]
+  ],
+  "_on_karim_q12_choice#0": [
+   [
+    "Karim",
+    "Then it is work, in the open, coin by coin — and when the last of it is paid, no man in this valley owes the guild anything. Thank you, traveller."
+   ]
+  ],
+  "_on_karim_q12_choice#1": [
+   [
+    "Karim",
+    "Out of it, then. I understand. The debt is mine — I will carry it the way I have carried everything. Alone."
+   ]
+  ],
+  "_on_karim_q12_choice#2": [
+   [
+    "Karim",
+    "...Cut loose. Right. Then you will see me at the guild factor's counter, traveller, and nowhere kinder. His prices will not smile at you either."
+   ]
+  ],
+  "_talk_yasir#0": [
+   [
+    "Yasir",
+    "Water. I can hear it from here — do you know, I had forgotten what the well-rope sounds like."
+   ],
+   [
+    "Yasir",
+    "Look — the gates. Marwan is opening them himself. And his young men... those are the same boys who used to take from this road. He is sending them out with tools, not clubs. Restitution, traveller: they will work off what they took, on the road crews, in the open."
+   ]
+  ],
+  "_talk_yasir#1": [
+   [
+    "Yasir",
+    "The wells run again — the road breathes. Now it must carry. I need one great run: ten goods or more, loaded at Omar's cart in the Valley, delivered to my cart here at the caravanserai."
+   ],
+   [
+    "Yasir",
+    "And hear me: the raiders know the wells are fixed. They will come for a load like that — twice, if the road is cruel. Hold, yield, or run as you must... but the caravan must get through."
+   ]
+  ],
+  "_talk_yasir#2": [
+   [
+    "Yasir",
+    "You have seen the walls east of the grove. A whole town, traveller, shut behind its own gate — thirty years of silence. Their great well went dry, and pride did the rest."
+   ],
+   [
+    "Yasir",
+    "Mend their well. Not for trade — for neighbours. 8 stone, 4 planks, 150 coins of fittings. Let them hear water again, and watch what opens."
+   ]
+  ],
+  "_talk_yasir#3": [
+   [
+    "Yasir",
+    "Ten goods, Valley cart to my cart. The raiders will come — the road is honest about that much."
+   ]
+  ],
+  "_talk_yasir#4": [
+   [
+    "Yasir",
+    "The goods are in, and the road is talking. Karim, at the Port — he asked for you by name. Hear him out."
+   ]
+  ],
+  "_talk_yasir#5": [
+   [
+    "Yasir",
+    "The great well, traveller: 8 stone, 4 planks, 150 coins of fittings. A town is waiting on the other side of that work."
+   ]
+  ],
+  "_talk_yasir#6": [
+   [
+    "Yasir",
+    "The gates stand open, the crew is on the road, and Marwan's stall does honest trade. You did not just mend a well, traveller. You re-opened a town."
+   ],
+   [
+    "Yasir",
+    "Rest now. What remains is the master work — the great projects. But that is for rested hands."
+   ]
+  ],
+  "_talk_yasir#7": [
+   [
+    "Yasir",
+    "I keep the caravanserai — beds, water, and a roof for whoever the road brings. It was the valley's front door once."
+   ],
+   [
+    "Yasir",
+    "Abu Khalid speaks of the wells. When the water runs again, come and see me. Roads and I have unfinished business."
+   ]
+  ],
+  "_talk_marwan#0": [
+   [
+    "Marwan",
+    "Thirty years I kept that gate shut, traveller. You mended a well — and somehow opened a town. My stall is yours, my prices are honest, and my boys are on your road crews, working off what they took."
+   ],
+   [
+    "Marwan",
+    "We were not raiders born. We were thirsty, and then we were ashamed, and then we were raiders. Water ended all three. Drink, and trade."
+   ]
+  ],
+  "_talk_marwan#1": [
+   [
+    "Marwan",
+    "...You should not be inside these walls. Nobody should. That is rather the point of them."
+   ]
+  ],
+  "_talk_factor#0": [
+   [
+    "Factor Hisham",
+    "The guild's counter is mine now. Karim sends his regards from the city — in writing, at guild rates for the ink."
+   ],
+   [
+    "Factor Hisham",
+    "Prices are posted. They are the guild's prices, and the guild is not a charity. You had a friendlier man here once, traveller. You chose otherwise."
+   ]
+  ],
+  "_talk_omar_p5#0": [
+   [
+    "Omar",
+    "Word came on the morning caravan, traveller: the guild is calling in its accounts. Every toll, every short weight — and my uncle's family balance, the whole stone of it, due at once."
+   ],
+   [
+    "Omar",
+    "They mean to make an example of Karim, one way or the other. Partner or warning. Go to him at the Port, before their factor does. What you have said and done on these roads — he has kept count of all of it. So has the valley."
+   ]
+  ],
+  "_talk_omar_p5#1": [
+   [
+    "Omar",
+    "Karim, at the Port, by the guild hall. Whatever the reckoning holds — the valley is watching, and so am I."
+   ]
+  ],
+  "_talk_karim_p5#0": [
+   [
+    "Karim",
+    "Partner. The word still tastes new. My counter trades at partnership terms, the town run leaves on my word, and the balance shrinks every week — honestly, in daylight. My father would not believe this page of the ledger."
+   ]
+  ],
+  "_talk_karim_p5#1": [
+   [
+    "Karim",
+    "Posted prices, fair weights, no favours asked or given. That is our arrangement, traveller, and I keep my arrangements."
+   ]
+  ],
+  "_talk_karim_p5#line_0": [
+   [
+    "Karim",
+    "So. The guild has sent its letter, traveller — my family's balance, called in full, with a factor already packing his bags for my counter. Thirty years of road, and it comes to one page of sums."
+   ]
+  ],
+  "_talk_karim_p5#line_1": [
+   [
+    "Karim",
+    "Everything I did, I did with that page hanging over my house. That is not an excuse. It is only the truth of the chain. The question the letter asks is whether I keep serving the hand that holds it."
+   ]
+  ],
+  "_talk_karim_p5#line_2": [
+   [
+    "Karim",
+    "And then I counted what the valley did. A traveller who refused my quiet price — and meant it. Who vouched for me on the road when my own 'brothers' would not. Who stood with me to settle this honestly, coin by coin, in the open."
+   ]
+  ],
+  "_talk_karim_p5#line_3": [
+   [
+    "Karim",
+    "A man does not walk away from people like that. The guild can keep its counter. I settle the balance by honest work, at honest weights — as the valley's partner, not its tax. My stall trades at partnership terms from today, and I will organize the closed-town caravan run myself. It is time that road earned for its own people."
+   ]
+  ],
+  "_talk_karim_p5#line_4": [
+   [
+    "Karim",
+    "And then I counted what the valley did... and the count came out even, traveller. Kindness here, coldness there. I do not blame you. I am not an easy man to stand beside."
+   ]
+  ],
+  "_talk_karim_p5#line_5": [
+   [
+    "Karim",
+    "So: no partnership, and no war. I keep my stall at the posted prices, I pay the guild its due in my own time, and we trade as neighbours do — fairly, and at arm's length. It is more than I had. It will have to be enough."
+   ]
+  ],
+  "_talk_karim_p5#line_6": [
+   [
+    "Karim",
+    "And then I counted what the valley did. A price taken in the dark. Silence, when a word would have cost you nothing. And a door shut in my face when I asked — plainly, once — for help."
+   ]
+  ],
+  "_talk_karim_p5#line_7": [
+   [
+    "Karim",
+    "Very well. The guild it is — all of it, with both hands. My bags are packed; the factor has my counter by morning, and his prices will teach this valley what my smile used to soften. You made your road, traveller. Walk it."
+   ]
+  ],
+  "_talk_karim_p5#line_8": [
+   [
+    "Karim",
+    "The reckoning is done, whatever it held. The valley is whole — roads, wells, gates, all of it. What remains is to sit down together and eat like it. Yusuf is already planning the table."
+   ]
+  ],
+  "_talk_yusuf_p5#0": [
+   [
+    "Imam Yusuf",
+    "Every road runs again, traveller. The wells sing, the gates stand open, and the lighthouse will not be dark much longer. There is one thing left to do, and Hassan has been waiting weeks to hear me say it."
+   ],
+   [
+    "Imam Yusuf",
+    "A feast. The whole valley at one table, in this courtyard — the way it was when I was a boy. Bring me the table's heart: 3 cooked meat, 3 cooked mackerel, 4 loaves of bread and 3 dates. Then we eat, all of us, together."
+   ]
+  ],
+  "_talk_yusuf_p5#1": [
+   [
+    "Imam Yusuf",
+    "The table is waiting, traveller: %s. Cook the meat and the mackerel at Khadijah's oven; the dates grow on the Oasis palms."
+   ]
+  ],
+  "_talk_yusuf_p5#2": [
+   [
+    "Imam Yusuf",
+    "Then let the table be filled. Look at them, traveller — every road you mended, sitting down at the end of it."
+   ],
+   [
+    "Hassan",
+    "Thirty years I have cooked for this town, and I never once set a table like this. Eat, all of you — the cook's share is watching you eat."
+   ],
+   [
+    "Khadijah",
+    "The bread came out well. The company came out better."
+   ],
+   [
+    "Bilal",
+    "Every beam in this valley is somebody's work now. That fence, that well, that lighthouse-to-be. A valley is just a hundred small mendings, eating dinner together."
+   ],
+   [
+    "Salim",
+    "The fish are running again, the forest is open, and Maroosh has stolen two dates off the end table. All is as it should be."
+   ],
+   [
+    "Omar",
+    "To the traveler who stayed. The roads remember, uncle — and so do we."
+   ],
+   [
+    "Fatimah",
+    "Drink your tea after, all of you. A full table and a full heart — the valley has both tonight."
+   ],
+   [
+    "Imam Yusuf",
+    "The valley is restored — not by a chosen one, not by a wonder. By a traveler who stayed, and worked, and ate with us. What remains is the masters' work: the great projects on the board. They wait for rested, master hands. Yours, I think."
+   ]
+  ]
+ },
+ "texts": {
+  "EXAMINE_FENCE_BROKEN": "The masjid courtyard fence — half down and leaning. It has stood here for decades.",
+  "EXAMINE_FENCE_FIXED": "The courtyard fence, mended by your own hands and standing straight again.",
+  "EXAMINE_GFENCE_BROKEN": "The shared garden fence — down in the mud where it fell, and the argument still standing.",
+  "EXAMINE_GFENCE_FIXED": "The shared garden fence, rebuilt straight. Both gardens grow better for it.",
+  "EXAMINE_WELL_BROKEN": "The town well — its rim is crumbled and the bucket is long gone. People carry water from the cistern instead.",
+  "EXAMINE_WELL_FIXED": "The town well, rim mended and bucket hanging ready. The market has its water back.",
+  "EXAMINE_GARDEN_EMPTY": "A flower bed by the courtyard — good soil, waiting to be planted.",
+  "EXAMINE_GARDEN_FLOWERS": "The courtyard flower bed in full bloom, planted through the restoration board.",
+  "EXAMINE_ROADWELL_BROKEN": "A road well on the Oasis Road — silted dry, its rope rotted through. Travellers pass it like a grave marker.",
+  "EXAMINE_ROADWELL_FIXED": "A road well on the Oasis Road, cleared and re-roped. The water below is sweet and cold.",
+  "EXAMINE_GREATWELL_BROKEN": "The closed town's great well — dry, its rim broken, its bucket long gone. A town does not close its gates over nothing.",
+  "EXAMINE_GREATWELL_FIXED": "The closed town's great well, mended by your own hands. Water again — and everything water means."
+ }
+}

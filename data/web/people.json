@@ -1,0 +1,2792 @@
+{
+ "_note": "E14 to E20 (owner's order of 22 Dec 2026): backgrounds and Calling goals, Deeds and callback lines, Nightfall scenes, Regard, camp supplies, the Ledger-keeper, the three settings and One Journey. Names, levels, gifts, prices and rewards are PROPOSED [P]. What happens is narrated by the valley's own voice; every spoken line is a placeholder for the owner to write. There are no dice, no romance and no playable story characters.",
+ "backgrounds": {
+  "caravan": {
+   "name": "Caravan Child",
+   "skills": ["Trading", "Cartography"],
+   "meets": "yasir",
+   "text": "Born between two towns, and at home on the road that joins them.",
+   "goals": [
+    {
+     "name": "Every stop on the road",
+     "text": "Visit all seven caravan posts.",
+     "goal": ["rideposts", "all"],
+     "renown": 10,
+     "xp": 60
+    },
+    {
+     "name": "Five loads home",
+     "text": "Deliver five caravans.",
+     "goal": ["tally", "deliver", 5],
+     "renown": 15,
+     "xp": 250
+    },
+    {
+     "name": "Known at the counter",
+     "text": "Fill ten standing orders at the Port.",
+     "goal": ["tally", "standing", 10],
+     "renown": 25,
+     "xp": 900
+    },
+    {
+     "name": "The long road",
+     "text": "Deliver forty caravans.",
+     "goal": ["tally", "deliver", 40],
+     "renown": 40,
+     "xp": 3000
+    }
+   ]
+  },
+  "apprentice": {
+   "name": "Guild Apprentice",
+   "skills": ["Carpentry", "Smithing"],
+   "meets": "bilal",
+   "text": "Raised at a bench, and taught to measure twice before anything else.",
+   "goals": [
+    {
+     "name": "First box of nails",
+     "text": "Forge fifty nails.",
+     "goal": ["tally", "make:nails", 50],
+     "renown": 10,
+     "xp": 60
+    },
+    {
+     "name": "On the crew",
+     "text": "Hand in twenty-five work orders.",
+     "goal": ["tally", "order", 25],
+     "renown": 15,
+     "xp": 250
+    },
+    {
+     "name": "A piece of your own",
+     "text": "Make a wardrobe.",
+     "goal": ["tally", "make:wardrobe", 1],
+     "renown": 25,
+     "xp": 900
+    },
+    {
+     "name": "Steel in the hand",
+     "text": "Smelt fifty folded steel bars.",
+     "goal": ["tally", "make:steel_bar", 50],
+     "renown": 40,
+     "xp": 3000
+    }
+   ]
+  },
+  "fisher": {
+   "name": "Fisher's Household",
+   "skills": ["Fishing", "Cooking"],
+   "meets": "salim",
+   "text": "Up before the light, with wet hands, and supper already in the net.",
+   "goals": [
+    {
+     "name": "Enough for the table",
+     "text": "Catch thirty fish.",
+     "goal": ["tally", "gather:raw_fish", 30],
+     "renown": 10,
+     "xp": 60
+    },
+    {
+     "name": "Nobody goes home hungry",
+     "text": "Cook sixty meals.",
+     "goal": ["tally", "cook", 60],
+     "renown": 15,
+     "xp": 250
+    },
+    {
+     "name": "Deep water",
+     "text": "Catch a hundred deep-water fish.",
+     "goal": ["tally", "gather:raw_deep_fish", 100],
+     "renown": 25,
+     "xp": 900
+    },
+    {
+     "name": "The harbour's own",
+     "text": "Bring in two hundred fish on the net floats.",
+     "goal": ["tally", "node:net_float", 200],
+     "renown": 40,
+     "xp": 3000
+    }
+   ]
+  },
+  "orchard": {
+   "name": "Orchard Hand",
+   "skills": ["Farming", "Herbalism"],
+   "meets": "abu_khalid",
+   "text": "Taught that a tree is planted for whoever comes after.",
+   "goals": [
+    {
+     "name": "A field cut clean",
+     "text": "Harvest sixty wheat.",
+     "goal": ["tally", "gather:wheat", 60],
+     "renown": 10,
+     "xp": 60
+    },
+    {
+     "name": "The herb basket",
+     "text": "Gather forty herbs.",
+     "goal": ["tally", "gather:herbs", 40],
+     "renown": 15,
+     "xp": 250
+    },
+    {
+     "name": "Terrace and grove",
+     "text": "Pick eighty olives.",
+     "goal": ["tally", "gather:olives", 80],
+     "renown": 25,
+     "xp": 900
+    },
+    {
+     "name": "The rare ones",
+     "text": "Gather a hundred rare herbs.",
+     "goal": ["tally", "node:rare_herb", 100],
+     "renown": 40,
+     "xp": 3000
+    }
+   ]
+  },
+  "student": {
+   "name": "Student of the Library",
+   "skills": ["Scholarship", "Crafting"],
+   "meets": "aisha",
+   "text": "Ink on the fingers, and a book lent out too long.",
+   "goals": [
+    {
+     "name": "A page a day",
+     "text": "Study fifty times.",
+     "goal": ["tally", "study", 50],
+     "renown": 10,
+     "xp": 60
+    },
+    {
+     "name": "Bound to last",
+     "text": "Bind ten books.",
+     "goal": ["tally", "make:bound_book", 10],
+     "renown": 15,
+     "xp": 250
+    },
+    {
+     "name": "What the builders knew",
+     "text": "Read all five builders' marks in the valley.",
+     "goal": ["marks", 5],
+     "renown": 25,
+     "xp": 900
+    },
+    {
+     "name": "A whole shelf",
+     "text": "Bind a hundred books.",
+     "goal": ["tally", "make:bound_book", 100],
+     "renown": 40,
+     "xp": 3000
+    }
+   ]
+  },
+  "ferryman": {
+   "name": "Ferryman's Kin",
+   "skills": ["Weaving", "Construction"],
+   "meets": "nura",
+   "text": "Someone in the family always had a rope in one hand, and the far bank in view.",
+   "goals": [
+    {
+     "name": "Canvas",
+     "text": "Sew five sailcloths.",
+     "goal": ["tally", "make:sailcloth", 5],
+     "renown": 10,
+     "xp": 60
+    },
+    {
+     "name": "Afloat again",
+     "text": "Finish First Boat.",
+     "goal": ["quest", "first_boat"],
+     "renown": 15,
+     "xp": 250
+    },
+    {
+     "name": "Both banks mended",
+     "text": "Hand in sixty work orders.",
+     "goal": ["tally", "order", 60],
+     "renown": 25,
+     "xp": 900
+    },
+    {
+     "name": "A fleet",
+     "text": "Sew a hundred sailcloths.",
+     "goal": ["tally", "make:sailcloth", 100],
+     "renown": 40,
+     "xp": 3000
+    }
+   ]
+  }
+ },
+ "affinity": 0.05,
+ "deeds": [
+  {
+   "id": "quiet_price",
+   "name": "The quiet price",
+   "text": "Took Karim's quiet price.",
+   "from": ["choice", "guilds_price", "quiet"]
+  },
+  {
+   "id": "honest_weights",
+   "name": "Honest weights",
+   "text": "Refused Karim's quiet price.",
+   "from": ["choice", "guilds_price", "refuse"]
+  },
+  {
+   "id": "open_challenge",
+   "name": "Said in the square",
+   "text": "Challenged the guild openly.",
+   "from": ["choice", "guilds_price", "open"]
+  },
+  {
+   "id": "vouched",
+   "name": "A word for Karim",
+   "text": "Vouched for Karim after the road.",
+   "from": ["choice", "enforcers_road", "vouch"]
+  },
+  {
+   "id": "kept_silent",
+   "name": "Nothing said",
+   "text": "Said nothing about Karim, either way.",
+   "from": ["choice", "enforcers_road", "nothing"]
+  },
+  {
+   "id": "warned",
+   "name": "A fair warning",
+   "text": "Warned Karim what the guild does with its tools.",
+   "from": ["choice", "enforcers_road", "warn"]
+  },
+  {
+   "id": "settled",
+   "name": "Settled honestly",
+   "text": "Helped Karim settle his debts honestly.",
+   "from": ["choice", "caravan_through", "help"]
+  },
+  {
+   "id": "stayed_out",
+   "name": "Not your business",
+   "text": "Stayed out of guild business.",
+   "from": ["choice", "caravan_through", "out"]
+  },
+  {
+   "id": "cut_loose",
+   "name": "Cut loose",
+   "text": "Cut Karim loose.",
+   "from": ["choice", "caravan_through", "cut"]
+  },
+  {
+   "id": "grain_kept",
+   "name": "The full store",
+   "text": "Told Omar to keep the spare grain for a bad year.",
+   "from": ["flag", "deed_grain_kept"]
+  },
+  {
+   "id": "grain_shared",
+   "name": "The shared harvest",
+   "text": "Told Omar to sell the spare grain cheaply now.",
+   "from": ["flag", "deed_grain_shared"]
+  },
+  {
+   "id": "well_first",
+   "name": "Water first",
+   "text": "Told Hamza to mend the well before the road.",
+   "from": ["flag", "deed_well_first"]
+  },
+  {
+   "id": "road_first",
+   "name": "The road first",
+   "text": "Told Hamza to mend the road before the well.",
+   "from": ["flag", "deed_road_first"]
+  },
+  {
+   "id": "taught_here",
+   "name": "Taught at the bench",
+   "text": "Told Bilal to keep his apprentice in the valley.",
+   "from": ["flag", "deed_taught_here"]
+  },
+  {
+   "id": "sent_out",
+   "name": "Sent out to learn",
+   "text": "Told Bilal to send his apprentice out to learn.",
+   "from": ["flag", "deed_sent_out"]
+  }
+ ],
+ "recall": {
+  "v1": [
+   ["honest_weights", "The measure is true. Abu Khalid says that you would know about that."],
+   ["quiet_price", "The measure is true. Abu Khalid does not mention quiet prices, but he levels it twice."]
+  ],
+  "v2": [
+   ["open_challenge", "She stamps a second piece, and gives it to you: for speaking up in the square, she says with a look."],
+   ["honest_weights", "She stamps a second piece, with a pair of level scales scratched beside it."]
+  ],
+  "p1": [
+   ["vouched", "Nura has heard who vouched for Karim. She counts the needles once, and not twice."],
+   ["warned", "Nura has heard that you gave Karim fair warning. The harbour thinks well of it."]
+  ],
+  "p2": [
+   ["honest_weights", "Fadi asks you to hold the book while he counts. You are known for honest weights."],
+   ["quiet_price", "Fadi holds the book himself while he counts."]
+  ],
+  "m1": [
+   ["road_first", "He asks whether you came up by the mended road, and is pleased that you did."],
+   ["well_first", "He asks after the mended well, and is pleased with the answer."]
+  ],
+  "m2": [
+   ["well_first", "He used this very line on the well curb, the week that you chose the well."],
+   ["road_first", "He could have used this line on the road, the week that you chose the road."]
+  ],
+  "o1": [
+   ["settled", "One entry is in Karim's hand, from after you helped him. It is paid in full."],
+   ["cut_loose", "One entry is in Karim's hand. It stops halfway down the page."],
+   ["stayed_out", "One entry is in Karim's hand. You stayed out of that, and Yasir turns the page."]
+  ],
+  "o2": [
+   ["grain_shared", "She cuts you a date with it. The cheap grain reached even here, she remembers."],
+   ["grain_kept", "She cuts you a date with it. There is grain put by for a bad year, she has heard."]
+  ],
+  "f1": [
+   ["kept_silent", "He does not ask what you make of the names. You are known for keeping quiet."],
+   ["vouched", "He adds your name to the page. Somebody who vouches for others can be vouched for."]
+  ],
+  "f2": [
+   ["taught_here", "Bilal's apprentice is next on the list for it."],
+   ["sent_out", "Bilal's apprentice asked for it before leaving. She will send it on."]
+  ],
+  "mini_comb": [
+   ["honest_weights", "Umm Layla gives you a full measure of thread as well. Honest weights go both ways."],
+   ["quiet_price", "Umm Layla has heard about the quiet price. She thanks you all the same."]
+  ],
+  "mini_satchel": [
+   ["open_challenge", "There is a copy of what you said in the square among the pages. Aisha wrote it down."],
+   ["kept_silent", "There is a page about the guild, with a gap where nobody would say what happened."]
+  ],
+  "mini_level": [
+   ["road_first", "Hamza lays the level on the mended road. The bubble sits dead centre."],
+   ["well_first", "Hamza lays the level on the new well curb. The bubble sits dead centre."]
+  ]
+ },
+ "regard": {
+  "tiers": [
+   [20, "Known"],
+   [45, "Trusted"],
+   [75, "Close"]
+  ],
+  "max": 100,
+  "quest": 12,
+  "mini": 10,
+  "returned": 10,
+  "commission": 10,
+  "letter": 8,
+  "gift": 3,
+  "best": 6,
+  "price": 0.05,
+  "people": {
+   "yusuf": {
+    "liked": ["dates", "milk", "honey"],
+    "best": "bound_book",
+    "commission": {
+     "name": "Lamp oil for the hall",
+     "items": {
+      "lamp_oil": 10
+     },
+     "coins": 260,
+     "xp": {
+      "Construction": 500
+     }
+    }
+   },
+   "karim": {
+    "liked": ["herb_tea", "dates"],
+    "best": "copied_ledger",
+    "price": {
+     "shop": "port",
+     "at": "the Port"
+    }
+   },
+   "bilal": {
+    "liked": ["cooked_fish", "bread", "herb_tea"],
+    "best": "hardwood",
+    "commission": {
+     "name": "Trestles for the workshop",
+     "items": {
+      "planks": 40,
+      "nails": 40
+     },
+     "coins": 900,
+     "xp": {
+      "Carpentry": 1200
+     }
+    }
+   },
+   "omar": {
+    "liked": ["dates", "bread", "herb_tea"],
+    "best": "route_map",
+    "price": {
+     "shop": "omar",
+     "at": "Omar's shop"
+    }
+   },
+   "hamza": {
+    "liked": ["road_meal", "herb_tea", "cooked_meat"],
+    "best": "steel_bar",
+    "commission": {
+     "name": "A coping for the bridge",
+     "items": {
+      "cut_stone": 12,
+      "lime_plaster": 6
+     },
+     "coins": 1000,
+     "xp": {
+      "Construction": 1500
+     }
+    }
+   },
+   "abu_khalid": {
+    "liked": ["olives", "honey", "bread"],
+    "best": "herb_bundle",
+    "commission": {
+     "name": "A gate for the top field",
+     "items": {
+      "oak_timber": 8,
+      "iron_fittings": 4
+     },
+     "coins": 800,
+     "xp": {
+      "Farming": 1200
+     }
+    }
+   },
+   "salim": {
+    "liked": ["herb_tea", "bread", "dates"],
+    "best": "sailcloth",
+    "price": {
+     "shop": "port",
+     "at": "the Port"
+    }
+   },
+   "yasir": {
+    "liked": ["herb_tea", "milk", "cooked_meat"],
+    "best": "valley_chart",
+    "price": {
+     "shop": "oasis",
+     "at": "Huda's stall"
+    }
+   },
+   "tariq": {
+    "liked": ["cooked_meat", "honey", "herb_tea"],
+    "best": "pelt",
+    "price": {
+     "shop": "forest",
+     "at": "the hunters' stall"
+    }
+   },
+   "marwan": {
+    "liked": ["olives", "bread", "milk"],
+    "best": "lime_plaster",
+    "price": {
+     "shop": "town",
+     "at": "the town in the east"
+    }
+   },
+   "sakina": {
+    "liked": ["honey", "dates", "milk"],
+    "best": "agate",
+    "commission": {
+     "name": "Forty tiles, all alike",
+     "items": {
+      "clay": 40,
+      "lime_plaster": 4
+     },
+     "coins": 700,
+     "xp": {
+      "Crafting": 1200
+     }
+    }
+   },
+   "umm_layla": {
+    "liked": ["herb_tea", "honey", "wool"],
+    "best": "turquoise",
+    "commission": {
+     "name": "Blankets for the Guest Rooms",
+     "items": {
+      "cloth": 20,
+      "wool": 20
+     },
+     "coins": 900,
+     "xp": {
+      "Weaving": 1400
+     }
+    }
+   },
+   "fatimah": {
+    "liked": ["honey", "milk", "herbs"],
+    "best": "pressed_atlas",
+    "commission": {
+     "name": "A winter's teas",
+     "items": {
+      "herb_tea": 20
+     },
+     "coins": 700,
+     "xp": {
+      "Herbalism": 1200
+     }
+    }
+   },
+   "khadijah": {
+    "liked": ["dates", "milk", "herb_tea"],
+    "best": "lattice_panel",
+    "commission": {
+     "name": "A table for the long room",
+     "items": {
+      "hardwood": 10,
+      "nails": 20
+     },
+     "coins": 900,
+     "xp": {
+      "Carpentry": 1200
+     }
+    }
+   },
+   "aisha": {
+    "liked": ["dates", "herb_tea", "honey"],
+    "best": "bound_book",
+    "commission": {
+     "name": "Ten blank books",
+     "items": {
+      "bound_book": 10
+     },
+     "coins": 900,
+     "xp": {
+      "Scholarship": 1400
+     }
+    }
+   },
+   "nura": {
+    "liked": ["cooked_fish", "dates", "herb_tea"],
+    "best": "oak_timber",
+    "commission": {
+     "name": "A suit of sails",
+     "items": {
+      "sailcloth": 16
+     },
+     "coins": 1000,
+     "xp": {
+      "Weaving": 1400
+     }
+    }
+   }
+  },
+  "moved": {
+   "quiet_price": {
+    "omar": -6,
+    "karim": 6
+   },
+   "honest_weights": {
+    "omar": 8,
+    "yusuf": 6
+   },
+   "open_challenge": {
+    "omar": 10,
+    "marwan": 6,
+    "karim": -4
+   },
+   "vouched": {
+    "karim": 12
+   },
+   "kept_silent": {
+    "omar": -2
+   },
+   "warned": {
+    "karim": 6,
+    "yasir": 4
+   },
+   "settled": {
+    "karim": 14,
+    "yasir": 8
+   },
+   "stayed_out": {},
+   "cut_loose": {
+    "karim": -20,
+    "omar": 2
+   },
+   "grain_kept": {
+    "omar": 6,
+    "abu_khalid": 4
+   },
+   "grain_shared": {
+    "fatimah": 6,
+    "umm_layla": 4
+   },
+   "well_first": {
+    "khadijah": 6,
+    "tariq": 4
+   },
+   "road_first": {
+    "hamza": 6,
+    "yasir": 4
+   },
+   "taught_here": {
+    "bilal": 6
+   },
+   "sent_out": {
+    "bilal": 4,
+    "nura": 4
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "keys",
+   "who": "yusuf",
+   "when": [
+    ["quest", "new_keys"]
+   ],
+   "beat": "There is a knock while the lamp is still low. Imam Yusuf stands on the step with a loaf under a cloth.",
+   "close": "He leaves the bread, and goes home by the pond.",
+   "recall": [
+    ["honest_weights", "He mentions the guild, and your answer to it. It was talked about after the prayer."],
+    ["quiet_price", "He mentions the guild, and does not press you about the price."]
+   ]
+  },
+  {
+   "id": "grain",
+   "who": "omar",
+   "when": [
+    ["quests", 4]
+   ],
+   "beat": "Omar has come across the square with a slate in his hand and flour on his sleeves.",
+   "close": "He writes your answer at the bottom of the slate, and thanks you for it.",
+   "recall": [
+    ["open_challenge", "He has not had a quiet week since you spoke up in the square, and does not seem to mind."],
+    ["honest_weights", "You would not take the quiet price, so he trusts you with this."],
+    ["quiet_price", "He knows about the quiet price. He is asking you all the same."]
+   ],
+   "choice": {
+    "prompt": "What should be done with the spare grain?",
+    "options": [
+     ["grain_kept", "Keep it for a bad year", "In the morning there is a new lock on the grain store, and the store is full."],
+     ["grain_shared", "Sell it cheaply, now", "In the morning there is a queue at the counter, and everyone in it goes home with a full sack."]
+    ]
+   }
+  },
+  {
+   "id": "wellroad",
+   "who": "hamza",
+   "when": [
+    ["quest", "silted_road"]
+   ],
+   "beat": "Hamza does not sit down. He has walked up from the forge with a measuring line still over his shoulder.",
+   "close": "He winds the line up as he goes, and is at work before sunrise.",
+   "recall": [
+    ["grain_kept", "He says that you had an answer for Omar, and that it was a sound one."],
+    ["grain_shared", "He has eaten well this week, he tells you: half the valley has, since you spoke to Omar."]
+   ],
+   "choice": {
+    "prompt": "There is stone for one of them. Which first?",
+    "options": [
+     ["well_first", "The well", "By the end of the week the well stands on a new curb."],
+     ["road_first", "The road", "By the end of the week the soft place in the road is gone."]
+    ]
+   }
+  },
+  {
+   "id": "prentice",
+   "who": "bilal",
+   "when": [
+    ["level", "Carpentry", 25]
+   ],
+   "beat": "Bilal turns his cap round in his hands. He has come about somebody else, he says, not himself.",
+   "close": "He puts his cap back on. He looks lighter.",
+   "recall": [
+    ["well_first", "The new well curb was the first thing his apprentice ever measured alone."],
+    ["road_first", "His apprentice carried stone for the road, that week, and did not complain once."]
+   ],
+   "choice": {
+    "prompt": "What should Bilal do for his apprentice?",
+    "options": [
+     ["taught_here", "Keep them at the bench here", "The two of them are at the workbench when you pass, and only one of them is talking."],
+     ["sent_out", "Send them out to learn elsewhere", "There is one more traveller on the morning caravan, with a new plane wrapped in a shirt."]
+    ]
+   }
+  },
+  {
+   "id": "sender_1",
+   "who": "umm_maryam",
+   "when": [
+    ["letters", 3]
+   ],
+   "beat": "Umm Maryam is at the door, with sealing wax on her thumb. She has not hidden it, and she sees you see it.",
+   "close": "She has the next one half written, and will say nothing about it.",
+   "recall": [
+    ["vouched", "She chose you for the letters after you spoke for Karim. Someone who will do that will bring things back."],
+    ["kept_silent", "She chose you for the letters because you can hold your tongue."],
+    ["warned", "She chose you for the letters after she heard that you had warned Karim."]
+   ]
+  },
+  {
+   "id": "sender_2",
+   "who": "idris",
+   "when": [
+    ["letters", 8]
+   ],
+   "beat": "Idris has brought the big chart, the one that never leaves the library. Every place a letter sent you has a small cross on it.",
+   "close": "He rolls the chart up again. The crosses make a line round the whole valley.",
+   "recall": [
+    ["settled", "There is a cross by the caravanserai that no letter sent you to. It marks where you settled things with Karim."],
+    ["stayed_out", "He leaves the caravanserai blank. That was not your business, and you had said so."],
+    ["cut_loose", "There is a gap at the caravanserai, and he does not explain it."]
+   ]
+  },
+  {
+   "id": "after_feast",
+   "who": "yusuf",
+   "when": [
+    ["flag", "story"]
+   ],
+   "beat": "The long table is still standing in the court. Imam Yusuf has walked over with the last of the dates.",
+   "close": "He leaves the bowl on the sill, and the door open behind him, as people do here now.",
+   "recall": [
+    ["settled", "Karim washed the dishes, he tells you, and it took him until midnight."],
+    ["stayed_out", "Two people asked after Karim. Nobody had an answer for them."],
+    ["cut_loose", "One place at the table was never taken, and they left it laid."]
+   ]
+  },
+  {
+   "id": "water",
+   "who": "fatimah",
+   "when": [
+    ["cave", "back", "all"]
+   ],
+   "beat": "Fatimah has carried a kettle all the way from the masjid without spilling it. The water in it ran under the whole valley to get here.",
+   "close": "The tea is clear, and tastes of nothing but tea.",
+   "recall": [
+    ["well_first", "She says the well you had mended first is running higher now."],
+    ["road_first", "She did not spill any, she says, because the road is so good."],
+    ["honest_weights", "She pours two cups to exactly the same line. Honest measure."]
+   ]
+  },
+  {
+   "id": "own_bilal",
+   "who": "bilal",
+   "when": [
+    ["regard", "bilal", 45]
+   ],
+   "beat": "Bilal is at the door this evening, with a stool he has mended for you.",
+   "close": "He sets it down, sits on it, gets up, and nods.",
+   "recall": [
+    ["taught_here", "The wedges are his apprentice's work."],
+    ["sent_out", "He cut the wedges himself. He is short of hands."]
+   ]
+  },
+  {
+   "id": "own_omar",
+   "who": "omar",
+   "when": [
+    ["regard", "omar", 45]
+   ],
+   "beat": "Omar is at the door this evening, with a jar of the good olives.",
+   "close": "He puts it where you will find it at breakfast.",
+   "recall": [
+    ["grain_kept", "The store is still full. He tells you the figure."],
+    ["grain_shared", "People still speak of the cheap grain, he tells you."]
+   ]
+  },
+  {
+   "id": "own_hamza",
+   "who": "hamza",
+   "when": [
+    ["regard", "hamza", 45]
+   ],
+   "beat": "Hamza is at the door this evening, with a door latch, already oiled.",
+   "close": "He fits it in the time it takes to boil water.",
+   "recall": [
+    ["road_first", "He came by the mended road, and wants you to know how long it took him."],
+    ["well_first", "He drank at the mended well on the way, and wants you to know how it tasted."]
+   ]
+  },
+  {
+   "id": "own_abu_khalid",
+   "who": "abu_khalid",
+   "when": [
+    ["regard", "abu_khalid", 45]
+   ],
+   "beat": "Abu Khalid is at the door this evening, with the first ears of the new wheat.",
+   "close": "He hangs them over the lintel, where they will dry.",
+   "recall": [
+    ["grain_shared", "He remembers which year everyone had bread."],
+    ["grain_kept", "He remembers who thought of the bad years."]
+   ]
+  },
+  {
+   "id": "own_salim",
+   "who": "salim",
+   "when": [
+    ["regard", "salim", 45]
+   ],
+   "beat": "Salim is at the door this evening, with a fish, and an opinion about the weather.",
+   "close": "He is right about both.",
+   "recall": [
+    ["settled", "Karim caught it, he admits."],
+    ["cut_loose", "He is fishing alone more than he used to."]
+   ]
+  },
+  {
+   "id": "own_yasir",
+   "who": "yasir",
+   "when": [
+    ["regard", "yasir", 45]
+   ],
+   "beat": "Yasir is at the door this evening, with a small sack of coffee from a road you have not walked.",
+   "close": "He drinks it with you, standing, like a man whose camels are waiting.",
+   "recall": [
+    ["warned", "He asks what you said to Karim that day, and thinks about the answer."],
+    ["kept_silent", "He says that a quiet person on a road is worth two loud ones."]
+   ]
+  },
+  {
+   "id": "own_tariq",
+   "who": "tariq",
+   "when": [
+    ["regard", "tariq", 45]
+   ],
+   "beat": "Tariq is at the door this evening, with an oak seedling in a clay pot.",
+   "close": "He shows you which side of it wants the sun.",
+   "recall": [
+    ["well_first", "It has been watered from the mended well."],
+    ["road_first", "It rode here on the mended road without losing a leaf."]
+   ]
+  },
+  {
+   "id": "own_marwan",
+   "who": "marwan",
+   "when": [
+    ["regard", "marwan", 45]
+   ],
+   "beat": "Marwan is at the door this evening, with a key to a door that has no wall round it any more.",
+   "close": "He thought somebody should have it.",
+   "recall": [
+    ["open_challenge", "They heard you all the way inside the walls, he says: the day somebody challenged the guild."],
+    ["quiet_price", "Inside the walls, he says, they knew all about quiet prices."]
+   ]
+  },
+  {
+   "id": "own_sakina",
+   "who": "sakina",
+   "when": [
+    ["regard", "sakina", 45]
+   ],
+   "beat": "Sakina is at the door this evening, with two cups from the same clay.",
+   "close": "She has kept a third.",
+   "recall": [
+    ["honest_weights", "Each holds exactly what the other holds. You would want to know, she thinks."],
+    ["quiet_price", "One is a little smaller. She says nothing about it, and nor do you."]
+   ]
+  },
+  {
+   "id": "own_umm_layla",
+   "who": "umm_layla",
+   "when": [
+    ["regard", "umm_layla", 45]
+   ],
+   "beat": "Umm Layla is at the door this evening, with a shawl with one thread the wrong colour, so that you will know it is yours.",
+   "close": "She shows you where the thread is.",
+   "recall": [
+    ["settled", "Karim wears one too, now."],
+    ["stayed_out", "She does not ask you about the guild. You were clear about that."]
+   ]
+  },
+  {
+   "id": "own_fatimah",
+   "who": "fatimah",
+   "when": [
+    ["regard", "fatimah", 45]
+   ],
+   "beat": "Fatimah is at the door this evening, with something for the cough you have not got yet.",
+   "close": "She stands it on the shelf, with the label facing out.",
+   "recall": [
+    ["grain_shared", "Fewer people were ill this winter. They had bread."],
+    ["grain_kept", "She has a corner of the grain store now, for the dry herbs."]
+   ]
+  },
+  {
+   "id": "own_khadijah",
+   "who": "khadijah",
+   "when": [
+    ["regard", "khadijah", 45]
+   ],
+   "beat": "Khadijah is at the door this evening, with a story about the house, from before it was yours.",
+   "close": "She tells it from the step, looking up at the roof.",
+   "recall": [
+    ["open_challenge", "The last person to stand up in the square lived here, as it happens."],
+    ["kept_silent", "The people who lived here kept their own counsel too."]
+   ]
+  },
+  {
+   "id": "own_aisha",
+   "who": "aisha",
+   "when": [
+    ["regard", "aisha", 45]
+   ],
+   "beat": "Aisha is at the door this evening, with a page she has copied twice, by mistake.",
+   "close": "She gives you the better one.",
+   "recall": [
+    ["taught_here", "It is a joiner's manual, for Bilal's apprentice."],
+    ["sent_out", "It is a letter home, from Bilal's apprentice."]
+   ]
+  },
+  {
+   "id": "own_nura",
+   "who": "nura",
+   "when": [
+    ["regard", "nura", 45]
+   ],
+   "beat": "Nura is at the door this evening, with a rope handle for your door.",
+   "close": "She splices it on without looking at her hands.",
+   "recall": [
+    ["vouched", "She says a word for you at the harbour, as you did for Karim."],
+    ["warned", "You gave fair warning once, she says, so she will too: it is going to blow tonight."]
+   ]
+  },
+  {
+   "id": "own_yusuf",
+   "who": "yusuf",
+   "when": [
+    ["regard", "yusuf", 45]
+   ],
+   "beat": "Imam Yusuf is at the door this evening, with the spare lamp from the study.",
+   "close": "He trims it before he hands it over.",
+   "recall": [
+    ["honest_weights", "He says that honest weights are heavier than they look."],
+    ["quiet_price", "He says that a price can be paid back. He does not say how."]
+   ]
+  },
+  {
+   "id": "own_karim",
+   "who": "karim",
+   "when": [
+    ["regard", "karim", 45]
+   ],
+   "beat": "Karim is at the door this evening, with the first coin he ever overcharged.",
+   "close": "He puts it on the table, and does not take it back.",
+   "recall": [
+    ["vouched", "He has not forgotten who vouched for him."],
+    ["warned", "He has not forgotten who warned him."],
+    ["kept_silent", "He knows that you kept silent. He thinks about that too."]
+   ]
+  },
+  {
+   "id": "road_khadijah_1",
+   "who": "khadijah",
+   "when": [
+    ["regard", "khadijah", 60]
+   ],
+   "beat": "Khadijah sits on the step for once, and tells you about the wells, and who dug them.",
+   "close": "She means to go and look for herself, with the next caravan to the caravanserai.",
+   "recall": [
+    ["well_first", "You both drink from the mended well before the lamp goes out."],
+    ["road_first", "The road is good these days, and that settles it: it is time to go and look."]
+   ]
+  },
+  {
+   "id": "road_khadijah_2",
+   "who": "khadijah",
+   "when": [
+    ["regard", "khadijah", 85],
+    ["scenedone", "road_khadijah_1"]
+   ],
+   "beat": "She has unpacked a water-keeper's rod, and stood it by the door. She found it at the caravanserai, she says, where he left it.",
+   "close": "The rod goes back to the well by the caravanserai. She knocks twice on the curb, as he used to.",
+   "recall": [
+    ["well_first", "You sent the stone to the well first, that year. Her father would have done the same."],
+    ["road_first", "You sent the stone to the road first, that year. She walked on it today."]
+   ]
+  },
+  {
+   "id": "road_nura_1",
+   "who": "nura",
+   "when": [
+    ["regard", "nura", 60]
+   ],
+   "beat": "Nura spreads the drawing on your floor, and weighs down the corners with your cups.",
+   "close": "She means to go and stand there herself, east of the Oasis Road, when the wind allows.",
+   "recall": [
+    ["vouched", "You speak up for people. That is why you are being told."],
+    ["kept_silent", "You can keep a thing to yourself. That is why you are being told."]
+   ]
+  },
+  {
+   "id": "road_nura_2",
+   "who": "nura",
+   "when": [
+    ["regard", "nura", 85],
+    ["scenedone", "road_nura_1"]
+   ],
+   "beat": "There is sand in the folds of the drawing now, and a second set of lines on it, in Nura's hand.",
+   "close": "She hangs the drawing in the sail loft, at the height of a keel.",
+   "recall": [
+    ["vouched", "She has put two names on the stern, and one is Karim's. You vouched for him, so she has given him work."],
+    ["kept_silent", "She has left the name off the stern. You know how to leave a thing unsaid."]
+   ]
+  },
+  {
+   "id": "road_aisha_1",
+   "who": "aisha",
+   "when": [
+    ["regard", "aisha", 60]
+   ],
+   "beat": "Aisha has brought three books, and the same small hill is drawn at the end of each.",
+   "close": "She means to climb up and look for it herself, on the east side of the Pass.",
+   "recall": [
+    ["open_challenge", "You once said something out loud in the square that others would not. That is why you are being told."],
+    ["honest_weights", "You refused a quiet price once. That is why you are being told."]
+   ]
+  },
+  {
+   "id": "road_aisha_2",
+   "who": "aisha",
+   "when": [
+    ["regard", "aisha", 85],
+    ["scenedone", "road_aisha_1"]
+   ],
+   "beat": "Aisha has a rubbing of the rock, on her longest sheet. A hill and a star, and forty names below.",
+   "close": "She signs the newest book in the library with a hill and a star, very small, and puts it back on the shelf.",
+   "recall": [
+    ["open_challenge", "One of the forty was put out of the guild for speaking in the square. She thought you should know that it has been done before."],
+    ["honest_weights", "One of the forty was a weigher, and signed with a pair of level scales."]
+   ]
+  },
+  {
+   "id": "road_tariq_1",
+   "who": "tariq",
+   "when": [
+    ["regard", "tariq", 60]
+   ],
+   "beat": "Tariq does not talk much. Tonight he talks about forty trees, and gives each one a place.",
+   "close": "He means to go and count them, in the west of the Deep Forest.",
+   "recall": [
+    ["grain_kept", "You think about the years to come. That is why you are being told."],
+    ["grain_shared", "You did not let people wait for bread. That is why you are being told."]
+   ]
+  },
+  {
+   "id": "road_tariq_2",
+   "who": "tariq",
+   "when": [
+    ["regard", "tariq", 85],
+    ["scenedone", "road_tariq_1"]
+   ],
+   "beat": "Tariq has thirty-seven acorns in his pocket, one from each that stood.",
+   "close": "Three seedlings go in where three trees were missing. He paces out the row, and it is forty again.",
+   "recall": [
+    ["grain_kept", "He puts three by for a bad year. He had that from you."],
+    ["grain_shared", "He has given most of them away already. He had that from you."]
+   ]
+  },
+  {
+   "id": "road_marwan_1",
+   "who": "marwan",
+   "when": [
+    ["regard", "marwan", 60]
+   ],
+   "beat": "Marwan has brought the book. He reads the page about the sea aloud, and then asks whether it is true.",
+   "close": "He means to go and see for himself, from the lighthouse at the Port.",
+   "recall": [
+    ["quiet_price", "There is a pause over what things cost, and who pays it."],
+    ["settled", "You helped Karim to put a thing right. This is another one."]
+   ]
+  },
+  {
+   "id": "road_marwan_2",
+   "who": "marwan",
+   "when": [
+    ["regard", "marwan", 85],
+    ["scenedone", "road_marwan_1"]
+   ],
+   "beat": "Marwan has crossed out one line of the book, and written another above it. He will not say which.",
+   "close": "The book goes on the shelf at the east gate, for whoever has not been out yet. His line is in it.",
+   "recall": [
+    ["quiet_price", "The book was smuggled in, he tells you, at a quiet price. He has gone back since, and paid the rest."],
+    ["settled", "Karim sold him the book, long ago. The two of them laughed about it today."]
+   ]
+  },
+  {
+   "id": "road_bilal_1",
+   "who": "bilal",
+   "when": [
+    ["regard", "bilal", 60]
+   ],
+   "beat": "Bilal draws a joint on your table with a wet finger. It dries before he has finished, and he draws it again.",
+   "close": "He means to go and see it with his own eyes, west of the Oasis Road.",
+   "recall": [
+    ["taught_here", "The apprentice will mind the bench."],
+    ["sent_out", "There is a letter from the apprentice, too, and it is read out first."]
+   ]
+  },
+  {
+   "id": "road_bilal_2",
+   "who": "bilal",
+   "when": [
+    ["regard", "bilal", 85],
+    ["scenedone", "road_bilal_1"]
+   ],
+   "beat": "Bilal has worked out the joint. He has cut it twice in offcuts, and both of them hold.",
+   "close": "The joint is pegged up over the workbench, where the next one can copy it.",
+   "recall": [
+    ["taught_here", "His apprentice cut the second one."],
+    ["sent_out", "He has sent the first one after his apprentice, on the caravan."]
+   ]
+  }
+ ],
+ "door": [60.55, 9.15],
+ "camp": {
+  "food": 40,
+  "cooked": ["cooked_fish", "cooked_deep_fish", "cooked_meat", "road_meal", "smoked_fish"],
+  "least": 0.25,
+  "hungry": 60
+ },
+ "keeper": {
+  "base": 50,
+  "per_level": 4
+ },
+ "modes": {
+  "gentle": {
+   "name": "Gentle",
+   "text": "Work tires you less, prices are kinder, and dangers press more softly.",
+   "drain": 0.75,
+   "buy": 0.9,
+   "sell": 1.1,
+   "hazard": 0.6
+  },
+  "standard": {
+   "name": "Standard",
+   "text": "The valley as it was tuned.",
+   "drain": 1,
+   "buy": 1,
+   "sell": 1,
+   "hazard": 1
+  },
+  "steadfast": {
+   "name": "Steadfast",
+   "text": "Work tires you more, coins go less far, and dangers press harder.",
+   "drain": 1.25,
+   "buy": 1.1,
+   "sell": 0.9,
+   "hazard": 1.4
+  }
+ },
+ "quests": {
+  "own_sakina": {
+   "giver": "sakina",
+   "place": "by the wheel, in Town",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Even Dozen",
+   "desc": "Sakina wants twelve pots that nobody could tell apart, to show that the wheel can still do it.",
+   "rewards": {
+    "coins": 500,
+    "xp": {
+     "Crafting": 1500
+    }
+   },
+   "stages": [
+    {
+     "type": "event",
+     "on": "make:clay_pot",
+     "n": 12,
+     "label": "Pots",
+     "wants": {
+      "clay": 2
+     },
+     "target": "wheel",
+     "text": "Throw twelve pots at the wheel."
+    },
+    {
+     "type": "talk",
+     "npc": "sakina",
+     "lines": "own_sakina_done",
+     "needs": {
+      "clay_pot": 12
+     },
+     "take": true,
+     "text": "Bring the twelve pots to Sakina."
+    }
+   ],
+   "recall": [
+    ["honest_weights", "She turns each pot to the light, slowly. People who care about honest weights, she has decided, will care about this too."],
+    ["quiet_price", "She turns each pot to the light, slowly. She has heard about the quiet price. She checks every rim."]
+   ],
+   "offer": "own_sakina_offer",
+   "active": {
+    "sakina": "own_sakina_active"
+   }
+  },
+  "own_umm_layla": {
+   "giver": "umm_layla",
+   "place": "by her house, in Town",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "A Cloth for the Long Table",
+   "desc": "The feast table has never had a cloth that reached both ends. Umm Layla means to change that.",
+   "rewards": {
+    "coins": 550,
+    "xp": {
+     "Weaving": 1700
+    }
+   },
+   "stages": [
+    {
+     "type": "event",
+     "on": "make:cloth",
+     "n": 14,
+     "label": "Cloth",
+     "wants": {
+      "flax": 2
+     },
+     "target": "loom",
+     "text": "Weave fourteen lengths of cloth."
+    },
+    {
+     "type": "talk",
+     "npc": "umm_layla",
+     "lines": "own_umm_layla_done",
+     "needs": {
+      "cloth": 14
+     },
+     "take": true,
+     "text": "Bring the fourteen lengths to Umm Layla."
+    }
+   ],
+   "recall": [
+    ["settled", "She lays a place for Karim's end of the table too. You helped him to it, and she has not forgotten."],
+    ["cut_loose", "She counts the places twice. There is one fewer than there might have been."]
+   ],
+   "offer": "own_umm_layla_offer",
+   "active": {
+    "umm_layla": "own_umm_layla_active"
+   }
+  },
+  "own_fatimah": {
+   "giver": "fatimah",
+   "place": "by the kettle, near the masjid",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Winter Shelf",
+   "desc": "Every winter someone falls ill in the week the kettle runs dry. Fatimah wants this one to be different.",
+   "rewards": {
+    "coins": 550,
+    "xp": {
+     "Herbalism": 1700
+    }
+   },
+   "stages": [
+    {
+     "type": "event",
+     "on": "gather:herbs",
+     "n": 30,
+     "label": "Herbs",
+     "target": "herb",
+     "text": "Gather thirty herbs."
+    },
+    {
+     "type": "talk",
+     "npc": "fatimah",
+     "lines": "own_fatimah_done",
+     "needs": {
+      "herbs": 20,
+      "honey": 4
+     },
+     "take": true,
+     "text": "Bring Fatimah twenty herbs and four combs of honey."
+    }
+   ],
+   "recall": [
+    ["well_first", "The water for the kettle comes from the well that was mended first, on your word."],
+    ["road_first", "The herbs came quickly along the road that was mended first, on your word."]
+   ],
+   "offer": "own_fatimah_offer",
+   "active": {
+    "fatimah": "own_fatimah_active"
+   }
+  },
+  "own_khadijah": {
+   "giver": "khadijah",
+   "place": "in the Town square",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "Her Grandmother's Box",
+   "desc": "It was put in a hollow tree the year the roads closed. Khadijah was a child, and only remembers which wood.",
+   "rewards": {
+    "coins": 600,
+    "xp": {
+     "Cartography": 1600
+    }
+   },
+   "stages": [
+    {
+     "id": "find",
+     "type": "event",
+     "on": "find:own_khadijah",
+     "n": 1,
+     "target": "cache_own_khadijah",
+     "text": "Find the box hidden in the west of the Deep Forest."
+    },
+    {
+     "type": "talk",
+     "npc": "khadijah",
+     "lines": "own_khadijah_done",
+     "needs": {
+      "khadijah_box": 1
+     },
+     "take": true,
+     "text": "Give Khadijah her grandmother's box."
+    }
+   ],
+   "recall": [
+    ["open_challenge", "There is a letter in it about the guild, from another time. Somebody stood up in the square then, too."],
+    ["kept_silent", "There is a letter in it about the guild, from another time. It says who spoke then, and who did not."]
+   ],
+   "offer": "own_khadijah_offer",
+   "active": {
+    "khadijah": "own_khadijah_active"
+   },
+   "gate": "forest"
+  },
+  "own_aisha": {
+   "giver": "aisha",
+   "place": "by the library, in Town",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Missing Quire",
+   "desc": "Eight leaves of the harbour chronicle went to the Port to be copied, thirty years ago. The book has been short ever since.",
+   "rewards": {
+    "coins": 600,
+    "xp": {
+     "Scholarship": 1700
+    }
+   },
+   "stages": [
+    {
+     "id": "find",
+     "type": "event",
+     "on": "find:own_aisha",
+     "n": 1,
+     "target": "cache_own_aisha",
+     "text": "Find the eight leaves at the south end of the harbour."
+    },
+    {
+     "type": "event",
+     "on": "make:bound_book",
+     "n": 1,
+     "label": "Book",
+     "target": "craft_table",
+     "text": "Bind a book, to have thread and boards ready."
+    },
+    {
+     "type": "talk",
+     "npc": "aisha",
+     "lines": "own_aisha_done",
+     "needs": {
+      "missing_quire": 1
+     },
+     "take": true,
+     "text": "Give Aisha the missing leaves."
+    }
+   ],
+   "recall": [
+    ["honest_weights", "The first of the leaves is a list of weights and who had checked them. She reads you two of the names."],
+    ["taught_here", "The leaves are in an apprentice's hand. She thinks of Bilal's, who stayed, and smiles."]
+   ],
+   "offer": "own_aisha_offer",
+   "active": {
+    "aisha": "own_aisha_active"
+   },
+   "gate": "port"
+  },
+  "own_nura": {
+   "giver": "nura",
+   "place": "at the harbour",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Plane She Learned With",
+   "desc": "It went over the side of the breakwater with a box of other tools. The others can be replaced.",
+   "rewards": {
+    "coins": 600,
+    "xp": {
+     "Carpentry": 1600
+    }
+   },
+   "stages": [
+    {
+     "id": "find",
+     "type": "event",
+     "on": "find:own_nura",
+     "n": 1,
+     "target": "cache_own_nura",
+     "text": "Search the north shore of the harbour."
+    },
+    {
+     "type": "talk",
+     "npc": "nura",
+     "lines": "own_nura_done",
+     "needs": {
+      "nura_plane": 1
+     },
+     "take": true,
+     "text": "Give Nura her plane."
+    }
+   ],
+   "recall": [
+    ["sent_out", "She says who else ought to have a tool like this: Bilal's apprentice, wherever the road has got to."],
+    ["vouched", "She sets it on the bench beside the vice. You speak up for people, she has noticed."]
+   ],
+   "offer": "own_nura_offer",
+   "active": {
+    "nura": "own_nura_active"
+   },
+   "gate": "port"
+  },
+  "own_bilal": {
+   "giver": "bilal",
+   "place": "at the workshop, in Town",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "Three Good Beams",
+   "desc": "The next roof is not spoken for yet. Bilal would like the timber to be ready before the question is.",
+   "rewards": {
+    "coins": 550,
+    "xp": {
+     "Carpentry": 1700
+    }
+   },
+   "stages": [
+    {
+     "type": "event",
+     "on": "make:beam",
+     "n": 4,
+     "label": "Beams",
+     "target": "workbench",
+     "text": "Make four beams."
+    },
+    {
+     "type": "talk",
+     "npc": "bilal",
+     "lines": "own_bilal_done",
+     "needs": {
+      "beam": 4
+     },
+     "take": true,
+     "text": "Bring Bilal the four beams."
+    }
+   ],
+   "recall": [
+    ["taught_here", "His apprentice marks the ends, and gets all four right."],
+    ["sent_out", "He marks the ends himself. There is a gap at the bench, and he works around it."]
+   ],
+   "offer": "own_bilal_offer",
+   "active": {
+    "bilal": "own_bilal_active"
+   }
+  },
+  "own_omar": {
+   "giver": "omar",
+   "place": "at his shop, in Town",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Honest Bushel",
+   "desc": "Omar has a new measure, and wants the whole valley to see it filled.",
+   "rewards": {
+    "coins": 500,
+    "xp": {
+     "Trading": 1700
+    }
+   },
+   "stages": [
+    {
+     "type": "event",
+     "on": "sell:omar",
+     "n": 20,
+     "label": "Goods sold",
+     "target": "omar",
+     "text": "Sell Omar twenty goods over his counter."
+    },
+    {
+     "type": "talk",
+     "npc": "omar",
+     "lines": "own_omar_done",
+     "needs": {
+      "wheat": 20
+     },
+     "take": true,
+     "text": "Bring Omar twenty wheat, for the measuring."
+    }
+   ],
+   "recall": [
+    ["grain_kept", "He fills the store first, as you advised, and measures from what is left."],
+    ["grain_shared", "He measures it out to whoever is standing nearest, as you advised, and does not hurry."]
+   ],
+   "offer": "own_omar_offer",
+   "active": {
+    "omar": "own_omar_active"
+   }
+  },
+  "own_hamza": {
+   "giver": "hamza",
+   "place": "by the forge, in Town",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Cold Forge",
+   "desc": "There is a forge up in the Pass that has not been lit since before Hamza was born. He wants the first bars out of it.",
+   "rewards": {
+    "coins": 650,
+    "xp": {
+     "Smithing": 2000
+    }
+   },
+   "stages": [
+    {
+     "type": "event",
+     "on": "make:steel_bar",
+     "n": 6,
+     "label": "Steel bars",
+     "wants": {
+      "iron_ore": 1
+     },
+     "target": "great_furnace",
+     "text": "Smelt six folded steel bars."
+    },
+    {
+     "type": "talk",
+     "npc": "hamza",
+     "lines": "own_hamza_done",
+     "needs": {
+      "steel_bar": 4
+     },
+     "take": true,
+     "text": "Bring Hamza four of the bars."
+    }
+   ],
+   "recall": [
+    ["road_first", "They came down the road that was mended first, on your word. He points that out twice."],
+    ["well_first", "He quenches a nail in water from the well that was mended first, on your word."]
+   ],
+   "offer": "own_hamza_offer",
+   "active": {
+    "hamza": "own_hamza_active"
+   },
+   "gate": "pass"
+  },
+  "own_abu_khalid": {
+   "giver": "abu_khalid",
+   "place": "in the Fields",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Far Row",
+   "desc": "There is one row, right at the end, that Abu Khalid has never managed to get to in time.",
+   "rewards": {
+    "coins": 550,
+    "xp": {
+     "Farming": 1700
+    }
+   },
+   "stages": [
+    {
+     "type": "event",
+     "on": "gather:wheat",
+     "n": 60,
+     "label": "Wheat",
+     "target": "plot",
+     "text": "Harvest sixty wheat."
+    },
+    {
+     "type": "talk",
+     "npc": "abu_khalid",
+     "lines": "own_abu_khalid_done",
+     "needs": {
+      "wheat": 30
+     },
+     "take": true,
+     "text": "Bring Abu Khalid thirty wheat for seed."
+    }
+   ],
+   "recall": [
+    ["grain_kept", "A tenth goes to the store you argued for. He carries it over himself."],
+    ["grain_shared", "A tenth goes round the square, as you argued it should."]
+   ],
+   "offer": "own_abu_khalid_offer",
+   "active": {
+    "abu_khalid": "own_abu_khalid_active"
+   }
+  },
+  "own_salim": {
+   "giver": "salim",
+   "place": "by the pond",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "A Net for Two",
+   "desc": "Salim says that the deep water has changed. He would like somebody else to look at it, and to say so.",
+   "rewards": {
+    "coins": 600,
+    "xp": {
+     "Fishing": 1800
+    }
+   },
+   "stages": [
+    {
+     "type": "event",
+     "on": "gather:raw_deep_fish",
+     "n": 25,
+     "label": "Deep-water fish",
+     "target": "deep_fish",
+     "text": "Catch twenty-five fish in deep water."
+    },
+    {
+     "type": "talk",
+     "npc": "salim",
+     "lines": "own_salim_done",
+     "needs": {
+      "cooked_deep_fish": 5
+     },
+     "take": true,
+     "text": "Bring Salim five of them, cooked."
+    }
+   ],
+   "recall": [
+    ["settled", "There is a third bowl. Karim's boat is in, and Salim calls across to him."],
+    ["stayed_out", "He asks what you made of the guild. You stayed out of it, and he lets you stay out of it now."]
+   ],
+   "offer": "own_salim_offer",
+   "active": {
+    "salim": "own_salim_active"
+   },
+   "gate": "port"
+  },
+  "own_yasir": {
+   "giver": "yasir",
+   "place": "at the caravanserai",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Lead Bell",
+   "desc": "The first camel of every caravan wears a bell. The best one Yasir ever had fell somewhere in the sand.",
+   "rewards": {
+    "coins": 700,
+    "xp": {
+     "Trading": 2000
+    }
+   },
+   "stages": [
+    {
+     "id": "find",
+     "type": "event",
+     "on": "find:own_yasir",
+     "n": 1,
+     "target": "cache_own_yasir",
+     "text": "Find the bell in the south of the Oasis Road."
+    },
+    {
+     "type": "event",
+     "on": "deliver:oasis",
+     "n": 1,
+     "label": "Caravan",
+     "target": "cart_valley",
+     "text": "Bring one caravan to the Oasis with the bell hung on it."
+    },
+    {
+     "type": "talk",
+     "npc": "yasir",
+     "lines": "own_yasir_done",
+     "needs": {
+      "caravan_bell": 1
+     },
+     "take": true,
+     "text": "Give Yasir his bell."
+    }
+   ],
+   "recall": [
+    ["warned", "He had heard that you warned Karim. A road wants people who warn each other."],
+    ["cut_loose", "He had heard how it ended with Karim. A road is long, he shows you with one hand, and people come back along it."]
+   ],
+   "offer": "own_yasir_offer",
+   "active": {
+    "yasir": "own_yasir_active"
+   },
+   "gate": "oasis"
+  },
+  "own_tariq": {
+   "giver": "tariq",
+   "place": "at the edge of the Fields",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Axe in the Oak",
+   "desc": "His father left it in the trunk at noon, meaning to come back. That was the day the gate was shut.",
+   "rewards": {
+    "coins": 600,
+    "xp": {
+     "Woodcutting": 1800
+    }
+   },
+   "stages": [
+    {
+     "id": "find",
+     "type": "event",
+     "on": "find:own_tariq",
+     "n": 1,
+     "target": "cache_own_tariq",
+     "text": "Find the axe head in the far north of the Deep Forest."
+    },
+    {
+     "type": "talk",
+     "npc": "tariq",
+     "lines": "own_tariq_done",
+     "needs": {
+      "tariq_axehead": 1
+     },
+     "take": true,
+     "text": "Give Tariq his father's axe."
+    }
+   ],
+   "recall": [
+    ["well_first", "He washes it at the well, the one you had mended first, until the leaf on it shows."],
+    ["road_first", "He carries it home down the mended road, the long way."]
+   ],
+   "offer": "own_tariq_offer",
+   "active": {
+    "tariq": "own_tariq_active"
+   },
+   "gate": "forest"
+  },
+  "own_marwan": {
+   "giver": "marwan",
+   "place": "in the town in the east",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "Thirty Years of Dust",
+   "desc": "The room behind the east gate was shut with everything still in it. Marwan would like it to have white walls again.",
+   "rewards": {
+    "coins": 650,
+    "xp": {
+     "Construction": 1900
+    }
+   },
+   "stages": [
+    {
+     "type": "event",
+     "on": "make:lime_plaster",
+     "n": 10,
+     "label": "Plaster",
+     "wants": {
+      "shells": 1
+     },
+     "target": "lime_kiln",
+     "text": "Burn ten tubs of lime plaster."
+    },
+    {
+     "type": "talk",
+     "npc": "marwan",
+     "lines": "own_marwan_done",
+     "needs": {
+      "lime_plaster": 10
+     },
+     "take": true,
+     "text": "Bring Marwan the plaster."
+    }
+   ],
+   "recall": [
+    ["open_challenge", "Someone has written the date the guild was challenged on the old plaster. He leaves that corner as it is."],
+    ["quiet_price", "He asks what it cost, all of it, and writes the figure down where anyone can read it."]
+   ],
+   "offer": "own_marwan_offer",
+   "active": {
+    "marwan": "own_marwan_active"
+   }
+  },
+  "own_yusuf": {
+   "giver": "yusuf",
+   "place": "at the masjid",
+   "after": [],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Lending Shelf",
+   "desc": "The study has room for a shelf that anybody may borrow from, and nothing yet to put on it.",
+   "rewards": {
+    "coins": 550,
+    "xp": {
+     "Scholarship": 1700
+    }
+   },
+   "stages": [
+    {
+     "type": "event",
+     "on": "make:bound_book",
+     "n": 6,
+     "label": "Books",
+     "target": "craft_table",
+     "text": "Bind six books."
+    },
+    {
+     "type": "talk",
+     "npc": "yusuf",
+     "lines": "own_yusuf_done",
+     "needs": {
+      "bound_book": 6
+     },
+     "take": true,
+     "text": "Bring Imam Yusuf the six books."
+    }
+   ],
+   "recall": [
+    ["honest_weights", "He keeps no list of who has borrowed what. He trusts the valley, he says, and you are part of the reason."],
+    ["quiet_price", "He keeps a careful list of who has borrowed what. He says it is only so that he will remember to ask how they liked it."]
+   ],
+   "offer": "own_yusuf_offer",
+   "active": {
+    "yusuf": "own_yusuf_active"
+   }
+  },
+  "own_karim": {
+   "giver": "karim",
+   "place": "by the guild hall, at the Port",
+   "after": ["guilds_price"],
+   "regard": 75,
+   "mini": true,
+   "own": true,
+   "placeholder": true,
+   "name": "The Hollow Weight",
+   "desc": "There is a brass weight that Karim threw in the harbour years ago. It was stamped as a full measure, and it never was one. He wants it found, and then he wants a day of trade weighed true.",
+   "rewards": {
+    "coins": 650,
+    "xp": {
+     "Trading": 2000
+    }
+   },
+   "stages": [
+    {
+     "id": "find",
+     "type": "event",
+     "on": "find:own_karim",
+     "n": 1,
+     "target": "cache_own_karim",
+     "text": "Find the brass weight that went into the harbour."
+    },
+    {
+     "type": "event",
+     "on": "sell:port",
+     "n": 15,
+     "label": "Goods sold",
+     "target": "fadi",
+     "text": "Sell fifteen goods at the Port market, with every one of them weighed true."
+    },
+    {
+     "type": "talk",
+     "npc": "karim",
+     "lines": "own_karim_done",
+     "needs": {
+      "hollow_weight": 1
+     },
+     "take": true,
+     "text": "Bring Karim the weight."
+    }
+   ],
+   "recall": [
+    ["cut_loose", "You cut him loose, and he has not pretended otherwise. He asked you all the same, because you would tell him if the count was wrong."],
+    ["settled", "You stood beside him when he settled his account in the open. This was on no account. Nobody knew of it but him."],
+    ["stayed_out", "You stayed out of it when he asked, and he says so without heat. This is a smaller thing to ask, and an older one."]
+   ],
+   "offer": "own_karim_offer",
+   "active": {
+    "karim": "own_karim_active"
+   }
+  }
+ },
+ "mini_order": ["own_sakina", "own_umm_layla", "own_fatimah", "own_khadijah", "own_aisha", "own_nura", "own_bilal", "own_omar", "own_hamza", "own_abu_khalid", "own_salim", "own_yasir", "own_tariq", "own_marwan", "own_yusuf", "own_karim"],
+ "lines": {
+  "bg_caravan": [
+   [
+    "Yasir",
+    "[PLACEHOLDER: Yasir recognises a Caravan Child and says so. The owner has not written it yet.]"
+   ]
+  ],
+  "bg_apprentice": [
+   [
+    "Bilal",
+    "[PLACEHOLDER: Bilal recognises a Guild Apprentice and says so. The owner has not written it yet.]"
+   ]
+  ],
+  "bg_fisher": [
+   [
+    "Salim",
+    "[PLACEHOLDER: Salim recognises a Fisher's Household and says so. The owner has not written it yet.]"
+   ]
+  ],
+  "bg_orchard": [
+   [
+    "Abu Khalid",
+    "[PLACEHOLDER: Abu Khalid recognises a Orchard Hand and says so. The owner has not written it yet.]"
+   ]
+  ],
+  "bg_student": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha recognises a Student of the Library and says so. The owner has not written it yet.]"
+   ]
+  ],
+  "bg_ferryman": [
+   [
+    "Nura",
+    "[PLACEHOLDER: Nura recognises a Ferryman's Kin and says so. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_yusuf": [
+   [
+    "Imam Yusuf",
+    "[PLACEHOLDER: Imam Yusuf greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_karim": [
+   [
+    "Karim",
+    "[PLACEHOLDER: Karim greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_bilal": [
+   [
+    "Bilal",
+    "[PLACEHOLDER: Bilal greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_omar": [
+   [
+    "Omar",
+    "[PLACEHOLDER: Omar greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_hamza": [
+   [
+    "Hamza",
+    "[PLACEHOLDER: Hamza greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_abu_khalid": [
+   [
+    "Abu Khalid",
+    "[PLACEHOLDER: Abu Khalid greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_salim": [
+   [
+    "Salim",
+    "[PLACEHOLDER: Salim greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_yasir": [
+   [
+    "Yasir",
+    "[PLACEHOLDER: Yasir greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_tariq": [
+   [
+    "Tariq",
+    "[PLACEHOLDER: Tariq greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_marwan": [
+   [
+    "Marwan",
+    "[PLACEHOLDER: Marwan greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_sakina": [
+   [
+    "Sakina",
+    "[PLACEHOLDER: Sakina greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_umm_layla": [
+   [
+    "Umm Layla",
+    "[PLACEHOLDER: Umm Layla greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_fatimah": [
+   [
+    "Fatimah",
+    "[PLACEHOLDER: Fatimah greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_khadijah": [
+   [
+    "Khadijah",
+    "[PLACEHOLDER: Khadijah greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_aisha": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "warm_nura": [
+   [
+    "Nura",
+    "[PLACEHOLDER: Nura greets you as somebody they know now. The owner has not written it yet.]"
+   ]
+  ],
+  "own_sakina_offer": [
+   [
+    "Sakina",
+    "[PLACEHOLDER: Sakina asks for help with \"The Even Dozen\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_sakina_active": [
+   [
+    "Sakina",
+    "[PLACEHOLDER: Sakina asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_sakina_done": [
+   [
+    "Sakina",
+    "[PLACEHOLDER: Sakina sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "The twelve stand in a row on the wall, and stay there."]
+  ],
+  "own_umm_layla_offer": [
+   [
+    "Umm Layla",
+    "[PLACEHOLDER: Umm Layla asks for help with \"A Cloth for the Long Table\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_umm_layla_active": [
+   [
+    "Umm Layla",
+    "[PLACEHOLDER: Umm Layla asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_umm_layla_done": [
+   [
+    "Umm Layla",
+    "[PLACEHOLDER: Umm Layla sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "Sewn end to end, it reaches."]
+  ],
+  "own_fatimah_offer": [
+   [
+    "Fatimah",
+    "[PLACEHOLDER: Fatimah asks for help with \"The Winter Shelf\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_fatimah_active": [
+   [
+    "Fatimah",
+    "[PLACEHOLDER: Fatimah asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_fatimah_done": [
+   [
+    "Fatimah",
+    "[PLACEHOLDER: Fatimah sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "She ties the last bundle, and the shelf is full."]
+  ],
+  "own_khadijah_offer": [
+   [
+    "Khadijah",
+    "[PLACEHOLDER: Khadijah asks for help with \"Her Grandmother's Box\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_khadijah_active": [
+   [
+    "Khadijah",
+    "[PLACEHOLDER: Khadijah asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_khadijah_done": [
+   [
+    "Khadijah",
+    "[PLACEHOLDER: Khadijah sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "She opens it once, and shuts it again, and thanks you."]
+  ],
+  "own_aisha_offer": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha asks for help with \"The Missing Quire\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_aisha_active": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_aisha_done": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "The chronicle closes flat for the first time in thirty years."]
+  ],
+  "own_nura_offer": [
+   [
+    "Nura",
+    "[PLACEHOLDER: Nura asks for help with \"The Plane She Learned With\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_nura_active": [
+   [
+    "Nura",
+    "[PLACEHOLDER: Nura asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_nura_done": [
+   [
+    "Nura",
+    "[PLACEHOLDER: Nura sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "One long shaving comes off the board, thin enough to see through."]
+  ],
+  "own_bilal_offer": [
+   [
+    "Bilal",
+    "[PLACEHOLDER: Bilal asks for help with \"Three Good Beams\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_bilal_active": [
+   [
+    "Bilal",
+    "[PLACEHOLDER: Bilal asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_bilal_done": [
+   [
+    "Bilal",
+    "[PLACEHOLDER: Bilal sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "He knocks on each one, and hears what he wanted to hear."]
+  ],
+  "own_omar_offer": [
+   [
+    "Omar",
+    "[PLACEHOLDER: Omar asks for help with \"The Honest Bushel\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_omar_active": [
+   [
+    "Omar",
+    "[PLACEHOLDER: Omar asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_omar_done": [
+   [
+    "Omar",
+    "[PLACEHOLDER: Omar sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "It comes out level. Nobody in the square looks surprised, and that is what he wanted."]
+  ],
+  "own_hamza_offer": [
+   [
+    "Hamza",
+    "[PLACEHOLDER: Hamza asks for help with \"The Cold Forge\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_hamza_active": [
+   [
+    "Hamza",
+    "[PLACEHOLDER: Hamza asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_hamza_done": [
+   [
+    "Hamza",
+    "[PLACEHOLDER: Hamza sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "He strikes one, and listens until the note is gone."]
+  ],
+  "own_abu_khalid_offer": [
+   [
+    "Abu Khalid",
+    "[PLACEHOLDER: Abu Khalid asks for help with \"The Far Row\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_abu_khalid_active": [
+   [
+    "Abu Khalid",
+    "[PLACEHOLDER: Abu Khalid asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_abu_khalid_done": [
+   [
+    "Abu Khalid",
+    "[PLACEHOLDER: Abu Khalid sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "He walks to the end of the row and back, for the pleasure of it."]
+  ],
+  "own_salim_offer": [
+   [
+    "Salim",
+    "[PLACEHOLDER: Salim asks for help with \"A Net for Two\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_salim_active": [
+   [
+    "Salim",
+    "[PLACEHOLDER: Salim asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_salim_done": [
+   [
+    "Salim",
+    "[PLACEHOLDER: Salim sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "You eat on the dock, and agree about the water."]
+  ],
+  "own_yasir_offer": [
+   [
+    "Yasir",
+    "[PLACEHOLDER: Yasir asks for help with \"The Lead Bell\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_yasir_active": [
+   [
+    "Yasir",
+    "[PLACEHOLDER: Yasir asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_yasir_done": [
+   [
+    "Yasir",
+    "[PLACEHOLDER: Yasir sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "He hangs it on the oldest camel, and she walks a little straighter."]
+  ],
+  "own_tariq_offer": [
+   [
+    "Tariq",
+    "[PLACEHOLDER: Tariq asks for help with \"The Axe in the Oak\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_tariq_active": [
+   [
+    "Tariq",
+    "[PLACEHOLDER: Tariq asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_tariq_done": [
+   [
+    "Tariq",
+    "[PLACEHOLDER: Tariq sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "He does not sharpen it. He hangs it over the door."]
+  ],
+  "own_marwan_offer": [
+   [
+    "Marwan",
+    "[PLACEHOLDER: Marwan asks for help with \"Thirty Years of Dust\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_marwan_active": [
+   [
+    "Marwan",
+    "[PLACEHOLDER: Marwan asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_marwan_done": [
+   [
+    "Marwan",
+    "[PLACEHOLDER: Marwan sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "By evening the room is white, and the window is open."]
+  ],
+  "own_yusuf_offer": [
+   [
+    "Imam Yusuf",
+    "[PLACEHOLDER: Imam Yusuf asks for help with \"The Lending Shelf\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_yusuf_active": [
+   [
+    "Imam Yusuf",
+    "[PLACEHOLDER: Imam Yusuf asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_yusuf_done": [
+   [
+    "Imam Yusuf",
+    "[PLACEHOLDER: Imam Yusuf sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "One of the six is gone before evening. That is what they are for."]
+  ],
+  "own_karim_offer": [
+   [
+    "Karim",
+    "[PLACEHOLDER: Karim asks for help with \"The Hollow Weight\". The owner has not written it yet.]"
+   ]
+  ],
+  "own_karim_active": [
+   [
+    "Karim",
+    "[PLACEHOLDER: Karim asks how it is going. The owner has not written it yet.]"
+   ]
+  ],
+  "own_karim_done": [
+   [
+    "Karim",
+    "[PLACEHOLDER: Karim sees it done. The owner has not written it yet.]"
+   ],
+   ["Keystone Valley", "He sets the hollow weight on the sill of the guild hall, where anybody can pick it up and feel how light it is."]
+  ],
+  "night_keys": [
+   [
+    "Imam Yusuf",
+    "[PLACEHOLDER: Imam Yusuf asks how the house suits you. The owner has not written it yet.]"
+   ]
+  ],
+  "night_grain": [
+   [
+    "Omar",
+    "[PLACEHOLDER: Omar has more grain than he expected, and asks what you would do. The owner has not written it yet.]"
+   ]
+  ],
+  "night_wellroad": [
+   [
+    "Hamza",
+    "[PLACEHOLDER: Hamza has stone enough for one job, and asks which. The owner has not written it yet.]"
+   ]
+  ],
+  "night_prentice": [
+   [
+    "Bilal",
+    "[PLACEHOLDER: Bilal has an apprentice who is ready for more, and asks what you think. The owner has not written it yet.]"
+   ]
+  ],
+  "night_sender_1": [
+   [
+    "Umm Maryam",
+    "[PLACEHOLDER: Umm Maryam admits who has been writing some of the Sealed Letters. The owner has not written it yet.]"
+   ]
+  ],
+  "night_sender_2": [
+   [
+    "Idris",
+    "[PLACEHOLDER: Idris explains why the letters were written at all. The owner has not written it yet.]"
+   ]
+  ],
+  "night_after_feast": [
+   [
+    "Imam Yusuf",
+    "[PLACEHOLDER: Imam Yusuf talks about the morning after the feast. The owner has not written it yet.]"
+   ]
+  ],
+  "night_water": [
+   [
+    "Fatimah",
+    "[PLACEHOLDER: Fatimah has filled the kettle from the old channels. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_bilal": [
+   [
+    "Bilal",
+    "[PLACEHOLDER: Bilal has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_omar": [
+   [
+    "Omar",
+    "[PLACEHOLDER: Omar has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_hamza": [
+   [
+    "Hamza",
+    "[PLACEHOLDER: Hamza has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_abu_khalid": [
+   [
+    "Abu Khalid",
+    "[PLACEHOLDER: Abu Khalid has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_salim": [
+   [
+    "Salim",
+    "[PLACEHOLDER: Salim has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_yasir": [
+   [
+    "Yasir",
+    "[PLACEHOLDER: Yasir has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_tariq": [
+   [
+    "Tariq",
+    "[PLACEHOLDER: Tariq has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_marwan": [
+   [
+    "Marwan",
+    "[PLACEHOLDER: Marwan has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_sakina": [
+   [
+    "Sakina",
+    "[PLACEHOLDER: Sakina has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_umm_layla": [
+   [
+    "Umm Layla",
+    "[PLACEHOLDER: Umm Layla has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_fatimah": [
+   [
+    "Fatimah",
+    "[PLACEHOLDER: Fatimah has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_khadijah": [
+   [
+    "Khadijah",
+    "[PLACEHOLDER: Khadijah has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_aisha": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_nura": [
+   [
+    "Nura",
+    "[PLACEHOLDER: Nura has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_yusuf": [
+   [
+    "Imam Yusuf",
+    "[PLACEHOLDER: Imam Yusuf has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_own_karim": [
+   [
+    "Karim",
+    "[PLACEHOLDER: Karim has come to call as a friend. The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_khadijah_1": [
+   [
+    "Khadijah",
+    "[PLACEHOLDER: Khadijah tells you about \"The Road Her Father Walked\". The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_khadijah_2": [
+   [
+    "Khadijah",
+    "[PLACEHOLDER: Khadijah tells you what came of it. The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_nura_1": [
+   [
+    "Nura",
+    "[PLACEHOLDER: Nura tells you about \"The Other Shore\". The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_nura_2": [
+   [
+    "Nura",
+    "[PLACEHOLDER: Nura tells you what came of it. The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_aisha_1": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha tells you about \"The Copyist's Hill\". The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_aisha_2": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha tells you what came of it. The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_tariq_1": [
+   [
+    "Tariq",
+    "[PLACEHOLDER: Tariq tells you about \"The Grove Below the Ridge\". The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_tariq_2": [
+   [
+    "Tariq",
+    "[PLACEHOLDER: Tariq tells you what came of it. The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_marwan_1": [
+   [
+    "Marwan",
+    "[PLACEHOLDER: Marwan tells you about \"The Edge of the Map\". The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_marwan_2": [
+   [
+    "Marwan",
+    "[PLACEHOLDER: Marwan tells you what came of it. The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_bilal_1": [
+   [
+    "Bilal",
+    "[PLACEHOLDER: Bilal tells you about \"The First Beam\". The owner has not written it yet.]"
+   ]
+  ],
+  "night_road_bilal_2": [
+   [
+    "Bilal",
+    "[PLACEHOLDER: Bilal tells you what came of it. The owner has not written it yet.]"
+   ]
+  ],
+  "keeper_talk": [
+   [
+    "The Ledger-keeper",
+    "[PLACEHOLDER: The Ledger-keeper explains what the clerk of allocations does. The owner has not written it yet.]"
+   ]
+  ],
+  "karim_waiting": [
+   [
+    "Karim",
+    "[PLACEHOLDER: Karim has broken with the valley, and is staying only until his last piece of business here is done. The owner has not written it yet.]"
+   ]
+  ]
+ },
+ "npcs": {
+  "ledger_keeper": [
+   {
+    "lines": "keeper_talk"
+   }
+  ],
+  "karim": [
+   {
+    "if": "karim:redeemed",
+    "lines": "_talk_karim_p5#0"
+   },
+   {
+    "if": "karim:truce",
+    "lines": "_talk_karim_p5#1"
+   },
+   {
+    "if": "karim:bitter",
+    "lines": "karim_waiting"
+   },
+   {
+    "if": "done:guilds_price",
+    "lines": "_talk_karim#3"
+   },
+   {
+    "lines": "_talk_karim#0"
+   }
+  ]
+ },
+ "items": {
+  "khadijah_box": {
+   "name": "Inlaid box",
+   "short": "box",
+   "color": [0.55, 0.32, 0.2],
+   "single": true,
+   "kept": true,
+   "examine": "A small box, inlaid with shell. The lock has rusted open."
+  },
+  "missing_quire": {
+   "name": "Bundle of old leaves",
+   "short": "leaves",
+   "color": [0.86, 0.79, 0.6],
+   "single": true,
+   "kept": true,
+   "examine": "Eight leaves in one hand, tied with net twine."
+  },
+  "nura_plane": {
+   "name": "Small smoothing plane",
+   "short": "plane",
+   "color": [0.6, 0.42, 0.24],
+   "single": true,
+   "kept": true,
+   "examine": "A child's plane, with the sole worn hollow."
+  },
+  "caravan_bell": {
+   "name": "Caravan bell",
+   "short": "bell",
+   "color": [0.78, 0.6, 0.28],
+   "single": true,
+   "kept": true,
+   "examine": "Bronze, with a crack that gives it its voice."
+  },
+  "tariq_axehead": {
+   "name": "Old axe head",
+   "short": "head",
+   "color": [0.48, 0.46, 0.44],
+   "single": true,
+   "kept": true,
+   "examine": "Forged, not cast. The poll is stamped with a leaf."
+  },
+  "hollow_weight": {
+   "name": "Hollow weight",
+   "short": "weight",
+   "color": [0.74, 0.6, 0.3],
+   "single": true,
+   "kept": true,
+   "examine": "Stamped as a full measure. Turn it over, and somebody has bored it out and plugged it with wax."
+  },
+  "journey_lamp": {
+   "name": "The One Journey lamp",
+   "short": "Lamp",
+   "color": [0.86, 0.68, 0.3],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "noLedger": true,
+   "examine": "Lit once, at the start, and carried to the end without being put down."
+  }
+ },
+ "place": [
+  {
+   "zone": "forest",
+   "kind": "cache",
+   "id": "cache_own_khadijah",
+   "name": "Something in a hollow root",
+   "pos": [-14.8, 0, -50],
+   "quest": "own_khadijah",
+   "item": "khadijah_box",
+   "foot": [0.4, 0.3, 0]
+  },
+  {
+   "zone": "port",
+   "kind": "cache",
+   "id": "cache_own_aisha",
+   "name": "Something under the net stakes",
+   "pos": [102, 0, 19.6],
+   "quest": "own_aisha",
+   "item": "missing_quire",
+   "foot": [0.4, 0.3, 0]
+  },
+  {
+   "zone": "port",
+   "kind": "cache",
+   "id": "cache_own_nura",
+   "name": "Something above the tide line",
+   "pos": [94, 0, -15.6],
+   "quest": "own_nura",
+   "item": "nura_plane",
+   "foot": [0.4, 0.3, 0]
+  },
+  {
+   "zone": "oasis",
+   "kind": "cache",
+   "id": "cache_own_yasir",
+   "name": "Something in the sand",
+   "pos": [100, 0, 60],
+   "quest": "own_yasir",
+   "item": "caravan_bell",
+   "foot": [0.4, 0.3, 0]
+  },
+  {
+   "zone": "forest",
+   "kind": "cache",
+   "id": "cache_own_tariq",
+   "name": "Something in an old stump",
+   "pos": [12, 0, -60],
+   "quest": "own_tariq",
+   "item": "tariq_axehead",
+   "foot": [0.4, 0.3, 0]
+  },
+  {
+   "zone": "port",
+   "kind": "cache",
+   "id": "cache_own_karim",
+   "name": "Something green at the waterline",
+   "pos": [101.5, 0, 0.5],
+   "quest": "own_karim",
+   "item": "hollow_weight",
+   "foot": [0.4, 0.3, 0]
+  },
+  {
+   "zone": "port",
+   "kind": "npc",
+   "id": "ledger_keeper",
+   "name": "The Ledger-keeper",
+   "pos": [85.7, 0, -9.8],
+   "foot": [0.3, 0.3, 0],
+   "look": {
+    "style": "shirt",
+    "skin": [0.62, 0.46, 0.34],
+    "shirt": [0.86, 0.82, 0.72],
+    "trousers": [0.2, 0.22, 0.28],
+    "vest": [0.1, 0.28, 0.22],
+    "belt": true,
+    "beard": [0.72, 0.7, 0.66],
+    "kufi": [0.92, 0.9, 0.84]
+   }
+  },
+  {
+   "zone": "port",
+   "kind": "keeper_desk",
+   "id": "keeper_desk",
+   "name": "Book of allocations",
+   "pos": [84.2, 0, -9.8],
+   "foot": [0.6, 0.35, 1]
+  }
+ ],
+ "examine": {
+  "ledger_keeper": "A clerk of the Great Souq, with ink to the elbow.",
+  "keeper_desk": "A thick book, ruled in green, open at your page."
+ }
+}

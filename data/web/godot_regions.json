@@ -1,0 +1,1963 @@
+{
+ "_source": "Extracted by tools/extract-godot.mjs from main.gd (SHA-1 e689ad65a64a0abafe6618d18b26fa529484a10f). Do not edit.",
+ "entries": [
+  {
+   "zone": "town",
+   "kind": "npc",
+   "id": "idris",
+   "name": "Idris",
+   "pos": [
+    52.5,
+    0,
+    -13
+   ],
+   "look": {
+    "style": "shirt",
+    "skin": [
+     0.72,
+     0.52,
+     0.38
+    ],
+    "shirt": [
+     0.3,
+     0.36,
+     0.5
+    ],
+    "trousers": [
+     0.24,
+     0.22,
+     0.2
+    ],
+    "kufi": [
+     0.92,
+     0.85,
+     0.68
+    ],
+    "beard": [
+     0.16,
+     0.12,
+     0.1
+    ]
+   }
+  },
+  {
+   "zone": "port",
+   "kind": "npc",
+   "id": "fadi",
+   "name": "Fadi",
+   "pos": [
+    93.5,
+    0,
+    -1.4
+   ],
+   "look": {
+    "style": "shirt",
+    "skin": [
+     0.85,
+     0.65,
+     0.48
+    ],
+    "shirt": [
+     0.3,
+     0.38,
+     0.52
+    ],
+    "trousers": [
+     0.22,
+     0.24,
+     0.3
+    ],
+    "vest": [
+     0.4,
+     0.3,
+     0.18
+    ],
+    "belt": true,
+    "beard": [
+     0.16,
+     0.12,
+     0.1
+    ]
+   },
+   "shop": "port"
+  },
+  {
+   "zone": "port",
+   "kind": "npc",
+   "id": "karim",
+   "name": "Karim",
+   "pos": [
+    88,
+    0,
+    -9.5
+   ],
+   "look": {
+    "style": "shirt",
+    "skin": [
+     0.72,
+     0.52,
+     0.38
+    ],
+    "shirt": [
+     0.35,
+     0.16,
+     0.3
+    ],
+    "trousers": [
+     0.16,
+     0.14,
+     0.2
+    ],
+    "vest": [
+     0.55,
+     0.42,
+     0.18
+    ],
+    "belt": true,
+    "beard": [
+     0.16,
+     0.12,
+     0.1
+    ]
+   }
+  },
+  {
+   "zone": "port",
+   "kind": "npc",
+   "id": "nura",
+   "name": "Nura",
+   "pos": [
+    85.2,
+    0,
+    7.6
+   ],
+   "look": {
+    "style": "dress",
+    "skin": [
+     0.85,
+     0.65,
+     0.48
+    ],
+    "dress": [
+     0.14,
+     0.4,
+     0.44
+    ],
+    "hijab": [
+     0.92,
+     0.85,
+     0.68
+    ]
+   }
+  },
+  {
+   "zone": "port",
+   "kind": "deep_fish",
+   "id": "deep_1",
+   "pos": [
+    109.8,
+    0,
+    -3.6
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "deep_fish",
+   "id": "deep_2",
+   "pos": [
+    109.8,
+    0,
+    8.4
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "deep_fish",
+   "id": "deep_3",
+   "pos": [
+    110.8,
+    0,
+    15
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "tree",
+   "id": "tree_p1",
+   "pos": [
+    78,
+    0,
+    14
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "tree",
+   "id": "tree_p2",
+   "pos": [
+    76.5,
+    0,
+    -17
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "tree",
+   "id": "tree_p3",
+   "pos": [
+    86,
+    0,
+    19
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "house_block",
+   "id": "guild_hall",
+   "name": "Guild Hall",
+   "pos": [
+    90,
+    0,
+    -13
+   ],
+   "color": [
+    0.84,
+    0.76,
+    0.6
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "house_block",
+   "name": "",
+   "pos": [
+    82,
+    0,
+    -16.5
+   ],
+   "color": [
+    0.78,
+    0.7,
+    0.58
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "house_block",
+   "name": "",
+   "pos": [
+    101,
+    0,
+    -15
+   ],
+   "color": [
+    0.8,
+    0.72,
+    0.6
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "rest_house",
+   "id": "rest_house_port",
+   "name": "Rest House",
+   "pos": [
+    79.5,
+    0,
+    -6
+   ],
+   "color": [
+    0.88,
+    0.8,
+    0.66
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "house_block",
+   "name": "",
+   "pos": [
+    83,
+    0,
+    13
+   ],
+   "color": [
+    0.92,
+    0.85,
+    0.68
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "bank",
+   "id": "bank_port",
+   "pos": [
+    90.5,
+    0,
+    -6.5
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "stall",
+   "pos": [
+    93,
+    0,
+    -3.5
+   ],
+   "cloth": "cloth_blue"
+  },
+  {
+   "zone": "port",
+   "kind": "gate",
+   "id": "port_gate",
+   "name": "Port road barrier",
+   "pos": [
+    72.5,
+    0,
+    4
+   ],
+   "box": [
+    1.4,
+    1.6,
+    5.6
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "scenery",
+   "id": "port_dock",
+   "name": "Port dock",
+   "pos": [
+    104,
+    0,
+    -2
+   ],
+   "box": [
+    9.6,
+    0.6,
+    1.6
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "scenery",
+   "id": "lighthouse",
+   "name": "Lighthouse",
+   "pos": [
+    117,
+    0,
+    -17
+   ],
+   "radius": 2.2
+  },
+  {
+   "zone": "port",
+   "kind": "sail_loft",
+   "id": "sail_loft",
+   "name": "Sail loft",
+   "pos": [
+    86.5,
+    0,
+    9.5
+   ],
+   "box": [
+    2.8,
+    2.2,
+    1
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "boat_frame",
+   "id": "boat_frame",
+   "name": "Boat frame",
+   "pos": [
+    99,
+    0,
+    13.5
+   ],
+   "box": [
+    3.4,
+    1.2,
+    1.6
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "block",
+   "pos": [
+    72.5,
+    0,
+    4
+   ],
+   "box": [
+    1.2,
+    2.2,
+    5.6
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "npc",
+   "id": "uthman",
+   "name": "Master Uthman",
+   "pos": [
+    57.3,
+    0,
+    -53.2
+   ],
+   "look": {
+    "style": "shirt",
+    "skin": [
+     0.55,
+     0.38,
+     0.25
+    ],
+    "shirt": [
+     0.32,
+     0.3,
+     0.3
+    ],
+    "trousers": [
+     0.22,
+     0.2,
+     0.18
+    ],
+    "vest": [
+     0.3,
+     0.2,
+     0.12
+    ],
+    "belt": true,
+    "beard": [
+     0.8,
+     0.78,
+     0.74
+    ]
+   }
+  },
+  {
+   "zone": "pass",
+   "kind": "iron_rock",
+   "id": "iron_1",
+   "name": "Iron rock",
+   "pos": [
+    36,
+    0,
+    -38
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "iron_rock",
+   "id": "iron_2",
+   "name": "Iron rock",
+   "pos": [
+    29,
+    0,
+    -52
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "iron_rock",
+   "id": "iron_3",
+   "name": "Iron rock",
+   "pos": [
+    40,
+    0,
+    -63
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "iron_rock",
+   "id": "iron_4",
+   "name": "Iron rock",
+   "pos": [
+    61,
+    0,
+    -37
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "gem_rock",
+   "id": "gem_1",
+   "name": "Gem rock",
+   "pos": [
+    25,
+    0,
+    -64
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "gem_rock",
+   "id": "gem_2",
+   "name": "Gem rock",
+   "pos": [
+    67,
+    0,
+    -66
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "gold_rock",
+   "id": "gold_1",
+   "name": "Gold rock",
+   "pos": [
+    33,
+    0,
+    -60
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "gold_rock",
+   "id": "gold_2",
+   "name": "Gold rock",
+   "pos": [
+    60,
+    0,
+    -61
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "tree",
+   "id": "tree_mtn1",
+   "pos": [
+    33,
+    0,
+    -33
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "tree",
+   "id": "tree_mtn2",
+   "pos": [
+    70,
+    0,
+    -44
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "house_block",
+   "name": "",
+   "pos": [
+    54,
+    0,
+    -58
+   ],
+   "color": [
+    0.8,
+    0.72,
+    0.6
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "house_block",
+   "name": "",
+   "pos": [
+    63,
+    0,
+    -53
+   ],
+   "color": [
+    0.87,
+    0.78,
+    0.58
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "rest_house",
+   "id": "rest_house_pass",
+   "name": "Rest House",
+   "pos": [
+    65,
+    0,
+    -63
+   ],
+   "color": [
+    0.88,
+    0.8,
+    0.66
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "bank",
+   "id": "bank_pass",
+   "pos": [
+    53,
+    0,
+    -46.5
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "gate",
+   "id": "pass_gate",
+   "name": "Rockfall",
+   "pos": [
+    42,
+    0,
+    -24.5
+   ],
+   "box": [
+    6.8,
+    2,
+    1.6
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "great_furnace",
+   "id": "great_furnace",
+   "name": "Great furnace",
+   "pos": [
+    56,
+    0,
+    -50
+   ],
+   "box": [
+    2.9,
+    2.8,
+    2.5
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "forge_anvil",
+   "id": "pass_forge",
+   "name": "Pass forge",
+   "pos": [
+    58.5,
+    0,
+    -51.5
+   ],
+   "box": [
+    1.3,
+    1,
+    1
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "block",
+   "pos": [
+    42,
+    0,
+    -24.5
+   ],
+   "box": [
+    6.8,
+    2.4,
+    1.4
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "dressing",
+   "what": "cliff",
+   "pos": [
+    27,
+    0,
+    -69
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "dressing",
+   "what": "cliff",
+   "pos": [
+    39,
+    0,
+    -70
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "dressing",
+   "what": "cliff",
+   "pos": [
+    52,
+    0,
+    -69
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "dressing",
+   "what": "cliff",
+   "pos": [
+    64,
+    0,
+    -70
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "dressing",
+   "what": "cliff",
+   "pos": [
+    71,
+    0,
+    -66
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "dressing",
+   "what": "boulder",
+   "pos": [
+    30,
+    0,
+    -44
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "dressing",
+   "what": "boulder",
+   "pos": [
+    45,
+    0,
+    -66
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "dressing",
+   "what": "boulder",
+   "pos": [
+    58,
+    0,
+    -34
+   ]
+  },
+  {
+   "zone": "pass",
+   "kind": "dressing",
+   "what": "boulder",
+   "pos": [
+    68,
+    0,
+    -48
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "npc",
+   "id": "huda",
+   "name": "Huda",
+   "pos": [
+    93.5,
+    0,
+    44.2
+   ],
+   "look": {
+    "style": "dress",
+    "skin": [
+     0.55,
+     0.4,
+     0.3
+    ],
+    "dress": [
+     0.55,
+     0.32,
+     0.2
+    ],
+    "hijab": [
+     0.62,
+     0.45,
+     0.28
+    ]
+   },
+   "shop": "oasis"
+  },
+  {
+   "zone": "oasis",
+   "kind": "npc",
+   "id": "yasir",
+   "name": "Yasir",
+   "pos": [
+    95.5,
+    0,
+    43
+   ],
+   "look": {
+    "style": "shirt",
+    "skin": [
+     0.6,
+     0.44,
+     0.32
+    ],
+    "shirt": [
+     0.7,
+     0.64,
+     0.52
+    ],
+    "trousers": [
+     0.38,
+     0.32,
+     0.26
+    ],
+    "beard": [
+     0.16,
+     0.12,
+     0.1
+    ],
+    "kufi": [
+     0.85,
+     0.8,
+     0.7
+    ]
+   }
+  },
+  {
+   "zone": "oasis",
+   "kind": "npc",
+   "id": "marwan",
+   "name": "Marwan",
+   "pos": [
+    110,
+    0,
+    58
+   ],
+   "look": {
+    "style": "shirt",
+    "skin": [
+     0.58,
+     0.42,
+     0.3
+    ],
+    "shirt": [
+     0.45,
+     0.4,
+     0.35
+    ],
+    "trousers": [
+     0.3,
+     0.26,
+     0.22
+    ],
+    "beard": [
+     0.16,
+     0.12,
+     0.1
+    ]
+   }
+  },
+  {
+   "zone": "oasis",
+   "kind": "npc",
+   "id": "crew_1",
+   "name": "Road hand",
+   "pos": [
+    92.5,
+    0,
+    33.5
+   ],
+   "look": {
+    "style": "shirt",
+    "skin": [
+     0.62,
+     0.46,
+     0.33
+    ],
+    "shirt": [
+     0.5,
+     0.44,
+     0.36
+    ],
+    "trousers": [
+     0.34,
+     0.3,
+     0.26
+    ]
+   }
+  },
+  {
+   "zone": "oasis",
+   "kind": "npc",
+   "id": "crew_2",
+   "name": "Road hand",
+   "pos": [
+    88,
+    0,
+    55
+   ],
+   "look": {
+    "style": "shirt",
+    "skin": [
+     0.56,
+     0.41,
+     0.3
+    ],
+    "shirt": [
+     0.44,
+     0.4,
+     0.34
+    ],
+    "trousers": [
+     0.3,
+     0.27,
+     0.24
+    ],
+    "beard": [
+     0.16,
+     0.12,
+     0.1
+    ]
+   }
+  },
+  {
+   "zone": "oasis",
+   "kind": "rest_house",
+   "id": "rest_house_oasis",
+   "name": "Rest House",
+   "pos": [
+    84,
+    0,
+    38
+   ],
+   "color": [
+    0.87,
+    0.78,
+    0.58
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "house_block",
+   "name": "",
+   "pos": [
+    113,
+    0,
+    55.5
+   ],
+   "color": [
+    0.87,
+    0.78,
+    0.58
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "house_block",
+   "name": "",
+   "pos": [
+    115.5,
+    0,
+    63
+   ],
+   "color": [
+    0.8,
+    0.72,
+    0.6
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "bank",
+   "id": "bank_oasis",
+   "pos": [
+    86.6,
+    0,
+    42
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "stall",
+   "pos": [
+    93.5,
+    0,
+    45.5
+   ],
+   "cloth": "cloth_red"
+  },
+  {
+   "zone": "oasis",
+   "kind": "stall",
+   "pos": [
+    111,
+    0,
+    61.5
+   ],
+   "cloth": "cloth_green"
+  },
+  {
+   "zone": "oasis",
+   "kind": "cart",
+   "id": "cart_oasis",
+   "pos": [
+    98.5,
+    0,
+    44
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "road_well",
+   "id": "well_oasis_1",
+   "pos": [
+    87.3,
+    0,
+    33
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "road_well",
+   "id": "well_oasis_2",
+   "pos": [
+    87.3,
+    0,
+    41.5
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "great_well",
+   "id": "great_well",
+   "pos": [
+    104.5,
+    0,
+    50
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "gate",
+   "id": "oasis_gate",
+   "name": "Oasis Road gate",
+   "pos": [
+    90,
+    0,
+    24.5
+   ],
+   "box": [
+    3.6,
+    2.2,
+    1.6
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "gate",
+   "id": "town_gate",
+   "name": "The town gate",
+   "pos": [
+    107.5,
+    0,
+    59
+   ],
+   "box": [
+    1.6,
+    2.4,
+    4.2
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "shop",
+   "id": "town_stall",
+   "name": "Marwan's stall",
+   "pos": [
+    111,
+    0,
+    61.5
+   ],
+   "box": [
+    2.4,
+    1.4,
+    1.6
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "block",
+   "pos": [
+    90,
+    0,
+    24.5
+   ],
+   "box": [
+    3.6,
+    2.2,
+    1.1
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "block",
+   "pos": [
+    107.5,
+    0,
+    59
+   ],
+   "box": [
+    1,
+    2.4,
+    3.8
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "palm",
+   "id": "palm_103_36",
+   "name": "Date palm",
+   "pos": [
+    103,
+    0,
+    36
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "palm",
+   "id": "palm_107_40",
+   "name": "Date palm",
+   "pos": [
+    107,
+    0,
+    40
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "palm",
+   "id": "palm_101_58",
+   "name": "Date palm",
+   "pos": [
+    101,
+    0,
+    58
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "palm",
+   "id": "palm_106_62",
+   "name": "Date palm",
+   "pos": [
+    106,
+    0,
+    62
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "palm",
+   "id": "palm_110_34",
+   "name": "Date palm",
+   "pos": [
+    110,
+    0,
+    34
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "palm",
+   "id": "palm_99_64",
+   "name": "Date palm",
+   "pos": [
+    99,
+    0,
+    64
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "palm",
+   "id": "palm_112_52",
+   "name": "Date palm",
+   "pos": [
+    112,
+    0,
+    52
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "desert_herb",
+   "id": "dherb_82_58",
+   "name": "Desert herb",
+   "pos": [
+    82,
+    0,
+    58
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "desert_herb",
+   "id": "dherb_100_66",
+   "name": "Desert herb",
+   "pos": [
+    100,
+    0,
+    66
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "desert_herb",
+   "id": "dherb_112_44",
+   "name": "Desert herb",
+   "pos": [
+    112,
+    0,
+    44
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "dressing",
+   "what": "shrub",
+   "pos": [
+    78,
+    0,
+    30
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "dressing",
+   "what": "shrub",
+   "pos": [
+    100,
+    0,
+    28
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "dressing",
+   "what": "shrub",
+   "pos": [
+    85,
+    0,
+    62
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "dressing",
+   "what": "shrub",
+   "pos": [
+    116,
+    0,
+    40
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "dressing",
+   "what": "shrub",
+   "pos": [
+    76,
+    0,
+    52
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "dressing",
+   "what": "shrub",
+   "pos": [
+    95,
+    0,
+    68
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "rock",
+   "id": "rock_o_80_44",
+   "pos": [
+    80,
+    0,
+    44
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "rock",
+   "id": "rock_o_108_30",
+   "pos": [
+    108,
+    0,
+    30
+   ]
+  },
+  {
+   "zone": "oasis",
+   "kind": "rock",
+   "id": "rock_o_90_60",
+   "pos": [
+    90,
+    0,
+    60
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "old_oak",
+   "id": "old_oak_1",
+   "name": "Old oak",
+   "pos": [
+    -7.5,
+    0,
+    -51.5
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "old_oak",
+   "id": "old_oak_2",
+   "name": "Old oak",
+   "pos": [
+    -0.5,
+    0,
+    -57.5
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "rare_herb",
+   "id": "rare_herb_1",
+   "name": "Rare herbs",
+   "pos": [
+    -15,
+    0,
+    -61
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "herb",
+   "id": "herb_f1",
+   "name": "Herb patch",
+   "pos": [
+    -6,
+    0,
+    -38
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "herb",
+   "id": "herb_f2",
+   "name": "Herb patch",
+   "pos": [
+    14,
+    0,
+    -52
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "game_trail",
+   "id": "trail_1",
+   "name": "Game trail",
+   "pos": [
+    12,
+    0,
+    -46
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "game_trail",
+   "id": "trail_2",
+   "name": "Game trail",
+   "pos": [
+    -12,
+    0,
+    -42
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "game_trail",
+   "id": "trail_3",
+   "name": "Game trail",
+   "pos": [
+    4,
+    0,
+    -60
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "tree",
+   "id": "tree_d1",
+   "pos": [
+    16,
+    0,
+    -34
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "tree",
+   "id": "tree_d2",
+   "pos": [
+    -16,
+    0,
+    -34
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "tree",
+   "id": "tree_d3",
+   "pos": [
+    18,
+    0,
+    -58
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "tree",
+   "id": "tree_d4",
+   "pos": [
+    -18,
+    0,
+    -48
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "rest_house",
+   "id": "rest_house_forest",
+   "name": "Rest House",
+   "pos": [
+    9,
+    0,
+    -36
+   ],
+   "color": [
+    0.87,
+    0.78,
+    0.58
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "bank",
+   "id": "bank_forest",
+   "pos": [
+    6.8,
+    0,
+    -34.3
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "stall",
+   "pos": [
+    12.5,
+    0,
+    -40.5
+   ],
+   "cloth": "cloth_green"
+  },
+  {
+   "zone": "forest",
+   "kind": "gate",
+   "id": "forest_gate",
+   "name": "Deep Forest gate",
+   "pos": [
+    3,
+    0,
+    -24.5
+   ],
+   "box": [
+    6,
+    2.4,
+    1.8
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "shop",
+   "id": "forest_stall",
+   "name": "Forester's stall",
+   "pos": [
+    12.5,
+    0,
+    -40.5
+   ],
+   "box": [
+    2.4,
+    1.4,
+    1.6
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "block",
+   "pos": [
+    -12,
+    0,
+    -24.5
+   ],
+   "box": [
+    24,
+    2.4,
+    1.4
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "block",
+   "pos": [
+    15,
+    0,
+    -24.5
+   ],
+   "box": [
+    18,
+    2.4,
+    1.4
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "block",
+   "pos": [
+    3,
+    0,
+    -24.5
+   ],
+   "box": [
+    6,
+    2.4,
+    1.2
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "dressing",
+   "what": "tree",
+   "pos": [
+    -20,
+    0,
+    -30
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "dressing",
+   "what": "tree",
+   "pos": [
+    20,
+    0,
+    -44
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "dressing",
+   "what": "tree",
+   "pos": [
+    -10,
+    0,
+    -66
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "dressing",
+   "what": "tree",
+   "pos": [
+    8,
+    0,
+    -68
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "dressing",
+   "what": "tree",
+   "pos": [
+    -21,
+    0,
+    -62
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "dressing",
+   "what": "tree",
+   "pos": [
+    21,
+    0,
+    -66
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "dressing",
+   "what": "tree",
+   "pos": [
+    0,
+    0,
+    -30
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "dressing",
+   "what": "tree",
+   "pos": [
+    -14,
+    0,
+    -56
+   ]
+  },
+  {
+   "zone": "forest",
+   "kind": "dressing",
+   "what": "tree",
+   "pos": [
+    16,
+    0,
+    -64
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "npc",
+   "id": "abdullah",
+   "name": "Shaykh Abdullah",
+   "pos": [
+    7.5,
+    0,
+    -8
+   ],
+   "look": {
+    "style": "robe",
+    "skin": [
+     0.62,
+     0.47,
+     0.34
+    ],
+    "robe": [
+     0.9,
+     0.88,
+     0.82
+    ],
+    "kufi": [
+     0.95,
+     0.93,
+     0.88
+    ],
+    "beard": [
+     0.78,
+     0.76,
+     0.72
+    ]
+   }
+  },
+  {
+   "zone": "valley",
+   "kind": "npc",
+   "id": "umm_maryam",
+   "name": "Umm Maryam",
+   "pos": [
+    52.8,
+    0,
+    -13.8
+   ],
+   "look": {
+    "style": "dress",
+    "skin": [
+     0.66,
+     0.52,
+     0.4
+    ],
+    "dress": [
+     0.3,
+     0.36,
+     0.42
+    ],
+    "hijab": [
+     0.24,
+     0.3,
+     0.38
+    ]
+   }
+  },
+  {
+   "zone": "valley",
+   "kind": "cart",
+   "id": "cart_valley",
+   "pos": [
+    43,
+    0,
+    -7.5
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "cart",
+   "id": "cart_port",
+   "pos": [
+    94,
+    0,
+    8.5
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "study",
+   "id": "study_desk",
+   "name": "Study desk",
+   "pos": [
+    51.5,
+    0,
+    -12.2
+   ],
+   "box": [
+    1.9,
+    1,
+    1
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "block",
+   "pos": [
+    -15,
+    0,
+    49.6
+   ],
+   "box": [
+    11,
+    1.2,
+    0.6
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "block",
+   "pos": [
+    -15,
+    0,
+    60.4
+   ],
+   "box": [
+    11,
+    1.2,
+    0.6
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "block",
+   "pos": [
+    -20.4,
+    0,
+    55
+   ],
+   "box": [
+    0.6,
+    1.2,
+    11
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "block",
+   "pos": [
+    -9.6,
+    0,
+    55
+   ],
+   "box": [
+    0.6,
+    1.2,
+    11
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "sheep",
+   "id": "sheep_1",
+   "pos": [
+    -16.5,
+    0,
+    53
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "sheep",
+   "id": "sheep_2",
+   "pos": [
+    -13.5,
+    0,
+    56.5
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "sheep",
+   "id": "sheep_3",
+   "pos": [
+    -17.5,
+    0,
+    58
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "goat",
+   "id": "goat_1",
+   "pos": [
+    -12,
+    0,
+    52.5
+   ]
+  },
+  {
+   "zone": "valley",
+   "kind": "goat",
+   "id": "goat_2",
+   "pos": [
+    -14,
+    0,
+    50.8
+   ]
+  },
+  {
+   "zone": "port",
+   "kind": "npc",
+   "id": "factor",
+   "name": "Factor Hisham",
+   "pos": [
+    88,
+    0,
+    -9.5
+   ],
+   "look": {
+    "style": "shirt",
+    "skin": [
+     0.62,
+     0.47,
+     0.34
+    ],
+    "shirt": [
+     0.16,
+     0.16,
+     0.21
+    ],
+    "trousers": [
+     0.1,
+     0.1,
+     0.13
+    ],
+    "vest": [
+     0.32,
+     0.09,
+     0.11
+    ],
+    "belt": true,
+    "beard": [
+     0.14,
+     0.11,
+     0.08
+    ],
+    "kufi": [
+     0.16,
+     0.16,
+     0.21
+    ]
+   }
+  },
+  {
+   "zone": "port",
+   "kind": "cart",
+   "id": "cart_town",
+   "pos": [
+    106,
+    0,
+    54.5
+   ]
+  },
+  {
+   "zone": "survey",
+   "kind": "survey",
+   "id": "survey_masjid",
+   "pos": [
+    20,
+    0,
+    -18
+   ]
+  },
+  {
+   "zone": "survey",
+   "kind": "survey",
+   "id": "survey_town",
+   "pos": [
+    66,
+    0,
+    -16
+   ]
+  },
+  {
+   "zone": "survey",
+   "kind": "survey",
+   "id": "survey_fields",
+   "pos": [
+    6,
+    0,
+    62
+   ]
+  },
+  {
+   "zone": "survey",
+   "kind": "survey",
+   "id": "survey_port",
+   "pos": [
+    100,
+    0,
+    18
+   ]
+  },
+  {
+   "zone": "survey",
+   "kind": "survey",
+   "id": "survey_pass_w",
+   "pos": [
+    28,
+    0,
+    -34
+   ]
+  },
+  {
+   "zone": "survey",
+   "kind": "survey",
+   "id": "survey_pass_e",
+   "pos": [
+    68,
+    0,
+    -58
+   ]
+  }
+ ]
+}

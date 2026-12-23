@@ -1,0 +1,21 @@
+{
+  "_status": "proposed",
+  "_note": "The player's house, furnished (playtest pass, G; owner's brief of 12 Dec 2026). furniture = things placed on the house's half-metre floor grid: size = cells wide and deep, height in metres (under 1.3, so nothing in the house ever hides the player), flat = walked on, limit = how many may stand in the house. They are made at stations (stations.json, 'once'). A bed of any kind would be 'rest'. kitchen = built once, in its own place along the north wall; its items come from the pack first, then the bank. Every number is proposed.",
+  "furniture": {
+    "wood_bed":       { "size": [2, 4], "height": 0.95, "limit": 1 },
+    "wood_table":     { "size": [3, 2], "height": 0.78 },
+    "wood_stool":     { "size": [1, 1], "height": 0.48 },
+    "wood_shelves":   { "size": [3, 1], "height": 1.25 },
+    "kitchen_dresser":{ "size": [2, 1], "height": 1.2 },
+    "woven_rug":      { "size": [4, 3], "height": 0.02, "flat": true }
+  },
+  "kitchen": {
+    "name": "The house kitchen",
+    "line": "A clay stove, a long counter and a basin, against the north wall of your own house.",
+    "done": "The stove draws well, and the counter is yours.",
+    "level": 3,
+    "items": { "planks": 4, "beam": 1, "frame": 2, "stone": 8, "clay_pot": 2 },
+    "xp": 120,
+    "opens": ["Cooking at home: fish, wheat and meat", "Road meals, the food that keeps on an expedition"]
+  }
+}

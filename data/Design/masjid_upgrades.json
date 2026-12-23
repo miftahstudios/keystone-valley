@@ -1,0 +1,25 @@
+{
+    "_note": "NEW DESIGN, not from the Godot build. Owner-approved 9-10 Dec 2026: the masjid opens as a plain hall and the student buys upgrades. Hand-authored; Tools/Extract-GodotData.ps1 never touches this folder. Costs fit the slice: all ten together cost 300 coins (the slice's three quests pay 320), 48 stone, and 34 planks, 3 beams and 6 frames. Every one takes something Carpentry makes (owner's brief, 12 Dec 2026: Carpentry makes, Construction builds; the amounts are proposed, it was 42 logs before). xp goes to Construction, as the Godot board projects do. stage (12 Dec 2026, owner's ruling) = waits for that stage of the masjid's restoration (masjid_stages.json); none = needs no stage. What an older save has built stays built.",
+    "upgrades": [
+        { "id": "shoe_racks",    "name": "Shoe racks",           "tier": 1, "qp": 1, "items": { "planks": 6 },              "coins": 10, "xp": 30,
+          "desc": "Two low wooden racks by the door, a row of sandals already waiting on them." },
+        { "id": "rugs",          "name": "Plain rugs",           "tier": 1, "qp": 1, "items": { "planks": 2 },              "coins": 25, "xp": 20,
+          "desc": "Three plain woven rugs laid across the bare boards." },
+        { "id": "lanterns",      "name": "Wall lanterns",        "tier": 1, "qp": 1, "items": { "stone": 4, "planks": 2 },               "coins": 15, "xp": 25,
+          "desc": "Small lanterns on stone brackets along the walls. The hall is warmer for them." },
+        { "id": "mihrab",        "name": "Mihrab niche",         "tier": 1, "qp": 2, "stage": 1, "items": { "stone": 12, "frame": 1 },              "coins": 10, "xp": 50,
+          "desc": "A pointed niche of dressed stone set into the front wall, plain and true." },
+        { "id": "minbar",        "name": "Minbar",               "tier": 1, "qp": 2, "stage": 1, "items": { "planks": 8, "beam": 2 },               "coins": 30, "xp": 60,
+          "desc": "Wooden steps with carved rails and a small canopy, beside the niche." },
+        { "id": "women_section", "name": "Sisters' section",     "tier": 1, "qp": 2, "stage": 1, "items": { "frame": 5 },               "coins": 20, "xp": 40,
+          "desc": "A tall wooden lattice screens off the west side of the hall for the sisters." },
+        { "id": "carpet_rows",   "name": "Hall carpet",          "tier": 1, "qp": 2, "stage": 2, "items": { "planks": 4 },              "coins": 40, "xp": 30, "requires": "rugs", "replaces": "rugs",
+          "desc": "One carpet across the whole hall, with straight rows woven into it." },
+        { "id": "hanging_lamps", "name": "Hanging lamps",        "tier": 1, "qp": 2, "stage": 2, "items": { "beam": 1 },                "coins": 40, "xp": 30, "requires": "lanterns",
+          "desc": "Glass lamps hung on chains above the hall, glowing gold." },
+        { "id": "wudu_men",      "name": "Brothers' washroom",   "tier": 2, "qp": 3, "stage": 5, "items": { "stone": 16, "planks": 6 },   "coins": 55, "xp": 80,
+          "desc": "A tiled washroom with a row of taps and low stone stools for wudu. For the brothers." },
+        { "id": "wudu_women",    "name": "Sisters' washroom",    "tier": 2, "qp": 3, "stage": 5, "items": { "stone": 16, "planks": 6 },   "coins": 55, "xp": 80,
+          "desc": "A tiled washroom with a row of taps and low stone stools for wudu, its door on the far side. For the sisters." }
+    ]
+}

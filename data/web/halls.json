@@ -1,0 +1,505 @@
+{
+ "_note": "E4, the six Circles and the Great Souq board (owner's order of 22 Dec 2026). A hall opens to anyone with level 40 in one of its circle's skills. A commission's master moves inside once the valley's story is told and the player may enter, so no quest is ever shut away. Places, levels, prices and recipes are PROPOSED [P]. The Field Circle has no master commission in the design data, so nobody was invented for it.",
+ "entry": 40,
+ "halls": {
+  "smiths": {
+   "name": "The Smiths' Circle",
+   "skills": ["Mining", "Smithing"],
+   "master": "uthman"
+  },
+  "timber": {
+   "name": "The Timber Circle",
+   "skills": ["Woodcutting", "Carpentry", "Construction"],
+   "master": "tariq"
+  },
+  "shore": {
+   "name": "The Shore Circle",
+   "skills": ["Fishing", "Cooking"],
+   "master": "salim"
+  },
+  "field": {
+   "name": "The Field Circle",
+   "skills": ["Farming", "Herbalism", "Animal Care", "Hunting"],
+   "master": ""
+  },
+  "letters": {
+   "name": "The Circle of Letters",
+   "skills": ["Scholarship", "Cartography"],
+   "master": "abdullah"
+  },
+  "market": {
+   "name": "The Market Circle",
+   "skills": ["Trading", "Crafting", "Weaving"],
+   "master": "omar"
+  }
+ },
+ "rooms": {
+  "hall_smiths": {
+   "rect": [49.25, -38.25, 54.75, -33.75],
+   "door": "s",
+   "at": 52,
+   "w": 1.4,
+   "wall": 0.25,
+   "cloth": "red",
+   "seed": 11
+  },
+  "hall_timber": {
+   "rect": [-9.55, -48.25, -4.05, -43.75],
+   "door": "s",
+   "at": -6.8,
+   "w": 1.4,
+   "wall": 0.25,
+   "cloth": "green",
+   "seed": 14
+  },
+  "hall_shore": {
+   "rect": [91.25, -21.65, 96.75, -17.15],
+   "door": "s",
+   "at": 94,
+   "w": 1.4,
+   "wall": 0.25,
+   "cloth": "blue",
+   "seed": 17
+  },
+  "hall_field": {
+   "rect": [21.65, 37.75, 27.15, 42.25],
+   "door": "s",
+   "at": 24.4,
+   "w": 1.4,
+   "wall": 0.25,
+   "cloth": "green",
+   "seed": 20
+  },
+  "hall_letters": {
+   "rect": [58.45, -22.05, 63.95, -17.55],
+   "door": "s",
+   "at": 61.2,
+   "w": 1.4,
+   "wall": 0.25,
+   "cloth": "blue",
+   "seed": 23
+  },
+  "hall_market": {
+   "rect": [31.25, 13.75, 36.75, 18.25],
+   "door": "s",
+   "at": 34,
+   "w": 1.4,
+   "wall": 0.25,
+   "cloth": "red",
+   "seed": 26
+  }
+ },
+ "items": {
+  "folded_hinge": {
+   "name": "Folded hinge",
+   "short": "Hinge",
+   "color": [0.52, 0.53, 0.58],
+   "examine": "A gate hinge of folded steel. It will outlast the gate."
+  },
+  "lattice_panel": {
+   "name": "Lattice panel",
+   "short": "Lattice",
+   "color": [0.66, 0.45, 0.25],
+   "examine": "A carved screen of eight-point stars, joined without a nail showing."
+  },
+  "smoked_fish": {
+   "name": "Smoked fish",
+   "short": "Smoked",
+   "color": [0.7, 0.42, 0.2],
+   "food": 45,
+   "examine": "Deep-water fish, smoked slowly over oak."
+  },
+  "herb_bundle": {
+   "name": "Dried herb bundle",
+   "short": "Bundle",
+   "color": [0.48, 0.54, 0.3],
+   "examine": "Herbs dried in the shade and tied by kind."
+  },
+  "pressed_atlas": {
+   "name": "Pressed atlas",
+   "short": "Atlas",
+   "color": [0.3, 0.26, 0.44],
+   "examine": "Ledger, map and almanac under one cover."
+  },
+  "trade_bale": {
+   "name": "Sealed bale",
+   "short": "Bale",
+   "color": [0.74, 0.6, 0.38],
+   "examine": "Cloth counted, pressed and sealed. Nobody needs to open it to trust it."
+  },
+  "smiths_mantle": {
+   "name": "Smiths' Circle mantle",
+   "short": "Mantle",
+   "color": [0.5, 0.2, 0.15],
+   "single": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "Worn by members of the circle. It does nothing but say so."
+  },
+  "timber_mantle": {
+   "name": "Timber Circle mantle",
+   "short": "Mantle",
+   "color": [0.3, 0.36, 0.18],
+   "single": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "Worn by members of the circle. It does nothing but say so."
+  },
+  "shore_mantle": {
+   "name": "Shore Circle mantle",
+   "short": "Mantle",
+   "color": [0.18, 0.4, 0.48],
+   "single": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "Worn by members of the circle. It does nothing but say so."
+  },
+  "field_mantle": {
+   "name": "Field Circle mantle",
+   "short": "Mantle",
+   "color": [0.56, 0.5, 0.2],
+   "single": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "Worn by members of the circle. It does nothing but say so."
+  },
+  "letters_mantle": {
+   "name": "Circle of Letters mantle",
+   "short": "Mantle",
+   "color": [0.26, 0.24, 0.44],
+   "single": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "Worn by members of the circle. It does nothing but say so."
+  },
+  "market_mantle": {
+   "name": "Market Circle mantle",
+   "short": "Mantle",
+   "color": [0.58, 0.36, 0.16],
+   "single": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "Worn by members of the circle. It does nothing but say so."
+  }
+ },
+ "stations": {
+  "fold_bench_hinge": {
+   "at": "fold_bench",
+   "in": "steel_bar",
+   "in_n": 1,
+   "also": {
+    "iron_fittings": 2
+   },
+   "out": "folded_hinge",
+   "skill": "Smithing",
+   "level": 45,
+   "xp": 160,
+   "interval": 2,
+   "verb": "Make",
+   "menu": "Fold a gate hinge"
+  },
+  "joinery_bench_lattice": {
+   "at": "joinery_bench",
+   "in": "planks",
+   "in_n": 6,
+   "also": {
+    "lime_plaster": 1
+   },
+   "out": "lattice_panel",
+   "skill": "Carpentry",
+   "level": 45,
+   "xp": 150,
+   "interval": 2,
+   "verb": "Make",
+   "menu": "Join a lattice panel"
+  },
+  "smoke_rack_fish": {
+   "at": "smoke_rack",
+   "in": "raw_deep_fish",
+   "in_n": 2,
+   "also": {
+    "logs": 1
+   },
+   "out": "smoked_fish",
+   "skill": "Cooking",
+   "level": 45,
+   "xp": 120,
+   "interval": 2,
+   "verb": "Make",
+   "menu": "Smoke deep-water fish"
+  },
+  "drying_rack_bundle": {
+   "at": "drying_rack",
+   "in": "herbs",
+   "in_n": 6,
+   "also": {
+    "flax": 1
+   },
+   "out": "herb_bundle",
+   "skill": "Herbalism",
+   "level": 45,
+   "xp": 140,
+   "interval": 2,
+   "verb": "Make",
+   "menu": "Dry and tie a herb bundle"
+  },
+  "book_press_atlas": {
+   "at": "book_press",
+   "in": "copied_almanac",
+   "in_n": 1,
+   "also": {
+    "copied_ledger": 1,
+    "sketch_map": 1
+   },
+   "out": "pressed_atlas",
+   "skill": "Scholarship",
+   "level": 45,
+   "xp": 260,
+   "interval": 2,
+   "verb": "Make",
+   "menu": "Press an atlas"
+  },
+  "bale_table_bale": {
+   "at": "bale_table",
+   "in": "cloth",
+   "in_n": 6,
+   "also": {
+    "flax": 1
+   },
+   "out": "trade_bale",
+   "skill": "Trading",
+   "level": 45,
+   "xp": 110,
+   "interval": 2,
+   "verb": "Make",
+   "menu": "Press and seal a bale"
+  }
+ },
+ "shop_sell": {
+  "omar": {
+   "folded_hinge": 210,
+   "lattice_panel": 95,
+   "smoked_fish": 48,
+   "herb_bundle": 70,
+   "pressed_atlas": 185,
+   "trade_bale": 172
+  },
+  "port": {
+   "folded_hinge": 220,
+   "lattice_panel": 100,
+   "smoked_fish": 40,
+   "trade_bale": 178,
+   "pressed_atlas": 190
+  },
+  "oasis": {
+   "smoked_fish": 60,
+   "herb_bundle": 86,
+   "lattice_panel": 104,
+   "trade_bale": 182
+  },
+  "town": {
+   "smoked_fish": 50,
+   "lattice_panel": 98,
+   "herb_bundle": 74
+  },
+  "forest": {
+   "herb_bundle": 72
+  }
+ },
+ "shops": {
+  "circle_smiths": {
+   "name": "The Smiths' counter",
+   "buy": {
+    "copper_bar": 42,
+    "iron_bar": 58,
+    "nails": 8,
+    "smiths_mantle": 2500
+   }
+  },
+  "circle_timber": {
+   "name": "The Timber counter",
+   "buy": {
+    "logs": 12,
+    "planks": 18,
+    "hardwood": 34,
+    "timber_mantle": 2500
+   }
+  },
+  "circle_shore": {
+   "name": "The Shore counter",
+   "buy": {
+    "raw_deep_fish": 32,
+    "cooked_deep_fish": 62,
+    "sailcloth": 46,
+    "shore_mantle": 2500
+   }
+  },
+  "circle_field": {
+   "name": "The Field counter",
+   "buy": {
+    "wheat": 14,
+    "herbs": 20,
+    "flax": 12,
+    "milk": 14,
+    "field_mantle": 2500
+   }
+  },
+  "circle_letters": {
+   "name": "The Letters counter",
+   "buy": {
+    "cloth": 32,
+    "bound_book": 72,
+    "sketch_map": 40,
+    "letters_mantle": 2500
+   }
+  },
+  "circle_market": {
+   "name": "The Market counter",
+   "buy": {
+    "cloth": 32,
+    "clay_pot": 24,
+    "gem": 95,
+    "market_mantle": 2500
+   }
+  }
+ },
+ "examine": {
+  "fold_bench": "An anvil with a swage cut for folding.",
+  "joinery_bench": "A bench with a hundred small clamps.",
+  "smoke_rack": "Oak smoke, and patience.",
+  "drying_rack": "Herbs hang here out of the sun.",
+  "book_press": "A screw press for books.",
+  "bale_table": "A press, a rope, and a seal.",
+  "souq_board": "The Great Souq's price board: every good, every market, today."
+ },
+ "place": [
+  {
+   "zone": "pass",
+   "kind": "fold_bench",
+   "id": "fold_bench",
+   "name": "Folding bench",
+   "pos": [53.5, 0, -37.5],
+   "foot": [0.8, 0.4, 1],
+   "room": "hall_smiths"
+  },
+  {
+   "zone": "pass",
+   "kind": "counter",
+   "id": "counter_smiths",
+   "name": "Circle counter",
+   "shop": "circle_smiths",
+   "pos": [53.7, 0, -35.3],
+   "foot": [0.75, 0.3, 1],
+   "room": "hall_smiths",
+   "cloth": "red"
+  },
+  {
+   "zone": "forest",
+   "kind": "joinery_bench",
+   "id": "joinery_bench",
+   "name": "Joinery bench",
+   "pos": [-5.3, 0, -47.5],
+   "foot": [0.8, 0.4, 1],
+   "room": "hall_timber"
+  },
+  {
+   "zone": "forest",
+   "kind": "counter",
+   "id": "counter_timber",
+   "name": "Circle counter",
+   "shop": "circle_timber",
+   "pos": [-5.1, 0, -45.3],
+   "foot": [0.75, 0.3, 1],
+   "room": "hall_timber",
+   "cloth": "green"
+  },
+  {
+   "zone": "port",
+   "kind": "smoke_rack",
+   "id": "smoke_rack",
+   "name": "Smoking rack",
+   "pos": [95.5, 0, -20.9],
+   "foot": [0.8, 0.4, 1],
+   "room": "hall_shore"
+  },
+  {
+   "zone": "port",
+   "kind": "counter",
+   "id": "counter_shore",
+   "name": "Circle counter",
+   "shop": "circle_shore",
+   "pos": [95.7, 0, -18.7],
+   "foot": [0.75, 0.3, 1],
+   "room": "hall_shore",
+   "cloth": "blue"
+  },
+  {
+   "zone": "fields",
+   "kind": "drying_rack",
+   "id": "drying_rack",
+   "name": "Drying rack",
+   "pos": [25.9, 0, 38.5],
+   "foot": [0.8, 0.4, 1],
+   "room": "hall_field"
+  },
+  {
+   "zone": "fields",
+   "kind": "counter",
+   "id": "counter_field",
+   "name": "Circle counter",
+   "shop": "circle_field",
+   "pos": [26.1, 0, 40.7],
+   "foot": [0.75, 0.3, 1],
+   "room": "hall_field",
+   "cloth": "green"
+  },
+  {
+   "zone": "town",
+   "kind": "book_press",
+   "id": "book_press",
+   "name": "Book press",
+   "pos": [62.7, 0, -21.3],
+   "foot": [0.8, 0.4, 1],
+   "room": "hall_letters"
+  },
+  {
+   "zone": "town",
+   "kind": "counter",
+   "id": "counter_letters",
+   "name": "Circle counter",
+   "shop": "circle_letters",
+   "pos": [62.9, 0, -19.1],
+   "foot": [0.75, 0.3, 1],
+   "room": "hall_letters",
+   "cloth": "blue"
+  },
+  {
+   "zone": "town",
+   "kind": "bale_table",
+   "id": "bale_table",
+   "name": "Baling table",
+   "pos": [35.5, 0, 14.5],
+   "foot": [0.8, 0.4, 1],
+   "room": "hall_market"
+  },
+  {
+   "zone": "town",
+   "kind": "counter",
+   "id": "counter_market",
+   "name": "Circle counter",
+   "shop": "circle_market",
+   "pos": [35.7, 0, 16.7],
+   "foot": [0.75, 0.3, 1],
+   "room": "hall_market",
+   "cloth": "red"
+  },
+  {
+   "zone": "port",
+   "kind": "souq_board",
+   "id": "souq_board",
+   "name": "Great Souq prices",
+   "pos": [85.2, 0, -7],
+   "foot": [0.9, 0.2, 1]
+  }
+ ]
+}

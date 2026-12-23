@@ -1,0 +1,26 @@
+{
+ "_note": "Changing how the traveller looks (owner's order of 22 Dec 2026, Change 2). Everything here is PROPOSED [P] by the builder: the six starter outfits, the two fees, the wardrobe, and where the barber and the tailor stand. The options and colours themselves are the owner's (../Design/creator.json); outfits name them. The barber and the tailor have no written lines: theirs are marked placeholders.",
+ "fees": {"barber": 40, "tailor": 60},
+ "outfits": {
+  "craftsman": {"boy": {"top_style": "tunic", "top": "Walnut", "leg_style": "trousers", "leg": "Slate", "hands": "bracers", "shoes": "Brown", "headwear": "none"}, "girl": {"top_style": "tunic", "top": "Walnut", "leg_style": "skirt", "leg": "Slate", "hands": "bracers", "shoes": "Brown", "hijab_style": "wrapped", "hijab": "White"}},
+  "provider": {"boy": {"top_style": "tunic", "top": "Olive", "leg_style": "sirwal", "leg": "Sand", "hands": "none", "shoes": "Tan", "headwear": "kufi", "hat": "Cream"}, "girl": {"top_style": "dress", "top": "Thobe green", "hands": "none", "shoes": "Tan", "hijab_style": "khimar", "hijab": "White"}},
+  "ranger": {"boy": {"top_style": "tunic", "top": "Thobe green", "leg_style": "trousers", "leg": "Walnut", "hands": "gloves", "shoes": "Dark brown", "headwear": "cap", "hat": "Walnut"}, "girl": {"top_style": "tunic", "top": "Olive", "leg_style": "trousers", "leg": "Walnut", "hands": "gloves", "shoes": "Dark brown", "hijab_style": "underscarf", "hijab": "Walnut"}},
+  "merchant": {"boy": {"top_style": "thobe", "top": "Indigo", "hands": "none", "shoes": "Oxblood", "headwear": "kufi", "hat": "White"}, "girl": {"top_style": "abaya", "top": "Plum", "hands": "none", "shoes": "Oxblood", "hijab_style": "wrapped", "hijab": "Rose"}},
+  "student": {"boy": {"top_style": "thobe", "top": "White", "hands": "none", "shoes": "Black", "headwear": "kufi", "hat": "White"}, "girl": {"top_style": "abaya", "top": "Charcoal", "hands": "none", "shoes": "Black", "hijab_style": "khimar", "hijab": "Black"}},
+  "sailor": {"boy": {"top_style": "shirt", "top": "Cream", "leg_style": "sirwal", "leg": "Indigo", "hands": "none", "shoes": "Tan", "headwear": "cap", "hat": "Indigo"}, "girl": {"top_style": "tunic", "top": "Indigo", "leg_style": "skirt", "leg": "Teal", "hands": "none", "shoes": "Tan", "hijab_style": "wrapped", "hijab": "Teal"}}
+ },
+ "items": {"wardrobe": {"name": "Wardrobe", "short": "Wardrobe", "color": [0.42, 0.29, 0.17], "examine": "A low clothes press with two doors. At home, you change your looks here for nothing."}},
+ "furniture": {"wardrobe": {"size": [2, 1], "height": 1.25, "limit": 1}},
+ "stations": {"workbench_wardrobe": {"at": "workbench", "once": true, "in": "planks", "in_n": 6, "also": {"frame": 2, "nails": 4}, "out": "wardrobe", "skill": "Carpentry", "level": 4, "xp": 90, "interval": 1.8, "verb": "Make", "menu": "Make a wardrobe"}},
+ "place": [
+  {"zone": "town", "kind": "npc", "id": "barber", "name": "The barber", "pos": [51.4, 0, 6.8], "dresses": "barber", "look": {"style": "shirt", "skin": [0.72, 0.52, 0.38], "shirt": [0.92, 0.88, 0.78], "trousers": [0.24, 0.26, 0.32], "vest": [0.2, 0.36, 0.38], "belt": true, "hair": [0.13, 0.09, 0.06], "hairStyle": "swept", "beard": [0.13, 0.09, 0.06], "beardStyle": "short"}},
+  {"zone": "town", "kind": "barber_chair", "id": "barber_chair", "name": "Barber's chair", "pos": [52.6, 0, 6.6]},
+  {"zone": "town", "kind": "npc", "id": "tailor", "name": "The tailor", "pos": [58.8, 0, -4.6], "dresses": "tailor", "look": {"style": "dress", "skin": [0.66, 0.5, 0.38], "dress": [0.45, 0.25, 0.3], "hijab": [0.9, 0.84, 0.72], "hijabStyle": "wrapped"}},
+  {"zone": "town", "kind": "tailor_stand", "id": "tailor_stand", "name": "Tailor's stand", "pos": [57.4, 0, -4.9]}
+ ],
+ "lines": {
+  "barber_hello": [["The barber", "[PLACEHOLDER: the barber's greeting. The owner has not written it yet.]"]],
+  "tailor_hello": [["The tailor", "[PLACEHOLDER: the tailor's greeting. The owner has not written it yet.]"]]
+ },
+ "npcs": {"barber": [{"lines": "barber_hello"}], "tailor": [{"lines": "tailor_hello"}]}
+}

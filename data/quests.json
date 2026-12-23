@@ -1,0 +1,98 @@
+{
+    "new_keys":  {
+                     "name":  "New Keys",
+                     "giver":  "Imam Yusuf",
+                     "desc":  "Imam Yusuf has handed you the masjid keys. Learn your way around: gather a log and a stone, then report back.",
+                     "reward":  "50 coins · 1 Quest Point · the Masjid key"
+                 },
+    "full_table":  {
+                       "name":  "A Full Table",
+                       "giver":  "Hassan",
+                       "desc":  "Hassan is cooking the evening meal for the town and needs fish and bread on the table.",
+                       "reward":  "120 coins · Cooking +50 XP · Fishing +30 XP · 1 Quest Point"
+                   },
+    "beams_nails":  {
+                        "name":  "Beams and Nails",
+                        "giver":  "Bilal",
+                        "desc":  "The masjid courtyard fence is falling down. Bilal needs logs and stone to shore it up — then the fence itself needs mending.",
+                        "reward":  "150 coins · Woodcutting +40 XP · Mining +40 XP · 1 Quest Point"
+                    },
+    "garden_argument":  {
+                            "name":  "The Garden Argument",
+                            "giver":  "Abu Omar",
+                            "desc":  "Abu Omar and Umm Layla have fallen out over the shared fence between their gardens. Hear both sides, then mend what the argument broke.",
+                            "reward":  "130 coins · Farming +40 XP · Construction +30 XP · 1 Quest Point"
+                        },
+    "silted_road":  {
+                        "name":  "The Silted Road",
+                        "giver":  "Hamza",
+                        "desc":  "The river road east is buried under silt and rubble. Clear it and repair it, and the way toward the Port stands open again. (Requires Construction 15.)",
+                        "reward":  "250 coins · Construction +100 XP · Carpentry +50 XP · 1 Quest Point"
+                    },
+    "guilds_price":  {
+                         "name":  "The Guild\u0027s Price",
+                         "giver":  "Karim",
+                         "desc":  "The traders\u0027 guild buys the valley\u0027s goods cheap and sells them dear, and Karim — the guild\u0027s man at the Port, Omar\u0027s uncle — has an offer for you. What you do with it will be remembered.",
+                         "reward":  "300 coins · Trading +80 XP · 1 Quest Point"
+                     },
+    "nets_sails":  {
+                       "name":  "Nets and Sails",
+                       "giver":  "Nura",
+                       "desc":  "Nura, newly arrived by boat, is setting up as the Port\u0027s sail-weaver — but the guild\u0027s prices squeeze the fishers she would sew for. Help her get established: sailcloth of her own weaving, and fish for the crews.",
+                       "reward":  "260 coins · Weaving +70 XP · Fishing +50 XP · 1 Quest Point"
+                   },
+    "blocked_pass":  {
+                         "name":  "The Blocked Pass",
+                         "giver":  "Hamza",
+                         "desc":  "Spring storms brought the mountain down across the north road. Clear the rockfall and the forge town breathes again. (Requires Mining 20 and Smithing 12.)",
+                         "reward":  "280 coins · Mining +80 XP · Construction +40 XP · 1 Quest Point"
+                     },
+    "forge_town":  {
+                       "name":  "The Forge Town",
+                       "giver":  "Hamza",
+                       "desc":  "The Pass smiths have had no orders and no ore road for years. Master Uthman keeps his forge out of habit. Bring the mountain iron, and give the forge town its fire back.",
+                       "reward":  "350 coins · Smithing +100 XP · Mining +50 XP · 1 Quest Point"
+                   },
+    "enforcers_road":  {
+                           "name":  "Enforcers on the Road",
+                           "giver":  "Omar",
+                           "desc":  "Your first caravan run to the Port — and the guild\u0027s enforcers are waiting on the road. Hold your ground, or yield it; either way, see the goods through. Karim will be watching what his masters do. (Your first caravan: load the market cart.)",
+                           "reward":  "400 coins · Trading +100 XP · 1 Quest Point"
+                       },
+    "water_road":  {
+                       "name":  "Water for the Road",
+                       "giver":  "Abu Khalid",
+                       "desc":  "The Oasis Road\u0027s wells went dry and silted years ago, and the desert road died with them. Open the road and mend its wells, and caravans can cross again. (Requires Farming 25 and Herbalism 15, and the Port open.)",
+                       "reward":  "300 coins · Farming +80 XP · Herbalism +40 XP · 1 Quest Point"
+                   },
+    "caravan_through":  {
+                            "name":  "The Caravan Must Get Through",
+                            "giver":  "Yasir",
+                            "desc":  "A full escort run: ten goods from the Valley market to the caravanserai, through raider country, whatever the road sends. Trading\u0027s master quest — and Karim\u0027s road crosses it.",
+                            "reward":  "500 coins · Trading +150 XP · 1 Quest Point"
+                        },
+    "salims_condition":  {
+                             "name":  "Salim\u0027s Condition",
+                             "giver":  "Salim",
+                             "desc":  "Salim will guide you into the Deep Forest — on one condition: the shaykh\u0027s zabiha lesson first, and Woodcutting 20 to prove your woodcraft. No one hunts that forest untaught.",
+                             "reward":  "300 coins · Hunting +80 XP · Scholarship +40 XP · 1 Quest Point · the Deep Forest opens"
+                         },
+    "closed_town":  {
+                        "name":  "The Town That Closed Its Gates",
+                        "giver":  "Yasir",
+                        "desc":  "The town beyond the great well closed its gates thirty years ago, and its young men take from the road what their dry well denies them. There is no battle for that town. There is a well to mend — and then, restitution.",
+                        "reward":  "450 coins · Construction +80 XP · Trading +60 XP · 1 Quest Point"
+                    },
+    "guild_reckons":  {
+                          "name":  "The Guild Reckons",
+                          "giver":  "Omar",
+                          "desc":  "The roads are open, the town\u0027s gates stand wide, and the traders\u0027 guild is calling in its accounts — every toll, every price, and one family\u0027s old balance. Karim must choose, and what he chooses follows the choices you made in The Guild\u0027s Price, Enforcers on the Road, and The Caravan Must Get Through.",
+                          "reward":  "600 coins · Trading +200 XP · 1 Quest Point · Karim\u0027s ending"
+                      },
+    "feast_masjid":  {
+                         "name":  "The Feast at the Masjid",
+                         "giver":  "Imam Yusuf",
+                         "desc":  "Every road runs again. Imam Yusuf calls the whole valley to one table in the masjid courtyard — bring the feast, and eat it with everyone you carried there.",
+                         "reward":  "750 coins · 1 Quest Point · the Valley Restored — mastery play fully opens"
+                     }
+}

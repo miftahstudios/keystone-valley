@@ -1,0 +1,58 @@
+{
+    "craftsman":  {
+                      "name":  "Craftsman",
+                      "skills":  [
+                                     "Smithing",
+                                     "Carpentry",
+                                     "Construction",
+                                     "Crafting"
+                                 ],
+                      "perk":  "Bulk-processing stations (furnace, workbench, loom, wheel, kettle, bakery oven) work faster for you."
+                  },
+    "provider":  {
+                     "name":  "Provider",
+                     "skills":  [
+                                    "Farming",
+                                    "Cooking",
+                                    "Herbalism"
+                                ],
+                     "perk":  "Meals you eat restore +50% Resolve."
+                 },
+    "ranger":  {
+                   "name":  "Ranger",
+                   "skills":  [
+                                  "Woodcutting",
+                                  "Hunting",
+                                  "Fishing",
+                                  "Cartography"
+                              ],
+                   "perk":  "Gathering drains your Resolve more slowly."
+               },
+    "merchant":  {
+                     "name":  "Merchant",
+                     "skills":  [
+                                    "Trading",
+                                    "Weaving",
+                                    "Carpentry"
+                                ],
+                     "perk":  "Better prices when you trade: +25% when you sell, -10% when you buy."
+                 },
+    "student":  {
+                    "name":  "Student",
+                    "skills":  [
+                                   "Scholarship",
+                                   "Crafting",
+                                   "Herbalism"
+                               ],
+                    "perk":  "Every quest you complete also grants +25 Scholarship XP."
+                },
+    "sailor":  {
+                   "name":  "Sailor",
+                   "skills":  [
+                                  "Fishing",
+                                  "Cartography",
+                                  "Trading"
+                              ],
+                   "perk":  "Fish bite faster — a shorter wait between catches."
+               }
+}

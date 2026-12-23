@@ -1,0 +1,62 @@
+[
+    {
+        "id":  "mc_smithing",
+        "name":  "Uthman\u0027s Proof",
+        "giver":  "Master Uthman",
+        "skill":  "Smithing",
+        "items":  {
+                      "steel_bar":  3
+                  },
+        "xp":  1200,
+        "coins":  800,
+        "desc":  "Master Uthman asks for three bars of true steel from your own furnace work — proof the forge town\u0027s fire is really back."
+    },
+    {
+        "id":  "mc_woodcutting",
+        "name":  "Timber for the Circle",
+        "giver":  "Tariq",
+        "skill":  "Woodcutting",
+        "items":  {
+                      "logs":  15
+                  },
+        "xp":  1200,
+        "coins":  600,
+        "desc":  "Tariq wants fifteen sound logs for the oak circle\u0027s fencing and the caravanserai\u0027s benches — timber felled by a master\u0027s hand."
+    },
+    {
+        "id":  "mc_fishing",
+        "name":  "The Harbour\u0027s Table",
+        "giver":  "Salim",
+        "skill":  "Fishing",
+        "items":  {
+                      "cooked_deep_fish":  6
+                  },
+        "xp":  1200,
+        "coins":  700,
+        "desc":  "Salim is feeding the harbour crews: six cooked mackerel, caught in the deep water and cooked by the one who caught them."
+    },
+    {
+        "id":  "mc_scholarship",
+        "name":  "The Library\u0027s Shelves",
+        "giver":  "Shaykh Abdullah",
+        "skill":  "Scholarship",
+        "items":  {
+                      "bound_book":  4
+                  },
+        "xp":  1200,
+        "coins":  800,
+        "desc":  "The shaykh asks for four bound books for the library\u0027s master shelf — the valley\u0027s records, kept for whoever comes next."
+    },
+    {
+        "id":  "mc_trading",
+        "name":  "The Open Road\u0027s Ledger",
+        "giver":  "Omar",
+        "skill":  "Trading",
+        "items":  {
+                      "cut_gem":  5
+                  },
+        "xp":  1200,
+        "coins":  1000,
+        "desc":  "Omar is stocking the partnership\u0027s strongbox: five cut gems, traded for honestly along the open roads."
+    }
+]

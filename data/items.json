@@ -1,0 +1,414 @@
+{
+    "logs":  {
+                 "name":  "Logs",
+                 "short":  "Logs",
+                 "color":  [
+                               0.55,
+                               0.40,
+                               0.24
+                           ]
+             },
+    "stone":  {
+                  "name":  "Stone",
+                  "short":  "Stone",
+                  "color":  [
+                                0.60,
+                                0.60,
+                                0.62
+                            ]
+              },
+    "raw_fish":  {
+                     "name":  "Raw trout",
+                     "short":  "Raw fish",
+                     "color":  [
+                                   0.45,
+                                   0.62,
+                                   0.78
+                               ]
+                 },
+    "cooked_fish":  {
+                        "name":  "Cooked trout",
+                        "short":  "Trout",
+                        "color":  [
+                                      0.85,
+                                      0.58,
+                                      0.30
+                                  ],
+                        "food":  35
+                    },
+    "bread":  {
+                  "name":  "Bread",
+                  "short":  "Bread",
+                  "color":  [
+                                0.85,
+                                0.68,
+                                0.42
+                            ],
+                  "food":  20
+              },
+    "masjid_key":  {
+                       "name":  "Masjid key",
+                       "short":  "Key",
+                       "color":  [
+                                     0.91,
+                                     0.78,
+                                     0.29
+                                 ]
+                   },
+    "planks":  {
+                   "name":  "Planks",
+                   "short":  "Planks",
+                   "color":  [
+                                 0.72,
+                                 0.56,
+                                 0.34
+                             ]
+               },
+    "wheat":  {
+                  "name":  "Wheat",
+                  "short":  "Wheat",
+                  "color":  [
+                                0.88,
+                                0.72,
+                                0.35
+                            ]
+              },
+    "herbs":  {
+                  "name":  "Herbs",
+                  "short":  "Herbs",
+                  "color":  [
+                                0.42,
+                                0.66,
+                                0.34
+                            ]
+              },
+    "herb_tea":  {
+                     "name":  "Herb tea",
+                     "short":  "Tea",
+                     "color":  [
+                                   0.55,
+                                   0.62,
+                                   0.30
+                               ],
+                     "tea":  true
+                 },
+    "copper_ore":  {
+                       "name":  "Copper ore",
+                       "short":  "Cu ore",
+                       "color":  [
+                                     0.78,
+                                     0.48,
+                                     0.28
+                                 ]
+                   },
+    "copper_bar":  {
+                       "name":  "Copper bar",
+                       "short":  "Cu bar",
+                       "color":  [
+                                     0.85,
+                                     0.55,
+                                     0.30
+                                 ]
+                   },
+    "clay":  {
+                 "name":  "Clay",
+                 "short":  "Clay",
+                 "color":  [
+                               0.62,
+                               0.47,
+                               0.36
+                           ]
+             },
+    "clay_pot":  {
+                     "name":  "Clay pot",
+                     "short":  "Pot",
+                     "color":  [
+                                   0.70,
+                                   0.50,
+                                   0.36
+                               ]
+                 },
+    "flax":  {
+                 "name":  "Flax",
+                 "short":  "Flax",
+                 "color":  [
+                               0.55,
+                               0.72,
+                               0.85
+                           ]
+             },
+    "cloth":  {
+                  "name":  "Cloth",
+                  "short":  "Cloth",
+                  "color":  [
+                                0.88,
+                                0.84,
+                                0.74
+                            ]
+              },
+    "bound_book":  {
+                       "name":  "Bound book",
+                       "short":  "Book",
+                       "color":  [
+                                     0.45,
+                                     0.25,
+                                     0.35
+                                 ]
+                   },
+    "nails":  {
+                  "name":  "Nails",
+                  "short":  "Nails",
+                  "color":  [
+                                0.70,
+                                0.70,
+                                0.74
+                            ]
+              },
+    "copper_axe":  {
+                       "name":  "Copper axe",
+                       "short":  "Cu axe",
+                       "color":  [
+                                     0.85,
+                                     0.58,
+                                     0.32
+                                 ]
+                   },
+    "copper_pickaxe":  {
+                           "name":  "Copper pickaxe",
+                           "short":  "Cu pick",
+                           "color":  [
+                                         0.85,
+                                         0.58,
+                                         0.32
+                                     ]
+                       },
+    "raw_deep_fish":  {
+                          "name":  "Raw mackerel",
+                          "short":  "Raw mack",
+                          "color":  [
+                                        0.35,
+                                        0.52,
+                                        0.72
+                                    ]
+                      },
+    "cooked_deep_fish":  {
+                             "name":  "Cooked mackerel",
+                             "short":  "Mackerel",
+                             "color":  [
+                                           0.80,
+                                           0.52,
+                                           0.26
+                                       ],
+                             "food":  45
+                         },
+    "iron_ore":  {
+                     "name":  "Iron ore",
+                     "short":  "Fe ore",
+                     "color":  [
+                                   0.45,
+                                   0.38,
+                                   0.36
+                               ]
+                 },
+    "iron_bar":  {
+                     "name":  "Iron bar",
+                     "short":  "Fe bar",
+                     "color":  [
+                                   0.62,
+                                   0.62,
+                                   0.66
+                               ]
+                 },
+    "gem":  {
+                "name":  "Uncut gem",
+                "short":  "Gem",
+                "color":  [
+                              0.45,
+                              0.85,
+                              0.80
+                          ]
+            },
+    "gold_ore":  {
+                     "name":  "Gold ore",
+                     "short":  "Au ore",
+                     "color":  [
+                                   0.92,
+                                   0.75,
+                                   0.28
+                               ]
+                 },
+    "gold_bar":  {
+                     "name":  "Gold bar",
+                     "short":  "Au bar",
+                     "color":  [
+                                   0.95,
+                                   0.80,
+                                   0.32
+                               ]
+                 },
+    "steel_bar":  {
+                      "name":  "Steel bar",
+                      "short":  "Steel",
+                      "color":  [
+                                    0.78,
+                                    0.80,
+                                    0.86
+                                ]
+                  },
+    "steel_axe":  {
+                      "name":  "Steel axe",
+                      "short":  "St axe",
+                      "color":  [
+                                    0.78,
+                                    0.80,
+                                    0.86
+                                ]
+                  },
+    "steel_pickaxe":  {
+                          "name":  "Steel pickaxe",
+                          "short":  "St pick",
+                          "color":  [
+                                        0.78,
+                                        0.80,
+                                        0.86
+                                    ]
+                      },
+    "gold_axe":  {
+                     "name":  "Gold axe",
+                     "short":  "Au axe",
+                     "color":  [
+                                   0.95,
+                                   0.80,
+                                   0.32
+                               ]
+                 },
+    "gold_pickaxe":  {
+                         "name":  "Gold pickaxe",
+                         "short":  "Au pick",
+                         "color":  [
+                                       0.95,
+                                       0.80,
+                                       0.32
+                                   ]
+                     },
+    "masterwork_axe":  {
+                           "name":  "Masterwork axe",
+                           "short":  "Mw axe",
+                           "color":  [
+                                         0.98,
+                                         0.88,
+                                         0.55
+                                     ]
+                       },
+    "masterwork_pickaxe":  {
+                               "name":  "Masterwork pickaxe",
+                               "short":  "Mw pick",
+                               "color":  [
+                                             0.98,
+                                             0.88,
+                                             0.55
+                                         ]
+                           },
+    "restorer_cloak":  {
+                           "name":  "Restorer\u0027s cloak",
+                           "short":  "Cloak",
+                           "color":  [
+                                         0.20,
+                                         0.42,
+                                         0.30
+                                     ]
+                       },
+    "cut_gem":  {
+                    "name":  "Cut gem",
+                    "short":  "Cut gem",
+                    "color":  [
+                                  0.55,
+                                  0.95,
+                                  0.90
+                              ]
+                },
+    "sailcloth":  {
+                      "name":  "Sailcloth",
+                      "short":  "Sailcloth",
+                      "color":  [
+                                    0.92,
+                                    0.88,
+                                    0.78
+                                ]
+                  },
+    "iron_axe":  {
+                     "name":  "Iron axe",
+                     "short":  "Fe axe",
+                     "color":  [
+                                   0.66,
+                                   0.66,
+                                   0.70
+                               ]
+                 },
+    "iron_pickaxe":  {
+                         "name":  "Iron pickaxe",
+                         "short":  "Fe pick",
+                         "color":  [
+                                       0.66,
+                                       0.66,
+                                       0.70
+                                   ]
+                     },
+    "dates":  {
+                  "name":  "Dates",
+                  "short":  "Dates",
+                  "color":  [
+                                0.55,
+                                0.32,
+                                0.16
+                            ],
+                  "food":  15
+              },
+    "raw_meat":  {
+                     "name":  "Raw meat",
+                     "short":  "Raw meat",
+                     "color":  [
+                                   0.72,
+                                   0.36,
+                                   0.32
+                               ]
+                 },
+    "cooked_meat":  {
+                        "name":  "Cooked meat",
+                        "short":  "Meat",
+                        "color":  [
+                                      0.55,
+                                      0.30,
+                                      0.18
+                                  ],
+                        "food":  50
+                    },
+    "pelt":  {
+                 "name":  "Pelt",
+                 "short":  "Pelt",
+                 "color":  [
+                               0.60,
+                               0.48,
+                               0.34
+                           ]
+             },
+    "wool":  {
+                 "name":  "Wool",
+                 "short":  "Wool",
+                 "color":  [
+                               0.92,
+                               0.90,
+                               0.84
+                           ]
+             },
+    "milk":  {
+                 "name":  "Milk",
+                 "short":  "Milk",
+                 "color":  [
+                               0.96,
+                               0.95,
+                               0.90
+                           ],
+                 "food":  25
+             }
+}

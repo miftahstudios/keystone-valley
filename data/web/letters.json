@@ -1,0 +1,534 @@
+{
+ "_note": "E3, Sealed Letters (owner's order of 22 Dec 2026). Each letter is a chain of steps: riddle (a verse), map (a sketch), bearing (paces from a survey post, worked out by the game from `from` and `at`), errand (take it to someone). Every place, verse, reward and number is PROPOSED [P]. The reward is fixed and named before the letter is opened. No NPC speaks here: what happens is told by the valley's own voice. Steps marked recover are Recovery: lost property found and given back.",
+ "items": {
+  "brass_lamp_stand": {
+   "name": "Brass lamp stand",
+   "short": "Lamp",
+   "color": [0.8, 0.6, 0.26],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "A turned brass lamp stand, sent sealed. A piece to put on show."
+  },
+  "valley_shawl": {
+   "name": "Valley shawl",
+   "short": "Shawl",
+   "color": [0.36, 0.5, 0.3],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "A green travelling shawl in the valley weave."
+  },
+  "harbour_model": {
+   "name": "Model boat",
+   "short": "Boat",
+   "color": [0.55, 0.4, 0.24],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "A fishing boat no longer than a hand, rigged and true. A piece to put on show."
+  },
+  "harbour_cloak": {
+   "name": "Harbour cloak",
+   "short": "Cloak",
+   "color": [0.2, 0.36, 0.5],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "A blue wool cloak, oiled against the spray."
+  },
+  "stone_case": {
+   "name": "Case of Pass stones",
+   "short": "Case",
+   "color": [0.58, 0.56, 0.6],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "Seven stones from the Pass, each in its own place. A piece to put on show."
+  },
+  "pass_cloak": {
+   "name": "Pass cloak",
+   "short": "Cloak",
+   "color": [0.42, 0.4, 0.44],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "A heavy grey cloak for the high road."
+  },
+  "sand_glass": {
+   "name": "Sand glass",
+   "short": "Glass",
+   "color": [0.86, 0.74, 0.5],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "An hour of the Oasis road, in glass. A piece to put on show."
+  },
+  "oasis_shawl": {
+   "name": "Oasis shawl",
+   "short": "Shawl",
+   "color": [0.78, 0.52, 0.3],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "cotton",
+   "examine": "A sand-coloured shawl with a red border."
+  },
+  "oak_relief": {
+   "name": "Oak relief",
+   "short": "Relief",
+   "color": [0.46, 0.32, 0.18],
+   "single": true,
+   "kept": true,
+   "display": true,
+   "examine": "The old oak circle, carved in its own wood. A piece to put on show."
+  },
+  "forest_cloak": {
+   "name": "Forest cloak",
+   "short": "Cloak",
+   "color": [0.2, 0.32, 0.2],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "A dark green cloak that brambles do not catch."
+  }
+ },
+ "tiers": [
+  {
+   "id": "valley",
+   "name": "Valley letters",
+   "gate": "",
+   "coins": 150
+  },
+  {
+   "id": "port",
+   "name": "Port letters",
+   "gate": "port",
+   "coins": 300
+  },
+  {
+   "id": "pass",
+   "name": "Pass letters",
+   "gate": "pass",
+   "coins": 500
+  },
+  {
+   "id": "oasis",
+   "name": "Oasis letters",
+   "gate": "oasis",
+   "coins": 800
+  },
+  {
+   "id": "forest",
+   "name": "Forest letters",
+   "gate": "forest",
+   "coins": 1200
+  }
+ ],
+ "list": [
+  {
+   "id": "v1",
+   "tier": "valley",
+   "name": "The Seed Measure",
+   "reward": "brass_lamp_stand",
+   "steps": [
+    {
+     "type": "riddle",
+     "at": [-10.2, 8],
+     "text": "I was built round, to hold the rain,\nAnd held it once, and may again.\nThe pond is near, the masjid nearer;\nStand at my rim: the way is clearer.",
+     "found": "Between two stones of the old cistern's rim is a folded cloth map.",
+     "xp": {
+      "Scholarship": 60
+     }
+    },
+    {
+     "type": "map",
+     "at": [8.6, 45.6],
+     "text": "A field, a road, and a cross where somebody stands who never sits down.",
+     "found": "Under the scarecrow's post is a bronze seed measure with a farmer's mark on it.",
+     "xp": {
+      "Cartography": 70
+     }
+    },
+    {
+     "type": "errand",
+     "npc": "abu_khalid",
+     "text": "The mark on the measure is Abu Khalid's. Take it back to him, in the fields.",
+     "found": "You put the seed measure in Abu Khalid's hand. He turns it over, finds the mark, and is quiet for a moment.",
+     "xp": {
+      "Farming": 80
+     },
+     "recover": true
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "tier": "valley",
+   "name": "The Potter's Stamp",
+   "reward": "valley_shawl",
+   "steps": [
+    {
+     "type": "bearing",
+     "from": "survey_town",
+     "at": [62, -12.6],
+     "found": "A scrap of clay lies here, pressed with half a pattern.",
+     "xp": {
+      "Cartography": 80
+     }
+    },
+    {
+     "type": "riddle",
+     "at": [48.8, 2.4],
+     "text": "Rope goes down and rope comes up;\nI fill the kettle, jar and cup.\nThe market shouts on every side,\nBut I say nothing, deep and wide.",
+     "found": "Wedged behind the well's rope post is a wooden potter's stamp. The pattern matches.",
+     "xp": {
+      "Scholarship": 80
+     }
+    },
+    {
+     "type": "errand",
+     "npc": "sakina",
+     "text": "The pattern is on every pot from Sakina's wheel. Return the stamp to her, in Town.",
+     "found": "You give Sakina the stamp. She presses it into wet clay at once, to be sure of it.",
+     "xp": {
+      "Crafting": 100
+     },
+     "recover": true
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "tier": "port",
+   "name": "The Sailmaker's Needles",
+   "reward": "harbour_model",
+   "steps": [
+    {
+     "type": "riddle",
+     "at": [114.4, -19.6],
+     "text": "No legs, yet tall above the bay;\nI sleep all through the working day.\nThe boats that cannot see the land\nCan still see me from where I stand.",
+     "found": "At the lighthouse foot is a stoppered jar with a sketch inside.",
+     "xp": {
+      "Scholarship": 140
+     }
+    },
+    {
+     "type": "map",
+     "at": [96.4, 16.2],
+     "text": "The shore, the dock, and a cross where something was left when the tide was low.",
+     "found": "Half buried is a roll of sailcloth. Inside are nine bone needles, in order of size.",
+     "xp": {
+      "Cartography": 140
+     }
+    },
+    {
+     "type": "errand",
+     "npc": "nura",
+     "text": "There is one sail loft in the valley. Take the needles to Nura, at the Port.",
+     "found": "You unroll the needles in front of Nura. All nine are there.",
+     "xp": {
+      "Weaving": 160
+     },
+     "recover": true
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "tier": "port",
+   "name": "The Tally Sticks",
+   "reward": "harbour_cloak",
+   "steps": [
+    {
+     "type": "bearing",
+     "from": "survey_port",
+     "at": [91.2, 16],
+     "found": "Scratched on a stone: a tally of crates, and an arrow to the kiln.",
+     "xp": {
+      "Cartography": 150
+     }
+    },
+    {
+     "type": "riddle",
+     "at": [95.4, 13.2],
+     "text": "Shells go in and smoke goes out;\nWhat's left is white, and builds, no doubt.\nWarm your hands but not too near:\nWhat was mislaid is lying here.",
+     "found": "Behind the lime kiln is a bundle of notched tally sticks, tied with harbour cord.",
+     "xp": {
+      "Scholarship": 150
+     }
+    },
+    {
+     "type": "errand",
+     "npc": "fadi",
+     "text": "Tally sticks belong to whoever keeps the Port's counts. Give them back to Fadi.",
+     "found": "Fadi lays the sticks beside the harbour book. Three old quarrels are settled by them on the spot.",
+     "xp": {
+      "Trading": 170
+     },
+     "recover": true
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "tier": "pass",
+   "name": "The Lost Hammer",
+   "reward": "stone_case",
+   "steps": [
+    {
+     "type": "riddle",
+     "at": [56, -47.9],
+     "text": "I drink no water, eat no bread;\nMy breath is hot, my mouth is red.\nI turn the mountain, lump by lump,\nTo something straighter than a stump.",
+     "found": "On the great furnace's ledge is a burnt tag: \"the west post, and count\".",
+     "xp": {
+      "Scholarship": 220
+     }
+    },
+    {
+     "type": "bearing",
+     "from": "survey_pass_w",
+     "at": [34.4, -43.6],
+     "found": "A smith's hammer lies under the scree, its handle gone and its head sound.",
+     "xp": {
+      "Cartography": 230
+     }
+    },
+    {
+     "type": "errand",
+     "npc": "uthman",
+     "text": "The head is stamped with the forge town's mark. Return it to Master Uthman.",
+     "found": "Master Uthman weighs the hammer head in one hand. He knows whose it was, and sets it where it can be seen.",
+     "xp": {
+      "Smithing": 260
+     },
+     "recover": true
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "tier": "pass",
+   "name": "The Mason's Line",
+   "reward": "pass_cloak",
+   "steps": [
+    {
+     "type": "map",
+     "at": [64.6, -57.6],
+     "text": "High ground, two houses, and a cross where the wind is loudest.",
+     "found": "A mason's line is wound on a peg here, with a note: \"ask the stone that is already square\".",
+     "xp": {
+      "Cartography": 240
+     }
+    },
+    {
+     "type": "riddle",
+     "at": [49.4, -51.6],
+     "text": "Rough I come and square I go;\nI meet my fate in one clean blow.\nLook where the chips are lying white\nAnd what you want is well in sight.",
+     "found": "Among the chips at the stonecutter's block is a brass plumb bob.",
+     "xp": {
+      "Mining": 240
+     }
+    },
+    {
+     "type": "errand",
+     "npc": "hamza",
+     "text": "Line, peg and plumb bob make one set, and a road builder's at that. Give them back to Hamza, in Town.",
+     "found": "Hamza hangs the plumb bob from its own line and waits until it is still. It is his.",
+     "xp": {
+      "Construction": 260
+     },
+     "recover": true
+    }
+   ]
+  },
+  {
+   "id": "o1",
+   "tier": "oasis",
+   "name": "The Water Ledger",
+   "reward": "sand_glass",
+   "steps": [
+    {
+     "type": "riddle",
+     "at": [104.5, 52.8],
+     "text": "Four small sisters, one of me;\nI am as deep as I can be.\nThe caravans were glad I'm here\nWhen there was not a drop elsewhere.",
+     "found": "A tile is loose in the great well's kerb. Behind it is a page of water counts.",
+     "xp": {
+      "Scholarship": 330
+     }
+    },
+    {
+     "type": "bearing",
+     "from": "survey_oasis_e",
+     "at": [107.6, 43.2],
+     "found": "In the sand is the ledger the page was torn from, wrapped in waxed cloth.",
+     "xp": {
+      "Cartography": 340
+     }
+    },
+    {
+     "type": "map",
+     "at": [90.6, 53.4],
+     "text": "A long wall, a gate in it, and a cross on the shaded side.",
+     "found": "Under a bench by the caravanserai is the ledger's brass clasp.",
+     "xp": {
+      "Cartography": 340
+     }
+    },
+    {
+     "type": "errand",
+     "npc": "yasir",
+     "text": "The water counts were kept by the caravan master. Return the ledger to Yasir.",
+     "found": "Yasir reads the last page first. Then he closes the clasp, and it holds.",
+     "xp": {
+      "Trading": 380
+     },
+     "recover": true
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "tier": "oasis",
+   "name": "The Date Knife",
+   "reward": "oasis_shawl",
+   "steps": [
+    {
+     "type": "map",
+     "at": [82.4, 60.2],
+     "text": "Three hardwoods, open sand, and a cross with no path to it.",
+     "found": "A leather sheath, empty, with a palm stitched on it.",
+     "xp": {
+      "Hunting": 340
+     }
+    },
+    {
+     "type": "riddle",
+     "at": [101, 59.6],
+     "text": "One leg I have, and many hands;\nI wave to all who cross the sands.\nMy sweetest things hang out of reach:\nStand at my foot. I do not teach.",
+     "found": "A curved date knife is caught in the bark at the palm's foot.",
+     "xp": {
+      "Farming": 350
+     }
+    },
+    {
+     "type": "errand",
+     "npc": "huda",
+     "text": "Knife and sheath are for the date harvest. Give them back to Huda, at her stall.",
+     "found": "Huda slides the knife into its sheath. It still fits.",
+     "xp": {
+      "Cooking": 380
+     },
+     "recover": true
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "tier": "forest",
+   "name": "The Forester's Tally",
+   "reward": "oak_relief",
+   "steps": [
+    {
+     "type": "riddle",
+     "at": [-7.5, -49.4],
+     "text": "I was tall when your town was small;\nI have not moved for you at all.\nTwo kings of the wood stand side by side.\nI am the western. Come, then: bide.",
+     "found": "In the old oak's roots is a strip of bark, scored with a forester's count.",
+     "xp": {
+      "Woodcutting": 460
+     }
+    },
+    {
+     "type": "bearing",
+     "from": "survey_forest_w",
+     "at": [-16.4, -55.4],
+     "found": "A boundary peg stands here, half rotted, with a number on it.",
+     "xp": {
+      "Cartography": 480
+     }
+    },
+    {
+     "type": "map",
+     "at": [5.6, -47.8],
+     "text": "A trestle, a stream of footprints, and a cross where the beams are squared.",
+     "found": "Under the hewing trestle is the forester's tally book.",
+     "xp": {
+      "Carpentry": 480
+     }
+    },
+    {
+     "type": "errand",
+     "npc": "tariq",
+     "text": "Every page is a tree, and who planted it. Return the book to Tariq.",
+     "found": "Tariq finds the page with the oldest oak on it, and reads the name there twice.",
+     "xp": {
+      "Woodcutting": 520
+     },
+     "recover": true
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "tier": "forest",
+   "name": "The Book That Was Lent",
+   "reward": "forest_cloak",
+   "steps": [
+    {
+     "type": "bearing",
+     "from": "survey_forest_e",
+     "at": [12.4, -60.6],
+     "found": "A reader's ribbon is tied to a branch here, faded nearly white.",
+     "xp": {
+      "Cartography": 500
+     }
+    },
+    {
+     "type": "riddle",
+     "at": [14.4, -41],
+     "text": "A thousand workers, not one wage;\nA golden house, a humming cage.\nCome softly, stranger. Take no more\nThan what is leaning by the door.",
+     "found": "Beside the hives, wrapped in oilcloth, is a library book.",
+     "xp": {
+      "Animal Care": 500
+     }
+    },
+    {
+     "type": "map",
+     "at": [13, -28.6],
+     "text": "The gate, the tree line, and a cross just inside it.",
+     "found": "The book's missing cover is here, under leaves.",
+     "xp": {
+      "Cartography": 500
+     }
+    },
+    {
+     "type": "errand",
+     "npc": "umm_maryam",
+     "text": "The library's stamp is on the first page. Return the book to Umm Maryam.",
+     "found": "Umm Maryam checks the book against her list, finds the line, and strikes it through. It is home.",
+     "xp": {
+      "Scholarship": 560
+     },
+     "recover": true
+    }
+   ]
+  }
+ ],
+ "place": [
+  {
+   "zone": "town",
+   "kind": "letter_box",
+   "id": "letter_box",
+   "name": "Letter box",
+   "pos": [39.4, 0, 0],
+   "foot": [0.3, 0.25, 1]
+  }
+ ],
+ "examine": {
+  "letter_box": "A brass-fronted letter box. Whoever leaves the sealed letters does it when nobody is looking."
+ }
+}

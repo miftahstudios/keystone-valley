@@ -1,0 +1,38 @@
+{
+    "port":  [
+                 [
+                     "Construction",
+                     15
+                 ],
+                 [
+                     "Carpentry",
+                     10
+                 ]
+             ],
+    "pass":  [
+                 [
+                     "Mining",
+                     20
+                 ],
+                 [
+                     "Smithing",
+                     12
+                 ]
+             ],
+    "oasis":  [
+                  [
+                      "Farming",
+                      25
+                  ],
+                  [
+                      "Herbalism",
+                      15
+                  ]
+              ],
+    "forest":  [
+                   [
+                       "Woodcutting",
+                       20
+                   ]
+               ]
+}

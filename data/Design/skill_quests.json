@@ -1,0 +1,28 @@
+{
+  "_status": "proposed",
+  "_note": "One quest for each skill that only that skill can solve (playtest pass, I.3). OUTLINES: except where played is true, none can be started yet; the game offers, marks and tracks quests from quest_cards.json alone, never from here. quest = the existing quest it belongs to (../quests.json); empty = a new one, its name proposed. on = the main-line quest it is routed from. levels follow the existing quest list and region gates where they give one; the rest are proposed. needs_made = what it uses that Carpentry made, for the ones that build.",
+  "quests": [
+    { "id": "sq_carpentry",    "skill": "Carpentry",    "level": 20, "quest": "", "name": "The First Boat", "region": "port", "giver": "Salim", "on": "silted_road",
+      "line": "The Port has fishers and no boat of its own. Make the keel, the ribs and the planking of the first.", "only": "Every part is shaped at a carpenter's bench. No shop sells a hull.", "needs_made": ["planks", "beam", "frame"] },
+    { "id": "sq_construction", "skill": "Construction", "level": 15, "quest": "silted_road", "name": "The Silted Road", "region": "port", "giver": "Hamza", "on": "full_table",
+      "line": "The river road east lies under silt and rubble. Clear it and rebuild it.", "only": "The road is mended where it lies. Beams alone do not make a bridge stand.", "needs_made": ["planks", "beam"] },
+    { "id": "sq_woodcutting",  "skill": "Woodcutting",  "level": 20, "quest": "salims_condition", "name": "Salim's Condition", "region": "forest", "giver": "Salim", "on": "silted_road",
+      "line": "An old oak has fallen across the forest path. Clear it, and Salim will lead the way in.", "only": "Old oak wants a copper hatchet or better and an arm that knows how to use it. There is no way round the trunk.", "tool_tier": 2 },
+    { "id": "sq_mining",       "skill": "Mining",       "level": 20, "quest": "blocked_pass", "name": "The Blocked Pass", "region": "pass", "giver": "Hamza", "on": "silted_road",
+      "line": "The mountain came down across the north road and shut the pass mine. Open it again.", "only": "The rockfall has to be broken up from the front, by a miner." },
+    { "id": "sq_smithing",     "skill": "Smithing",     "level": 12, "quest": "forge_town", "name": "The Forge Town", "region": "pass", "giver": "Hamza", "on": "blocked_pass",
+      "line": "Light Master Uthman's forge again, and make the first iron tool set for the town.", "only": "Iron tools are forged, not found. Nobody in the valley sells them yet." },
+    { "id": "sq_fishing",      "skill": "Fishing",      "level": 20, "quest": "", "name": "The Harbour's Table", "region": "port", "giver": "Salim", "on": "nets_sails",
+      "line": "The feast needs fish from beyond the harbour wall. Salim knows where they run.", "only": "Deep-water fish take only a practised line, and they do not come to market." },
+    { "id": "sq_cooking",      "skill": "Cooking",      "level": 1,  "quest": "full_table", "name": "A Full Table", "region": "valley", "giver": "Hassan", "on": "beams_nails", "played": true,
+      "line": "Hassan is cooking for the whole town tonight and needs fish and bread on the table.", "only": "The fish must be cooked by your own hand." },
+    { "id": "sq_trading",      "skill": "Trading",      "level": 15, "quest": "enforcers_road", "name": "Enforcers on the Road", "region": "port", "giver": "Omar", "on": "guilds_price",
+      "line": "Take one caravan to the Port, and beat the guild's price with it.", "only": "Only a trader's price wins it: the goods must sell for more than the guild pays." },
+    { "id": "sq_weaving",      "skill": "Weaving",      "level": 15, "quest": "nets_sails", "name": "Nets and Sails", "region": "port", "giver": "Nura", "on": "guilds_price",
+      "line": "Nura is setting up as the Port's sail-weaver. Weave the first sailcloth with her.", "only": "Sailcloth comes off a loom, and no other cloth holds the wind." },
+    { "id": "sq_farming",      "skill": "Farming",      "level": 25, "quest": "water_road", "name": "Water for the Road", "region": "oasis", "giver": "Abu Khalid", "on": "nets_sails",
+      "line": "The Oasis Road's wells silted up and the green strip beside them died. Bring both back.", "only": "The strip holds the sand off the road only once somebody has made it grow." },
+    { "id": "sq_hunting",      "skill": "Hunting",      "level": 1,  "quest": "", "name": "The Hunter's Lesson", "region": "forest", "giver": "Salim", "on": "salims_condition",
+      "line": "With the zabiha lesson learned, bring the forest's first game to the town's table.", "only": "Nobody hunts that forest untaught, and nobody else has had the lesson." }
+  ]
+}

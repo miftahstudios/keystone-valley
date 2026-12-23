@@ -1,0 +1,298 @@
+{
+ "_note": "E6, world events (owner's order of 22 Dec 2026): The Fallen Palm every day, The Lost Pilgrims every week, The Repair Call every week in turn. The week begins on Jumu'ah, every seventh day of the game (Day 7, 14, 21 ...). Everything follows the calendar: nothing is rolled. Places, amounts and rewards are PROPOSED [P]. The pilgrims' words are placeholders for the owner to write.",
+ "palm": {
+  "name": "The Fallen Palm",
+  "cuts": 6,
+  "coins": 60,
+  "xp": {
+   "Woodcutting": 120
+  },
+  "places": [
+   {
+    "name": "Town road",
+    "gate": ""
+   },
+   {
+    "name": "Fields road",
+    "gate": ""
+   },
+   {
+    "name": "Port road",
+    "gate": "port"
+   },
+   {
+    "name": "Oasis road",
+    "gate": "oasis"
+   },
+   {
+    "name": "Pass road",
+    "gate": "pass"
+   }
+  ]
+ },
+ "pilgrims": {
+  "name": "The Lost Pilgrims",
+  "coins": 350,
+  "xp": {
+   "Cartography": 250
+  },
+  "find": 60,
+  "sets": [
+   {
+    "gate": "",
+    "name": "the Valley",
+    "hints": ["at the south end of the masjid ground", "on the open ground of the Fields", "behind the library, in Town"]
+   },
+   {
+    "gate": "port",
+    "name": "the Port road",
+    "hints": ["past the last house at the Port, to the north", "south of the Port road", "in the south-east corner of Town"]
+   },
+   {
+    "gate": "pass",
+    "name": "the high road",
+    "hints": ["in the high corner of the Pass, to the north-west", "on the east slope of the Pass", "far in the west of the Fields"]
+   }
+  ]
+ },
+ "repair": {
+  "name": "The Repair Call",
+  "jobs": [
+   {
+    "name": "The cart bridge",
+    "text": "Boards have gone from the bridge on the Town road.",
+    "items": {
+     "planks": 12,
+     "nails": 20
+    },
+    "coins": 420,
+    "xp": {
+     "Construction": 250,
+     "Carpentry": 120
+    }
+   },
+   {
+    "name": "The road wall",
+    "text": "The low wall beside the Town road has slipped.",
+    "items": {
+     "stone": 20,
+     "clay": 10
+    },
+    "coins": 360,
+    "xp": {
+     "Construction": 250,
+     "Mining": 120
+    }
+   }
+  ]
+ },
+ "lines": {
+  "pilgrim_found": [
+   [
+    "The traveller",
+    "[PLACEHOLDER: a lost pilgrim is found and shown the way. The owner has not written it yet.]"
+   ]
+  ]
+ },
+ "place": [
+  {
+   "zone": "town",
+   "kind": "fallen_palm",
+   "id": "fallen_palm_0",
+   "name": "Fallen palm",
+   "pos": [28, 0, 4.4],
+   "foot": [1.4, 0.4, 0],
+   "base": 0
+  },
+  {
+   "zone": "fields",
+   "kind": "fallen_palm",
+   "id": "fallen_palm_1",
+   "name": "Fallen palm",
+   "pos": [20, 0, 30],
+   "foot": [1.4, 0.4, 0],
+   "base": 1
+  },
+  {
+   "zone": "port",
+   "kind": "fallen_palm",
+   "id": "fallen_palm_2",
+   "name": "Fallen palm",
+   "pos": [78, 0, 1],
+   "foot": [1.4, 0.4, 0],
+   "base": 2
+  },
+  {
+   "zone": "oasis",
+   "kind": "fallen_palm",
+   "id": "fallen_palm_3",
+   "name": "Fallen palm",
+   "pos": [92.4, 0, 28],
+   "foot": [1.4, 0.4, 0],
+   "base": 3
+  },
+  {
+   "zone": "pass",
+   "kind": "fallen_palm",
+   "id": "fallen_palm_4",
+   "name": "Fallen palm",
+   "pos": [46, 0, -30],
+   "foot": [1.4, 0.4, 0],
+   "base": 4
+  },
+  {
+   "zone": "masjid",
+   "kind": "npc",
+   "id": "pilgrim_0_0",
+   "name": "An old traveller",
+   "pos": [-16, 0, 20],
+   "look": {
+    "style": "robe",
+    "skin": [0.62, 0.44, 0.3],
+    "robe": [0.86, 0.82, 0.74],
+    "kufi": [0.94, 0.92, 0.86],
+    "beard": [0.3, 0.26, 0.22]
+   },
+   "base": 0
+  },
+  {
+   "zone": "fields",
+   "kind": "npc",
+   "id": "pilgrim_0_1",
+   "name": "A tired traveller",
+   "pos": [40, 0, 60],
+   "look": {
+    "style": "dress",
+    "skin": [0.66, 0.47, 0.34],
+    "dress": [0.4, 0.36, 0.3],
+    "hijab": [0.88, 0.84, 0.76]
+   },
+   "base": 0
+  },
+  {
+   "zone": "town",
+   "kind": "npc",
+   "id": "pilgrim_0_2",
+   "name": "A young traveller",
+   "pos": [66, 0, -20],
+   "look": {
+    "style": "robe",
+    "skin": [0.62, 0.44, 0.3],
+    "robe": [0.5, 0.44, 0.36],
+    "kufi": [0.94, 0.92, 0.86],
+    "beard": [0.3, 0.26, 0.22]
+   },
+   "base": 0
+  },
+  {
+   "zone": "port",
+   "kind": "npc",
+   "id": "pilgrim_1_0",
+   "name": "An old traveller",
+   "pos": [102, 0, -18.4],
+   "look": {
+    "style": "robe",
+    "skin": [0.62, 0.44, 0.3],
+    "robe": [0.86, 0.82, 0.74],
+    "kufi": [0.94, 0.92, 0.86],
+    "beard": [0.3, 0.26, 0.22]
+   },
+   "base": 1
+  },
+  {
+   "zone": "port",
+   "kind": "npc",
+   "id": "pilgrim_1_1",
+   "name": "A tired traveller",
+   "pos": [80, 0, 20],
+   "look": {
+    "style": "dress",
+    "skin": [0.66, 0.47, 0.34],
+    "dress": [0.4, 0.36, 0.3],
+    "hijab": [0.88, 0.84, 0.76]
+   },
+   "base": 1
+  },
+  {
+   "zone": "town",
+   "kind": "npc",
+   "id": "pilgrim_1_2",
+   "name": "A young traveller",
+   "pos": [64, 0, 20],
+   "look": {
+    "style": "robe",
+    "skin": [0.62, 0.44, 0.3],
+    "robe": [0.5, 0.44, 0.36],
+    "kufi": [0.94, 0.92, 0.86],
+    "beard": [0.3, 0.26, 0.22]
+   },
+   "base": 1
+  },
+  {
+   "zone": "pass",
+   "kind": "npc",
+   "id": "pilgrim_2_0",
+   "name": "An old traveller",
+   "pos": [32, 0, -66],
+   "look": {
+    "style": "robe",
+    "skin": [0.62, 0.44, 0.3],
+    "robe": [0.86, 0.82, 0.74],
+    "kufi": [0.94, 0.92, 0.86],
+    "beard": [0.3, 0.26, 0.22]
+   },
+   "base": 2
+  },
+  {
+   "zone": "pass",
+   "kind": "npc",
+   "id": "pilgrim_2_1",
+   "name": "A tired traveller",
+   "pos": [66, 0, -40],
+   "look": {
+    "style": "dress",
+    "skin": [0.66, 0.47, 0.34],
+    "dress": [0.4, 0.36, 0.3],
+    "hijab": [0.88, 0.84, 0.76]
+   },
+   "base": 2
+  },
+  {
+   "zone": "fields",
+   "kind": "npc",
+   "id": "pilgrim_2_2",
+   "name": "A young traveller",
+   "pos": [-18.4, 0, 54],
+   "look": {
+    "style": "robe",
+    "skin": [0.62, 0.44, 0.3],
+    "robe": [0.5, 0.44, 0.36],
+    "kufi": [0.94, 0.92, 0.86],
+    "beard": [0.3, 0.26, 0.22]
+   },
+   "base": 2
+  },
+  {
+   "zone": "town",
+   "kind": "repair_site",
+   "id": "repair_0",
+   "name": "Broken bridge boards",
+   "pos": [23.6, 0, -4],
+   "foot": [1, 0.4, 1],
+   "base": 0
+  },
+  {
+   "zone": "town",
+   "kind": "repair_site",
+   "id": "repair_1",
+   "name": "Slipped road wall",
+   "pos": [31, 0, -0.8],
+   "foot": [1, 0.4, 1],
+   "base": 1
+  }
+ ],
+ "examine": {
+  "fallen_palm": "It came down in the night, across the way.",
+  "repair_site": "The road crew has marked this with a red cloth."
+ }
+}

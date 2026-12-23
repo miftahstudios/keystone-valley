@@ -1,0 +1,76 @@
+{
+  "_note": "E0 of the approved expansion (owner's order of 22 Dec 2026): the training methods the audit found missing, so that every skill has at least three across regions and level bands. Every number and place here is PROPOSED [P]. All yields are fixed: nothing new here rolls.",
+  "_audit_gaps": {"Fishing": 1, "Farming": 1, "Animal Care": 1, "Hunting": 2, "Trading": 1, "Cartography": 2, "Scholarship": 2, "Cooking": "Valley only"},
+  "items": {
+    "olives": {"name": "Olives", "short": "Olives", "color": [0.36, 0.42, 0.18], "food": 12, "examine": "Mountain olives, picked from the Pass terraces."},
+    "honey": {"name": "Honey", "short": "Honey", "color": [0.86, 0.58, 0.14], "food": 18, "examine": "Dark forest honey, still in the comb."},
+    "sketch_map": {"name": "Sketch map", "short": "Map", "color": [0.86, 0.77, 0.56], "examine": "A field drawn from memory on cloth. Good enough to find your way back."},
+    "route_map": {"name": "Route map", "short": "Map", "color": [0.8, 0.68, 0.44], "examine": "Three sketches joined into one road, with the wells marked."},
+    "valley_chart": {"name": "Valley chart", "short": "Chart", "color": [0.66, 0.5, 0.3], "examine": "A bound chart of the valley and its roads. Caravans pay for these."},
+    "copied_ledger": {"name": "Copied ledger", "short": "Ledger", "color": [0.45, 0.24, 0.2], "examine": "A market ledger, copied fair so that both sides hold the same numbers."},
+    "copied_almanac": {"name": "Copied almanac", "short": "Almanac", "color": [0.2, 0.34, 0.42], "examine": "Planting dates, tides and road distances, copied in a steady hand."}
+  },
+  "shop_sell": {"omar": {"olives": 5, "honey": 8, "sketch_map": 23, "copied_ledger": 52}, "port": {"olives": 6, "honey": 10, "route_map": 78, "valley_chart": 220, "copied_ledger": 55, "copied_almanac": 84}, "oasis": {"olives": 7, "route_map": 82, "valley_chart": 230}},
+  "nodes": {
+    "net_float": {"skill": "Fishing", "item": "raw_deep_fish", "xp": 70, "charges": 5, "respawn": 20, "verb": "Haul the net at", "req": 30, "water": true},
+    "olive_tree": {"skill": "Farming", "item": "olives", "xp": 45, "charges": 4, "respawn": 30, "verb": "Pick", "req": 20},
+    "desert_trail": {"skill": "Hunting", "item": "raw_meat", "xp": 65, "charges": 2, "respawn": 35, "verb": "Track", "req": 20, "gives": "pelt"},
+    "fowl_net": {"skill": "Hunting", "item": "raw_meat", "xp": 90, "charges": 3, "respawn": 40, "verb": "Set", "req": 35}
+  },
+  "animals": {"beehive": {"item": "honey", "xp": 45, "wait": 60, "verb": "Tend", "req": 20, "wait_line": "The bees have earned a quiet hour. Leave them be for now."}},
+  "stations": {
+    "map_table_sketch": {"at": "map_table", "in": "cloth", "in_n": 1, "out": "sketch_map", "skill": "Cartography", "level": 1, "xp": 30, "interval": 1.4, "verb": "Draw", "menu": "Draw a sketch map"},
+    "map_table_route": {"at": "map_table", "in": "sketch_map", "in_n": 3, "out": "route_map", "skill": "Cartography", "level": 20, "xp": 110, "interval": 1.8, "verb": "Draw", "menu": "Join sketches into a route map"},
+    "map_table_chart": {"at": "map_table", "in": "route_map", "in_n": 2, "also": {"bound_book": 1}, "out": "valley_chart", "skill": "Cartography", "level": 40, "xp": 280, "interval": 2.2, "verb": "Bind", "menu": "Bind a valley chart"},
+    "copy_desk_ledger": {"at": "copy_desk", "in": "bound_book", "in_n": 1, "out": "copied_ledger", "skill": "Scholarship", "level": 10, "xp": 70, "interval": 1.8, "verb": "Copy", "menu": "Copy a market ledger"},
+    "copy_desk_almanac": {"at": "copy_desk", "in": "bound_book", "in_n": 1, "also": {"sketch_map": 1}, "out": "copied_almanac", "skill": "Scholarship", "level": 30, "xp": 150, "interval": 2.2, "verb": "Copy", "menu": "Copy an almanac"}
+  },
+  "bearing": {"near": 20, "far": 35, "_note": "a surveyed post may be measured again once each game day"},
+  "marks": {
+    "_note": "Builders' marks cut in old stones: read once each. Plain masons' marks, about water and building only.",
+    "mark_valley": {"level": 1, "xp": 60, "text": "A mason's mark: a circle cut by one straight line, and beside it eleven short strokes. Eleven paces to the old water channel."},
+    "mark_port": {"level": 10, "xp": 120, "text": "A mason's mark: the same circle, with three waves under it. The channel's last sluice was at the shore."},
+    "mark_pass": {"level": 20, "xp": 200, "text": "A mason's mark: the circle under a peak. Snow water was gathered here and sent down the hill."},
+    "mark_oasis": {"level": 30, "xp": 300, "text": "A mason's mark: the circle with four dots about it. Four wells were dug from one plan."},
+    "mark_forest": {"level": 40, "xp": 420, "text": "A mason's mark: the circle, and a stair going down into it. Whatever the valley stored, it stored below."}
+  },
+  "orders": {
+    "_note": "The Port's standing orders: each may be filled once a game day, at the price written on it. XP is Trading.",
+    "list": [
+      {"id": "planks", "level": 1, "item": "planks", "n": 10, "coins": 150, "xp": 40},
+      {"id": "cloth", "level": 10, "item": "cloth", "n": 10, "coins": 265, "xp": 80},
+      {"id": "pots", "level": 20, "item": "clay_pot", "n": 12, "coins": 200, "xp": 130},
+      {"id": "maps", "level": 35, "item": "route_map", "n": 3, "coins": 270, "xp": 220},
+      {"id": "steel", "level": 50, "item": "steel_bar", "n": 8, "coins": 1000, "xp": 400}
+    ]
+  },
+  "examine": {
+    "net_float": "Cork floats on a long net. It wants a practised arm to bring it in.", "olive_tree": "An old olive on a stone terrace, still bearing.", "desert_trail": "Light hooves crossed the sand here before the wind did.",
+    "fowl_net": "A fowler's net between two poles.", "beehive": "A clay hive under a little roof. The bees come and go.", "map_table": "A slope for drawing maps, with a brass rule tied to it.", "copy_desk": "A copyist's desk. The ink is fresh.",
+    "mark_stone": "An old cut stone with a builder's mark on it.", "order_desk": "The Port's standing orders, nailed up with their prices.", "cookfire": "A ring of stones and a grate, for anyone on the road."
+  },
+  "place": [
+    {"zone": "port", "kind": "net_float", "id": "net_1", "name": "Net floats", "pos": [106, 0, -4.9], "foot": [0.4, 0.4, 0]},
+    {"zone": "port", "kind": "net_float", "id": "net_2", "name": "Net floats", "pos": [103.6, 0, -4.9], "foot": [0.4, 0.4, 0]},
+    {"zone": "pass", "kind": "olive_tree", "id": "olive_1", "name": "Terrace olive", "pos": [60, 0, -42], "foot": [0.5, 0.5, 1]},
+    {"zone": "pass", "kind": "olive_tree", "id": "olive_2", "name": "Terrace olive", "pos": [64, 0, -42], "foot": [0.5, 0.5, 1]},
+    {"zone": "pass", "kind": "olive_tree", "id": "olive_3", "name": "Terrace olive", "pos": [57, 0, -38], "foot": [0.5, 0.5, 1]},
+    {"zone": "oasis", "kind": "desert_trail", "id": "desert_trail_1", "name": "Desert trail", "pos": [84, 0, 41.6], "foot": [0.6, 0.4, 0]},
+    {"zone": "oasis", "kind": "desert_trail", "id": "desert_trail_2", "name": "Desert trail", "pos": [112, 0, 46], "foot": [0.6, 0.4, 0]},
+    {"zone": "pass", "kind": "fowl_net", "id": "fowl_net_1", "name": "Fowler's net", "pos": [32, 0, -46], "foot": [0.9, 0.3, 1]},
+    {"zone": "pass", "kind": "fowl_net", "id": "fowl_net_2", "name": "Fowler's net", "pos": [30, 0, -60], "foot": [0.9, 0.3, 1]},
+    {"zone": "forest", "kind": "beehive", "id": "hive_1", "name": "Beehive", "pos": [13.2, 0, -38], "foot": [0.35, 0.35, 1]},
+    {"zone": "forest", "kind": "beehive", "id": "hive_2", "name": "Beehive", "pos": [14, 0, -42.8], "foot": [0.35, 0.35, 1]},
+    {"zone": "forest", "kind": "beehive", "id": "hive_3", "name": "Beehive", "pos": [9.2, 0, -56], "foot": [0.35, 0.35, 1]},
+    {"zone": "town", "kind": "map_table", "id": "map_table", "name": "Map table", "pos": [54, 0, -16], "foot": [0.8, 0.45, 1]},
+    {"zone": "town", "kind": "copy_desk", "id": "copy_desk", "name": "Copyist's desk", "pos": [57, 0, -15], "foot": [0.7, 0.4, 1]},
+    {"zone": "town", "kind": "mark_stone", "id": "mark_valley", "name": "Builders' mark", "pos": [24, 0, -10], "foot": [0.35, 0.25, 1]},
+    {"zone": "port", "kind": "mark_stone", "id": "mark_port", "name": "Builders' mark", "pos": [94, 0, 18], "foot": [0.35, 0.25, 1]},
+    {"zone": "pass", "kind": "mark_stone", "id": "mark_pass", "name": "Builders' mark", "pos": [30, 0, -40], "foot": [0.35, 0.25, 1]},
+    {"zone": "oasis", "kind": "mark_stone", "id": "mark_oasis", "name": "Builders' mark", "pos": [104, 0, 34], "foot": [0.35, 0.25, 1]},
+    {"zone": "forest", "kind": "mark_stone", "id": "mark_forest", "name": "Builders' mark", "pos": [-14, 0, -39.2], "foot": [0.35, 0.25, 1]},
+    {"zone": "port", "kind": "order_desk", "id": "order_desk", "name": "Standing orders", "pos": [85.6, 0, -13], "foot": [0.8, 0.4, 1]},
+    {"zone": "pass", "kind": "cookfire", "id": "cookfire_pass", "name": "Cooking fire", "pos": [54, 0, -44], "foot": [0.5, 0.5, 1]},
+    {"zone": "oasis", "kind": "cookfire", "id": "cookfire_oasis", "name": "Cooking fire", "pos": [94, 0, 53.6], "foot": [0.5, 0.5, 1]}
+  ]
+}

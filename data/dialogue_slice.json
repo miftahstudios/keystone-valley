@@ -1,0 +1,366 @@
+{
+    "_talk_yusuf#0":  [
+                          {
+                              "speaker":  "Imam Yusuf",
+                              "text":  "Peace be upon you. So the traveler stays — good. The valley can use willing hands."
+                          },
+                          {
+                              "speaker":  "Imam Yusuf",
+                              "text":  "Take these keys to the masjid. While you settle in, learn the land: chop one log from any tree, and mine one stone from the rocks by the old cistern."
+                          },
+                          {
+                              "speaker":  "Imam Yusuf",
+                              "text":  "Bring word back to me when you have both. Mind Maroosh — the cat has supervised this courtyard for years."
+                          }
+                      ],
+    "_talk_yusuf#1":  [
+                          {
+                              "speaker":  "Imam Yusuf",
+                              "text":  "A log and a stone — you learn fast. Keep the keys; the masjid door is yours to open now."
+                          },
+                          {
+                              "speaker":  "Imam Yusuf",
+                              "text":  "When you are ready, cross east into Town. Hassan is cooking the evening meal and could use help — tell him I sent you."
+                          }
+                      ],
+    "_talk_yusuf#2":  [
+                          {
+                              "speaker":  "Imam Yusuf",
+                              "text":  "One log from a tree, one stone from the cistern rocks. The trees are west of here; the cistern is south-west."
+                          }
+                      ],
+    "_talk_yusuf#3":  [
+                          {
+                              "speaker":  "Imam Yusuf",
+                              "text":  "The courtyard already looks better for having you in it, friend. The elders remember when every road out of this valley was busy — perhaps they will be again."
+                          }
+                      ],
+    "_talk_hassan#0":  [
+                           {
+                               "speaker":  "Hassan",
+                               "text":  "Peace be upon you! I\u0027m Hassan — I cook for half the town. Settle in with Imam Yusuf first, then come and find me."
+                           }
+                       ],
+    "_talk_hassan#1":  [
+                           {
+                               "speaker":  "Hassan",
+                               "text":  "Yusuf sent you? Perfect timing. Tonight the whole town eats together, and my pot is empty."
+                           },
+                           {
+                               "speaker":  "Hassan",
+                               "text":  "Catch me 3 trout from the pond by the masjid, cook them at Khadijah\u0027s oven, and fetch bread from her too. Then we\u0027ll have a full table."
+                           }
+                       ],
+    "_talk_hassan#2":  [
+                           {
+                               "speaker":  "Hassan",
+                               "text":  "Trout, still warm — and Khadijah\u0027s bread! Sit, sit. Tonight nobody in this town eats alone."
+                           },
+                           {
+                               "speaker":  "Hassan",
+                               "text":  "Take this for your work. And hear this: a shared table is how a valley remembers it is one valley."
+                           }
+                       ],
+    "_talk_hassan#3":  [
+                           {
+                               "speaker":  "Hassan",
+                               "text":  "The meal, friend: {stage_text}"
+                           }
+                       ],
+    "_talk_hassan#4":  [
+                           {
+                               "speaker":  "Hassan",
+                               "text":  "People are still talking about that meal. Cook like that and you\u0027ll never lack for friends here."
+                           }
+                       ],
+    "_talk_khadijah#0":  [
+                             {
+                                 "speaker":  "Khadijah",
+                                 "text":  "Bread for Hassan\u0027s table? I baked extra this morning — here, two loaves, still warm."
+                             },
+                             {
+                                 "speaker":  "Khadijah",
+                                 "text":  "My oven is yours whenever you need it. Raw fish in, cooked fish out — just click the oven."
+                             }
+                         ],
+    "_talk_khadijah#1":  [
+                             {
+                                 "speaker":  "Khadijah",
+                                 "text":  "Peace be upon you. Mind the oven — it\u0027s hot. Bring me raw trout any time and cook them here."
+                             },
+                             {
+                                 "speaker":  "Khadijah",
+                                 "text":  "A cooked trout restores more Resolve than anything else in this valley. Eat before a long walk."
+                             }
+                         ],
+    "_talk_bilal#0":  [
+                          {
+                              "speaker":  "Bilal",
+                              "text":  "Mind the beams — measure twice, cut once. Hassan\u0027s meal comes first, friend; find me after."
+                          }
+                      ],
+    "_talk_bilal#1":  [
+                          {
+                              "speaker":  "Bilal",
+                              "text":  "You saw the masjid courtyard fence? Half down, and the rest leaning. It has stood since before the roads went quiet."
+                          },
+                          {
+                              "speaker":  "Bilal",
+                              "text":  "Bring me 5 logs and 3 stones and I\u0027ll show you how we mend things here. Then the last of the work is yours."
+                          }
+                      ],
+    "_talk_bilal#2":  [
+                          {
+                              "speaker":  "Bilal",
+                              "text":  "Good timber, sound stone. I\u0027ve cut the rails to length — now go and set them. The fence is by the masjid courtyard; click it and work."
+                          }
+                      ],
+    "_talk_bilal#3":  [
+                          {
+                              "speaker":  "Bilal",
+                              "text":  "Straight posts, true rails — I saw it from the road. Fine work, traveler."
+                          },
+                          {
+                              "speaker":  "Bilal",
+                              "text":  "Thirty years that fence leaned, and nobody mended it. That\u0027s how a valley drifts apart: one small job at a time. And how it comes back, too."
+                          }
+                      ],
+    "_talk_bilal#4":  [
+                          {
+                              "speaker":  "Bilal",
+                              "text":  "For the fence: {stage_text}"
+                          }
+                      ],
+    "_talk_bilal#5":  [
+                          {
+                              "speaker":  "Bilal",
+                              "text":  "The fence will outlast us both now. Next, the roads themselves — but that\u0027s a bigger story."
+                          }
+                      ],
+    "_talk_to#0":  [
+                       {
+                           "speaker":  "Huda",
+                           "text":  "Peace be upon you. Yasir walks the road; I keep the stall and the caravanserai\u0027s accounts. Both are honest work."
+                       },
+                       {
+                           "speaker":  "Huda",
+                           "text":  "Left-click me to trade. The Oasis pays most for fish and cloth — bring either across the desert and you will eat well on the difference."
+                       }
+                   ],
+    "_talk_to#1":  [
+                       {
+                           "speaker":  "Road crew",
+                           "text":  "Working off what the road took, friend — stone by stone, like the shaykh says a debt of honour is paid. No complaints. The well made the difference."
+                       }
+                   ],
+    "_talk_to#2":  [
+                       {
+                           "speaker":  "Fadi",
+                           "text":  "Guild prices, posted plain — I do not set them and I cannot bend them. Timber, cloth and gems, the harbour pays well for. Fish, we have."
+                       },
+                       {
+                           "speaker":  "Fadi",
+                           "text":  "Left-click me to trade. And traveller — if Karim by the guild hall offers you a private arrangement... weigh it carefully."
+                       }
+                   ],
+    "_talk_to#3":  [
+                       {
+                           "speaker":  "Omar",
+                           "text":  "You met my uncle. Then you have seen the guild\u0027s price with your own eyes — they buy our fish for a song and sell our own cloth back to us dear."
+                       },
+                       {
+                           "speaker":  "Omar",
+                           "text":  "Here is my ask: trade at the Port. Sell ten goods at Fadi\u0027s counter, at the posted price, in the open. Let the harbour see honest trade done in daylight. Then tell Karim what you think of his arrangement."
+                       }
+                   ],
+    "_talk_to#4":  [
+                       {
+                           "speaker":  "Omar",
+                           "text":  "My uncle Karim works for the traders\u0027 guild, and the guild\u0027s prices squeeze this valley dry. Not at my stall."
+                       },
+                       {
+                           "speaker":  "Omar",
+                           "text":  "Here the weights are honest and the price is the price. Left-click me to trade — sell what you gather, buy what you need."
+                       }
+                   ],
+    "_talk_to#5":  [
+                       {
+                           "speaker":  "Fatimah",
+                           "text":  "Mind where you step — the herbs are young. Pick them gently and they will keep coming back."
+                       },
+                       {
+                           "speaker":  "Fatimah",
+                           "text":  "Two handfuls of herbs in my kettle make a tea that steadies you for a long expedition. It raises what you can hold, mind — it does not fill you by itself. Eat and rest as well."
+                       }
+                   ],
+    "_talk_to#6":  [
+                       {
+                           "speaker":  "Zaynab",
+                           "text":  "I walk the town every day — someone always needs a bandage, a remedy, or a kind word carried across the square."
+                       },
+                       {
+                           "speaker":  "Zaynab",
+                           "text":  "Fatimah\u0027s teas do the heavy lifting. My part is knowing who needs one. Drink before a long day\u0027s work, not after you have already worn yourself out."
+                       }
+                   ],
+    "_talk_to#7":  [
+                       {
+                           "speaker":  "Aisha",
+                           "text":  "Careful with that spine — it is older than the masjid. I restore the valley\u0027s books here, one page at a time."
+                       },
+                       {
+                           "speaker":  "Aisha",
+                           "text":  "Two pieces of Umm Layla\u0027s cloth bind a book at my table. And Sakina\u0027s wheel by the kitchen turns cistern clay into pots, if your hands want learning."
+                       }
+                   ],
+    "_talk_to#8":  [
+                       {
+                           "speaker":  "Sakina",
+                           "text":  "Tariq grows it, I preserve it — that is how our household works. Nothing wasted, that is the rule."
+                       },
+                       {
+                           "speaker":  "Sakina",
+                           "text":  "The wheel is free if you want to learn. Clay from the pit by the cistern, patience, and a steady foot. Pots sell fairly at Omar\u0027s stall."
+                       }
+                   ],
+    "_talk_to#9":  [
+                       {
+                           "speaker":  "Tariq",
+                           "text":  "These trees were saplings when my grandfather was a boy. Fell them steady and the valley keeps giving."
+                       },
+                       {
+                           "speaker":  "Tariq",
+                           "text":  "Sakina and I keep this corner. One day we will keep animals too — pens and hives, when the valley is ready for them."
+                       }
+                   ],
+    "_talk_to#10":  [
+                        {
+                            "speaker":  "",
+                            "text":  "..."
+                        }
+                    ],
+    "_talk_salim#0":  [
+                          {
+                              "speaker":  "Salim",
+                              "text":  "You have seen the tree line north of the masjid — the Deep Forest. Old oaks, rare herbs... and game, traveller. Real game."
+                          },
+                          {
+                              "speaker":  "Salim",
+                              "text":  "...And you have already sat with the shaykh? Then you carry his condition already. The gate still asks Woodcutting 20 of you — the forest is no place for a blunt axe and a soft arm. Open it, and step through."
+                          }
+                      ],
+    "_talk_salim#1":  [
+                          {
+                              "speaker":  "Salim",
+                              "text":  "You have seen the tree line north of the masjid, then. The Deep Forest. Old oaks, herbs that grow nowhere else — and game, traveller. Real game."
+                          },
+                          {
+                              "speaker":  "Salim",
+                              "text":  "But hear my condition, because it is not mine alone: no one hunts in that forest untaught. Shaykh Abdullah gives the zabiha lesson at the masjid. Sit with him first. Then Woodcutting 20 for the gate, and the forest is yours."
+                          }
+                      ],
+    "_talk_salim#2":  [
+                          {
+                              "speaker":  "Salim",
+                              "text":  "The shaykh first, traveller. The masjid, any hour. No lesson, no hunting — that is the condition."
+                          }
+                      ],
+    "_talk_salim#3":  [
+                          {
+                              "speaker":  "Salim",
+                              "text":  "The shaykh has taught you — I can hear it in how you speak of it. Now the gate: Woodcutting 20, on the street north of the masjid. Open it and walk in. I will know."
+                          }
+                      ],
+    "_talk_salim#4":  [
+                          {
+                              "speaker":  "Salim",
+                              "text":  "The gate, traveller. North street, through the tree line. The forest is waiting."
+                          }
+                      ],
+    "_talk_salim#5":  [
+                          {
+                              "speaker":  "Salim",
+                              "text":  "The forest provides for the taught and the patient. Track the signs, take only what you need, and cook the meat well."
+                          },
+                          {
+                              "speaker":  "Salim",
+                              "text":  "Pelts fetch their best price at the forester\u0027s stall, in the trees themselves. Funny, that."
+                          }
+                      ],
+    "_talk_salim#6":  [
+                          {
+                              "speaker":  "Salim",
+                              "text":  "The pond trout bite best when the water is calm. Click a fishing spot and be patient — the fish come to you."
+                          },
+                          {
+                              "speaker":  "Salim",
+                              "text":  "Cook your catch at Khadijah\u0027s oven in Town. A full belly keeps your Resolve up."
+                          }
+                      ],
+    "_talk_hamza#0":  [
+                          {
+                              "speaker":  "Hamza",
+                              "text":  "See the road east, buried in silt? That was the river road — carts, caravans, the whole valley moving. The river took it back a little more every year."
+                          },
+                          {
+                              "speaker":  "Hamza",
+                              "text":  "Clearing it is heavy Construction work — level 15 heavy. Train up first: the restoration board in the market square is the best teacher in the valley. Then come back to me."
+                          }
+                      ],
+    "_talk_hamza#1":  [
+                          {
+                              "speaker":  "Hamza",
+                              "text":  "Your hands know building now — good. Then hear the job: five silt wash-outs block the river road east of town."
+                          },
+                          {
+                              "speaker":  "Hamza",
+                              "text":  "Clear all five, then bring me 6 planks and 4 stone and we will lay the road proper again. When it stands clear, the way toward the Port is open — for the first time in thirty years."
+                          }
+                      ],
+    "_talk_hamza#2":  [
+                          {
+                              "speaker":  "Hamza",
+                              "text":  "Planks true, stone sound. We laid the last of it this morning — walk it yourself: clear road, all the way to the valley\u0027s edge."
+                          },
+                          {
+                              "speaker":  "Hamza",
+                              "text":  "Thirty years that road slept under the river\u0027s leavings. Act by act, traveler, this valley is coming back. The Port is next — when the valley is ready."
+                          }
+                      ],
+    "_talk_hamza#3":  [
+                          {
+                              "speaker":  "Hamza",
+                              "text":  "The road, friend: {stage_text}"
+                          }
+                      ],
+    "_talk_hamza#4":  [
+                          {
+                              "speaker":  "Hamza",
+                              "text":  "I walk the east road some evenings just to feel it under my boots again. Clear, straight, ours."
+                          }
+                      ],
+    "_start_cook#0":  [
+                          {
+                              "speaker":  "Bakery oven",
+                              "text":  "You have nothing to cook. The pond is full of trout, the harbour runs with mackerel, the fields grow wheat, and the Deep Forest holds game — for those who have taken the lesson."
+                          }
+                      ],
+    "_play_intro#0":  [
+                          {
+                              "speaker":  "Keystone Valley",
+                              "text":  "The caravan you rode in with left at dawn. You stayed."
+                          },
+                          {
+                              "speaker":  "Keystone Valley",
+                              "text":  "Thirty years of silted roads and rising tolls have pulled this valley apart. The courtyard fence is down, the market is quiet, and nobody travels far any more."
+                          },
+                          {
+                              "speaker":  "Keystone Valley",
+                              "text":  "You are nobody special — just the person who showed up and started fixing things."
+                          },
+                          {
+                              "speaker":  "Imam Yusuf",
+                              "text":  "Peace be upon you, traveler, and welcome. I am Yusuf. If you mean to stay a while, there is honest work here — come and see me by the masjid."
+                          }
+                      ]
+}

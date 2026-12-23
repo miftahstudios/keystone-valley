@@ -1,0 +1,489 @@
+{
+  "_brief": "Controls/UI brief item 5 (Reference C): the character creator's choices. Standing rules: modest cuts for everyone (every top and leg style below covers arms to the wrist and legs to the ankle; women's hair is always under the hijab); women get hijab style and colour; men are never offered gold or silk in any category or palette. A colour with \"women_only\" is never shown for a man; no colour or material here is silk. The -kvaudit=creator test checks every option a man is offered against never_for_men.",
+  "never_for_men": [
+    "gold",
+    "silk"
+  ],
+  "palettes": {
+    "cloth": [
+      {
+        "name": "Thobe green",
+        "rgb": [
+          0.05,
+          0.3,
+          0.16
+        ]
+      },
+      {
+        "name": "Cream",
+        "rgb": [
+          0.92,
+          0.85,
+          0.68
+        ]
+      },
+      {
+        "name": "Walnut",
+        "rgb": [
+          0.45,
+          0.32,
+          0.2
+        ]
+      },
+      {
+        "name": "Indigo",
+        "rgb": [
+          0.25,
+          0.42,
+          0.55
+        ]
+      },
+      {
+        "name": "Madder red",
+        "rgb": [
+          0.55,
+          0.22,
+          0.16
+        ]
+      },
+      {
+        "name": "Teal",
+        "rgb": [
+          0.16,
+          0.38,
+          0.34
+        ]
+      },
+      {
+        "name": "Sand",
+        "rgb": [
+          0.87,
+          0.78,
+          0.58
+        ]
+      },
+      {
+        "name": "Slate",
+        "rgb": [
+          0.22,
+          0.24,
+          0.3
+        ]
+      },
+      {
+        "name": "Olive",
+        "rgb": [
+          0.13,
+          0.2,
+          0.11
+        ]
+      },
+      {
+        "name": "White",
+        "rgb": [
+          0.96,
+          0.95,
+          0.92
+        ]
+      },
+      {
+        "name": "Charcoal",
+        "rgb": [
+          0.1,
+          0.1,
+          0.11
+        ]
+      },
+      {
+        "name": "Plum",
+        "rgb": [
+          0.34,
+          0.16,
+          0.28
+        ]
+      }
+    ],
+    "hijab": [
+      {
+        "name": "Mustard gold",
+        "rgb": [
+          0.85,
+          0.72,
+          0.35
+        ],
+        "women_only": true
+      },
+      {
+        "name": "White",
+        "rgb": [
+          0.96,
+          0.95,
+          0.92
+        ]
+      },
+      {
+        "name": "Black",
+        "rgb": [
+          0.1,
+          0.1,
+          0.11
+        ]
+      },
+      {
+        "name": "Thobe green",
+        "rgb": [
+          0.05,
+          0.3,
+          0.16
+        ]
+      },
+      {
+        "name": "Indigo",
+        "rgb": [
+          0.25,
+          0.42,
+          0.55
+        ]
+      },
+      {
+        "name": "Madder red",
+        "rgb": [
+          0.55,
+          0.22,
+          0.16
+        ]
+      },
+      {
+        "name": "Teal",
+        "rgb": [
+          0.16,
+          0.38,
+          0.34
+        ]
+      },
+      {
+        "name": "Walnut",
+        "rgb": [
+          0.45,
+          0.32,
+          0.2
+        ]
+      },
+      {
+        "name": "Rose",
+        "rgb": [
+          0.72,
+          0.45,
+          0.48
+        ]
+      },
+      {
+        "name": "Plum",
+        "rgb": [
+          0.34,
+          0.16,
+          0.28
+        ]
+      }
+    ],
+    "hair": [
+      {
+        "name": "Black",
+        "rgb": [
+          0.05,
+          0.04,
+          0.035
+        ]
+      },
+      {
+        "name": "Dark brown",
+        "rgb": [
+          0.13,
+          0.09,
+          0.06
+        ]
+      },
+      {
+        "name": "Chestnut",
+        "rgb": [
+          0.3,
+          0.16,
+          0.08
+        ]
+      },
+      {
+        "name": "Auburn",
+        "rgb": [
+          0.42,
+          0.18,
+          0.08
+        ]
+      },
+      {
+        "name": "Sandy",
+        "rgb": [
+          0.55,
+          0.42,
+          0.25
+        ]
+      },
+      {
+        "name": "Grey",
+        "rgb": [
+          0.55,
+          0.55,
+          0.53
+        ]
+      },
+      {
+        "name": "White",
+        "rgb": [
+          0.85,
+          0.85,
+          0.82
+        ]
+      }
+    ],
+    "leather": [
+      {
+        "name": "Tan",
+        "rgb": [
+          0.45,
+          0.3,
+          0.16
+        ]
+      },
+      {
+        "name": "Brown",
+        "rgb": [
+          0.22,
+          0.15,
+          0.08
+        ]
+      },
+      {
+        "name": "Dark brown",
+        "rgb": [
+          0.12,
+          0.08,
+          0.05
+        ]
+      },
+      {
+        "name": "Black",
+        "rgb": [
+          0.06,
+          0.06,
+          0.06
+        ]
+      },
+      {
+        "name": "Oxblood",
+        "rgb": [
+          0.32,
+          0.1,
+          0.08
+        ]
+      },
+      {
+        "name": "Iron grey",
+        "rgb": [
+          0.35,
+          0.35,
+          0.36
+        ]
+      }
+    ]
+  },
+  "options": {
+    "boy": {
+      "hair_style": [
+        [
+          "crop",
+          "Short crop"
+        ],
+        [
+          "swept",
+          "Swept"
+        ],
+        [
+          "curls",
+          "Curls"
+        ],
+        [
+          "shaved",
+          "Shaved"
+        ]
+      ],
+      "headwear": [
+        [
+          "none",
+          "None"
+        ],
+        [
+          "kufi",
+          "Kufi"
+        ],
+        [
+          "cap",
+          "Cap"
+        ]
+      ],
+      "facial_hair": [
+        [
+          "full",
+          "Full beard"
+        ],
+        [
+          "short",
+          "Short beard"
+        ],
+        [
+          "moustache",
+          "Moustache"
+        ],
+        [
+          "none",
+          "Clean-shaven"
+        ]
+      ],
+      "top_style": [
+        [
+          "tunic",
+          "Knee tunic"
+        ],
+        [
+          "shirt",
+          "Long shirt"
+        ],
+        [
+          "thobe",
+          "Thobe"
+        ]
+      ],
+      "leg_style": [
+        [
+          "trousers",
+          "Trousers"
+        ],
+        [
+          "sirwal",
+          "Sirwal"
+        ]
+      ],
+      "hands": [
+        [
+          "none",
+          "Bare"
+        ],
+        [
+          "gloves",
+          "Gloves"
+        ],
+        [
+          "bracers",
+          "Bracers"
+        ]
+      ],
+      "shoe_size": [
+        [
+          "small",
+          "Small"
+        ],
+        [
+          "regular",
+          "Regular"
+        ],
+        [
+          "large",
+          "Large"
+        ]
+      ]
+    },
+    "girl": {
+      "hijab_style": [
+        [
+          "wrapped",
+          "Wrapped"
+        ],
+        [
+          "khimar",
+          "Khimar"
+        ],
+        [
+          "underscarf",
+          "Underscarf"
+        ]
+      ],
+      "top_style": [
+        [
+          "dress",
+          "Long dress"
+        ],
+        [
+          "abaya",
+          "Abaya"
+        ],
+        [
+          "tunic",
+          "Tunic"
+        ]
+      ],
+      "leg_style": [
+        [
+          "skirt",
+          "Long skirt"
+        ],
+        [
+          "trousers",
+          "Wide trousers"
+        ]
+      ],
+      "hands": [
+        [
+          "none",
+          "Bare"
+        ],
+        [
+          "gloves",
+          "Gloves"
+        ],
+        [
+          "bracers",
+          "Bracers"
+        ]
+      ],
+      "shoe_size": [
+        [
+          "small",
+          "Small"
+        ],
+        [
+          "regular",
+          "Regular"
+        ],
+        [
+          "large",
+          "Large"
+        ]
+      ]
+    }
+  },
+  "_notes": {
+    "legs": "The leg style is offered only when the top leaves the legs to show: a thobe, a long dress and an abaya already reach the ankle.",
+    "hair": "Hair style and colour are for men (a woman's hair is under her hijab, so it is never shown).",
+    "skin": "skin_tones.json (the Godot four) plus skin_extra appended after them, so saved tone indexes keep their meaning; the creator lists all six lightest to deepest."
+  },
+  "skin_extra": [
+    [
+      0.94,
+      0.78,
+      0.64
+    ],
+    [
+      0.27,
+      0.18,
+      0.12
+    ]
+  ]
+}

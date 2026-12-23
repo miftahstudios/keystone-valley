@@ -1,0 +1,1354 @@
+{
+    "town_x":  48,
+    "units":  "godot metres (x, y-up, z)",
+    "entries":  [
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_build_masjid",
+                        "pos":  [
+                                    0,
+                                    0,
+                                    -13
+                                ],
+                        "id":  "masjid",
+                        "kind":  "masjid",
+                        "name":  "The Masjid"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_register_interactable",
+                        "pos":  [
+                                    -13,
+                                    0,
+                                    8
+                                ],
+                        "id":  "cistern",
+                        "kind":  "scenery",
+                        "name":  "The old cistern",
+                        "primary":  ""
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_rock",
+                        "pos":  [
+                                    -10.2,
+                                    0,
+                                    5.6
+                                ],
+                        "id":  "cistern_rock_1",
+                        "kind":  "rock",
+                        "name":  "Cistern rock"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_rock",
+                        "pos":  [
+                                    -15.8,
+                                    0,
+                                    10.6
+                                ],
+                        "id":  "cistern_rock_2",
+                        "kind":  "rock",
+                        "name":  "Cistern rock"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_rock",
+                        "pos":  [
+                                    -10.6,
+                                    0,
+                                    11.2
+                                ],
+                        "id":  "cistern_rock_3",
+                        "kind":  "rock",
+                        "name":  "Cistern rock"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_register_interactable",
+                        "pos":  [
+                                    11.2,
+                                    0,
+                                    8
+                                ],
+                        "id":  "dock",
+                        "kind":  "scenery",
+                        "name":  "Dock",
+                        "primary":  ""
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_fish_spot",
+                        "pos":  [
+                                    13.6,
+                                    0,
+                                    6.2
+                                ],
+                        "id":  "fish_1",
+                        "kind":  "fish_spot",
+                        "name":  "Fishing spot"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_fish_spot",
+                        "pos":  [
+                                    16.4,
+                                    0,
+                                    10.4
+                                ],
+                        "id":  "fish_2",
+                        "kind":  "fish_spot",
+                        "name":  "Fishing spot"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    -6.5,
+                                    0,
+                                    -2.5
+                                ],
+                        "id":  "tree_m1",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    -9.5,
+                                    0,
+                                    1.5
+                                ],
+                        "id":  "tree_m2",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    -4.5,
+                                    0,
+                                    13.5
+                                ],
+                        "id":  "tree_m3",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    6,
+                                    0,
+                                    -4.5
+                                ],
+                        "id":  "tree_m4",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    18,
+                                    0,
+                                    -6
+                                ],
+                        "id":  "tree_m5",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_build_fence",
+                        "pos":  [
+                                    -3.5,
+                                    0,
+                                    -3.2
+                                ],
+                        "id":  "fence",
+                        "kind":  "fence",
+                        "name":  "Courtyard fence"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_build_bank_chest",
+                        "pos":  [
+                                    5.6,
+                                    0,
+                                    -5.4
+                                ],
+                        "id":  "bank_mosque",
+                        "kind":  "bank",
+                        "name":  "Bank chest"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    2.2,
+                                    0,
+                                    -5.2
+                                ],
+                        "id":  "yusuf",
+                        "kind":  "npc",
+                        "name":  "Imam Yusuf",
+                        "yaw":  2.6,
+                        "radius":  2.5,
+                        "look":  {
+                                     "style":  "robe",
+                                     "skin":  [
+                                                  0.55,
+                                                  0.38,
+                                                  0.25
+                                              ],
+                                     "robe":  [
+                                                  0.96,
+                                                  0.95,
+                                                  0.92
+                                              ],
+                                     "kufi":  [
+                                                  0.96,
+                                                  0.95,
+                                                  0.92
+                                              ],
+                                     "beard":  [
+                                                   0.78,
+                                                   0.76,
+                                                   0.72
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    10.6,
+                                    0,
+                                    5.6
+                                ],
+                        "id":  "salim",
+                        "kind":  "npc",
+                        "name":  "Salim",
+                        "yaw":  1.9,
+                        "radius":  3,
+                        "look":  {
+                                     "style":  "shirt",
+                                     "skin":  [
+                                                  0.85,
+                                                  0.65,
+                                                  0.48
+                                              ],
+                                     "shirt":  [
+                                                   0.25,
+                                                   0.42,
+                                                   0.55
+                                               ],
+                                     "trousers":  [
+                                                      0.20,
+                                                      0.24,
+                                                      0.28
+                                                  ],
+                                     "beard":  [
+                                                   0.16,
+                                                   0.12,
+                                                   0.10
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_build_cat",
+                        "pos":  [
+                                    -1.6,
+                                    0,
+                                    -4.4
+                                ],
+                        "id":  "maroosh",
+                        "kind":  "cat",
+                        "name":  "Maroosh"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    -12.5,
+                                    0,
+                                    -9
+                                ],
+                        "id":  "herb_1",
+                        "kind":  "herb",
+                        "name":  "Herb patch"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    -10,
+                                    0,
+                                    -11
+                                ],
+                        "id":  "herb_2",
+                        "kind":  "herb",
+                        "name":  "Herb patch"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    -8,
+                                    0,
+                                    -8.5
+                                ],
+                        "id":  "herb_3",
+                        "kind":  "herb",
+                        "name":  "Herb patch"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    -13.5,
+                                    0,
+                                    -6
+                                ],
+                        "id":  "herb_4",
+                        "kind":  "herb",
+                        "name":  "Herb patch"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    -8.6,
+                                    0,
+                                    6.6
+                                ],
+                        "id":  "copper_1",
+                        "kind":  "copper_rock",
+                        "name":  "Copper rock"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    -16.9,
+                                    0,
+                                    5
+                                ],
+                        "id":  "copper_2",
+                        "kind":  "copper_rock",
+                        "name":  "Copper rock"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    -11.5,
+                                    0,
+                                    14.2
+                                ],
+                        "id":  "clay_1",
+                        "kind":  "clay",
+                        "name":  "Clay pit"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_build_kettle",
+                        "pos":  [
+                                    -7.2,
+                                    0,
+                                    -11.2
+                                ],
+                        "kind":  "prop"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_build_courtyard_garden",
+                        "pos":  [
+                                    8.6,
+                                    0,
+                                    -3.4
+                                ],
+                        "kind":  "prop"
+                    },
+                    {
+                        "zone":  "mosque",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    -9.8,
+                                    0,
+                                    -4.6
+                                ],
+                        "id":  "fatimah",
+                        "kind":  "npc",
+                        "name":  "Fatimah",
+                        "yaw":  2.8,
+                        "radius":  2.5,
+                        "look":  {
+                                     "style":  "dress",
+                                     "skin":  [
+                                                  0.85,
+                                                  0.65,
+                                                  0.48
+                                              ],
+                                     "dress":  [
+                                                   0.30,
+                                                   0.42,
+                                                   0.24
+                                               ],
+                                     "hijab":  [
+                                                   0.55,
+                                                   0.62,
+                                                   0.30
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_stall",
+                        "pos":  [
+                                    43.5,
+                                    0,
+                                    -4.5
+                                ],
+                        "kind":  "stall",
+                        "texture":  "cloth_red.png"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_stall",
+                        "pos":  [
+                                    48.5,
+                                    0,
+                                    -5.5
+                                ],
+                        "kind":  "stall",
+                        "texture":  "cloth_blue.png"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_stall",
+                        "pos":  [
+                                    53,
+                                    0,
+                                    -4
+                                ],
+                        "kind":  "stall",
+                        "texture":  "cloth_green.png"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_house",
+                        "pos":  [
+                                    39,
+                                    0,
+                                    -9
+                                ],
+                        "kind":  "house_block",
+                        "color":  [
+                                      0.87,
+                                      0.78,
+                                      0.58
+                                  ]
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_house",
+                        "pos":  [
+                                    57.5,
+                                    0,
+                                    -10
+                                ],
+                        "kind":  "house_block",
+                        "color":  [
+                                      0.92,
+                                      0.85,
+                                      0.68
+                                  ]
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_house",
+                        "pos":  [
+                                    37,
+                                    0,
+                                    6
+                                ],
+                        "kind":  "house_block",
+                        "color":  [
+                                      0.80,
+                                      0.72,
+                                      0.60
+                                  ]
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_house",
+                        "pos":  [
+                                    59,
+                                    0,
+                                    5
+                                ],
+                        "id":  "rest_house",
+                        "kind":  "house",
+                        "name":  "Rest House",
+                        "primary":  "rest",
+                        "color":  [
+                                      0.88,
+                                      0.80,
+                                      0.66
+                                  ]
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_bank_chest",
+                        "pos":  [
+                                    41.2,
+                                    0,
+                                    -1.5
+                                ],
+                        "id":  "bank_town",
+                        "kind":  "bank",
+                        "name":  "Bank chest"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_register_interactable",
+                        "pos":  [
+                                    45,
+                                    0,
+                                    3.4
+                                ],
+                        "id":  "workbench",
+                        "kind":  "scenery",
+                        "name":  "Workbench",
+                        "primary":  ""
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_log_pile",
+                        "pos":  [
+                                    43.4,
+                                    0,
+                                    4.4
+                                ],
+                        "kind":  "prop"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_register_interactable",
+                        "pos":  [
+                                    52.2,
+                                    0,
+                                    3.2
+                                ],
+                        "id":  "oven",
+                        "kind":  "oven",
+                        "name":  "Bakery oven",
+                        "primary":  "cook"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    34,
+                                    0,
+                                    -3
+                                ],
+                        "id":  "tree_t1",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    33,
+                                    0,
+                                    11
+                                ],
+                        "id":  "tree_t2",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    63,
+                                    0,
+                                    -4
+                                ],
+                        "id":  "tree_t3",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    54,
+                                    0,
+                                    13
+                                ],
+                        "id":  "tree_t4",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_rock",
+                        "pos":  [
+                                    32,
+                                    0,
+                                    -11
+                                ],
+                        "id":  "rock_t1",
+                        "kind":  "rock",
+                        "name":  "Rock pile"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    45,
+                                    0,
+                                    2.2
+                                ],
+                        "id":  "bilal",
+                        "kind":  "npc",
+                        "name":  "Bilal",
+                        "yaw":  3.14,
+                        "radius":  3.5,
+                        "look":  {
+                                     "style":  "shirt",
+                                     "skin":  [
+                                                  0.72,
+                                                  0.52,
+                                                  0.38
+                                              ],
+                                     "shirt":  [
+                                                   0.92,
+                                                   0.85,
+                                                   0.68
+                                               ],
+                                     "trousers":  [
+                                                      0.35,
+                                                      0.26,
+                                                      0.17
+                                                  ],
+                                     "vest":  [
+                                                  0.36,
+                                                  0.24,
+                                                  0.13
+                                              ],
+                                     "belt":  true,
+                                     "beard":  [
+                                                   0.25,
+                                                   0.18,
+                                                   0.12
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    53.6,
+                                    0,
+                                    1.8
+                                ],
+                        "id":  "khadijah",
+                        "kind":  "npc",
+                        "name":  "Khadijah",
+                        "yaw":  -2.2,
+                        "radius":  3,
+                        "look":  {
+                                     "style":  "dress",
+                                     "skin":  [
+                                                  0.55,
+                                                  0.38,
+                                                  0.25
+                                              ],
+                                     "dress":  [
+                                                   0.16,
+                                                   0.38,
+                                                   0.30
+                                               ],
+                                     "hijab":  [
+                                                   0.85,
+                                                   0.72,
+                                                   0.35
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    49.8,
+                                    0,
+                                    -2.6
+                                ],
+                        "id":  "hassan",
+                        "kind":  "npc",
+                        "name":  "Hassan",
+                        "yaw":  0.6,
+                        "radius":  3.5,
+                        "look":  {
+                                     "style":  "shirt",
+                                     "skin":  [
+                                                  0.85,
+                                                  0.65,
+                                                  0.48
+                                              ],
+                                     "shirt":  [
+                                                   0.55,
+                                                   0.38,
+                                                   0.22
+                                               ],
+                                     "trousers":  [
+                                                      0.16,
+                                                      0.32,
+                                                      0.20
+                                                  ],
+                                     "vest":  [
+                                                  0.25,
+                                                  0.30,
+                                                  0.16
+                                              ],
+                                     "belt":  true,
+                                     "beard":  [
+                                                   0.16,
+                                                   0.12,
+                                                   0.10
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_furnace",
+                        "pos":  [
+                                    41,
+                                    0,
+                                    6.4
+                                ],
+                        "kind":  "prop"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_anvil",
+                        "pos":  [
+                                    42.8,
+                                    0,
+                                    7.6
+                                ],
+                        "kind":  "prop"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_house",
+                        "pos":  [
+                                    49,
+                                    0,
+                                    -15
+                                ],
+                        "id":  "library",
+                        "kind":  "house",
+                        "name":  "Library",
+                        "primary":  "",
+                        "color":  [
+                                      0.92,
+                                      0.85,
+                                      0.68
+                                  ]
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_craft_table",
+                        "pos":  [
+                                    52.6,
+                                    0,
+                                    -12.2
+                                ],
+                        "kind":  "prop"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    46.2,
+                                    0,
+                                    -12.4
+                                ],
+                        "id":  "aisha",
+                        "kind":  "npc",
+                        "name":  "Aisha",
+                        "yaw":  2.6,
+                        "radius":  2.5,
+                        "look":  {
+                                     "style":  "dress",
+                                     "skin":  [
+                                                  0.72,
+                                                  0.52,
+                                                  0.38
+                                              ],
+                                     "dress":  [
+                                                   0.42,
+                                                   0.30,
+                                                   0.45
+                                               ],
+                                     "hijab":  [
+                                                   0.80,
+                                                   0.72,
+                                                   0.55
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_wheel",
+                        "pos":  [
+                                    56.5,
+                                    0,
+                                    4.2
+                                ],
+                        "kind":  "prop"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    55.3,
+                                    0,
+                                    5.8
+                                ],
+                        "id":  "sakina",
+                        "kind":  "npc",
+                        "name":  "Sakina",
+                        "yaw":  -2.4,
+                        "radius":  2.5,
+                        "look":  {
+                                     "style":  "dress",
+                                     "skin":  [
+                                                  0.55,
+                                                  0.38,
+                                                  0.25
+                                              ],
+                                     "dress":  [
+                                                   0.55,
+                                                   0.38,
+                                                   0.22
+                                               ],
+                                     "hijab":  [
+                                                   0.88,
+                                                   0.80,
+                                                   0.66
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_loom",
+                        "pos":  [
+                                    35,
+                                    0,
+                                    8.8
+                                ],
+                        "kind":  "prop"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    36.8,
+                                    0,
+                                    4.4
+                                ],
+                        "id":  "umm_layla",
+                        "kind":  "npc",
+                        "name":  "Umm Layla",
+                        "yaw":  0.8,
+                        "radius":  2.5,
+                        "look":  {
+                                     "style":  "dress",
+                                     "skin":  [
+                                                  0.85,
+                                                  0.65,
+                                                  0.48
+                                              ],
+                                     "dress":  [
+                                                   0.25,
+                                                   0.42,
+                                                   0.55
+                                               ],
+                                     "hijab":  [
+                                                   0.96,
+                                                   0.95,
+                                                   0.92
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_board_prop",
+                        "pos":  [
+                                    42.5,
+                                    0,
+                                    2.8
+                                ],
+                        "kind":  "prop"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_well",
+                        "pos":  [
+                                    50.5,
+                                    0,
+                                    1.8
+                                ],
+                        "kind":  "prop"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    46.5,
+                                    0,
+                                    -3.2
+                                ],
+                        "id":  "omar",
+                        "kind":  "npc",
+                        "name":  "Omar",
+                        "yaw":  -1.8,
+                        "radius":  2,
+                        "look":  {
+                                     "style":  "shirt",
+                                     "skin":  [
+                                                  0.72,
+                                                  0.52,
+                                                  0.38
+                                              ],
+                                     "shirt":  [
+                                                   0.30,
+                                                   0.48,
+                                                   0.30
+                                               ],
+                                     "trousers":  [
+                                                      0.25,
+                                                      0.22,
+                                                      0.18
+                                                  ],
+                                     "vest":  [
+                                                  0.45,
+                                                  0.32,
+                                                  0.20
+                                              ],
+                                     "belt":  true,
+                                     "beard":  [
+                                                   0.16,
+                                                   0.12,
+                                                   0.10
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    44.5,
+                                    0,
+                                    -8.8
+                                ],
+                        "id":  "zaynab",
+                        "kind":  "npc",
+                        "name":  "Zaynab",
+                        "yaw":  1.2,
+                        "radius":  4,
+                        "look":  {
+                                     "style":  "dress",
+                                     "skin":  [
+                                                  0.72,
+                                                  0.52,
+                                                  0.38
+                                              ],
+                                     "dress":  [
+                                                   0.55,
+                                                   0.25,
+                                                   0.30
+                                               ],
+                                     "hijab":  [
+                                                   0.30,
+                                                   0.30,
+                                                   0.34
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    60.5,
+                                    0,
+                                    1
+                                ],
+                        "id":  "hamza",
+                        "kind":  "npc",
+                        "name":  "Hamza",
+                        "yaw":  -1.4,
+                        "radius":  3,
+                        "look":  {
+                                     "style":  "shirt",
+                                     "skin":  [
+                                                  0.55,
+                                                  0.38,
+                                                  0.25
+                                              ],
+                                     "shirt":  [
+                                                   0.60,
+                                                   0.55,
+                                                   0.48
+                                               ],
+                                     "trousers":  [
+                                                      0.30,
+                                                      0.28,
+                                                      0.25
+                                                  ],
+                                     "vest":  [
+                                                  0.35,
+                                                  0.26,
+                                                  0.17
+                                              ],
+                                     "belt":  true,
+                                     "beard":  [
+                                                   0.20,
+                                                   0.15,
+                                                   0.10
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_silt",
+                        "pos":  [
+                                    63.5,
+                                    0,
+                                    4.8
+                                ],
+                        "id":  "silt_1",
+                        "kind":  "silt",
+                        "name":  "Silt pile"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_silt",
+                        "pos":  [
+                                    65.3,
+                                    0,
+                                    3.3
+                                ],
+                        "id":  "silt_2",
+                        "kind":  "silt",
+                        "name":  "Silt pile"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_silt",
+                        "pos":  [
+                                    67,
+                                    0,
+                                    5
+                                ],
+                        "id":  "silt_3",
+                        "kind":  "silt",
+                        "name":  "Silt pile"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_silt",
+                        "pos":  [
+                                    68.6,
+                                    0,
+                                    3.5
+                                ],
+                        "id":  "silt_4",
+                        "kind":  "silt",
+                        "name":  "Silt pile"
+                    },
+                    {
+                        "zone":  "town",
+                        "fn":  "_build_silt",
+                        "pos":  [
+                                    69.8,
+                                    0,
+                                    4.6
+                                ],
+                        "id":  "silt_5",
+                        "kind":  "silt",
+                        "name":  "Silt pile"
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_build_house",
+                        "pos":  [
+                                    -5.5,
+                                    0,
+                                    37.5
+                                ],
+                        "kind":  "house_block",
+                        "color":  [
+                                      0.80,
+                                      0.72,
+                                      0.60
+                                  ]
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    6.5,
+                                    0,
+                                    39
+                                ],
+                        "id":  "abu_khalid",
+                        "kind":  "npc",
+                        "name":  "Abu Khalid",
+                        "yaw":  0.4,
+                        "radius":  3.5,
+                        "look":  {
+                                     "style":  "shirt",
+                                     "skin":  [
+                                                  0.55,
+                                                  0.38,
+                                                  0.25
+                                              ],
+                                     "shirt":  [
+                                                   0.42,
+                                                   0.50,
+                                                   0.28
+                                               ],
+                                     "trousers":  [
+                                                      0.35,
+                                                      0.30,
+                                                      0.22
+                                                  ],
+                                     "vest":  [
+                                                  0.40,
+                                                  0.30,
+                                                  0.18
+                                              ],
+                                     "belt":  true,
+                                     "kufi":  [
+                                                  0.92,
+                                                  0.85,
+                                                  0.68
+                                              ],
+                                     "beard":  [
+                                                   0.75,
+                                                   0.72,
+                                                   0.68
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    17,
+                                    0,
+                                    41
+                                ],
+                        "id":  "flax_1",
+                        "kind":  "flax",
+                        "name":  "Flax"
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    18.6,
+                                    0,
+                                    44
+                                ],
+                        "id":  "flax_2",
+                        "kind":  "flax",
+                        "name":  "Flax"
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    17.2,
+                                    0,
+                                    47
+                                ],
+                        "id":  "flax_3",
+                        "kind":  "flax",
+                        "name":  "Flax"
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_patch_node",
+                        "pos":  [
+                                    19.2,
+                                    0,
+                                    42.2
+                                ],
+                        "id":  "flax_4",
+                        "kind":  "flax",
+                        "name":  "Flax"
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    -15,
+                                    0,
+                                    40
+                                ],
+                        "id":  "tree_f1",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    -11.5,
+                                    0,
+                                    43
+                                ],
+                        "id":  "tree_f2",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    -13,
+                                    0,
+                                    37.5
+                                ],
+                        "id":  "tariq",
+                        "kind":  "npc",
+                        "name":  "Tariq",
+                        "yaw":  2.2,
+                        "radius":  3,
+                        "look":  {
+                                     "style":  "shirt",
+                                     "skin":  [
+                                                  0.72,
+                                                  0.52,
+                                                  0.38
+                                              ],
+                                     "shirt":  [
+                                                   0.50,
+                                                   0.44,
+                                                   0.30
+                                               ],
+                                     "trousers":  [
+                                                      0.22,
+                                                      0.26,
+                                                      0.20
+                                                  ],
+                                     "beard":  [
+                                                   0.16,
+                                                   0.12,
+                                                   0.10
+                                               ]
+                                 }
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    30,
+                                    0,
+                                    58
+                                ],
+                        "id":  "tree_f3",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_tree",
+                        "pos":  [
+                                    66,
+                                    0,
+                                    34
+                                ],
+                        "id":  "tree_f4",
+                        "kind":  "tree",
+                        "name":  "Tree"
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_build_house",
+                        "pos":  [
+                                    60,
+                                    0,
+                                    60
+                                ],
+                        "kind":  "house_block",
+                        "color":  [
+                                      0.87,
+                                      0.78,
+                                      0.58
+                                  ]
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_build_garden_fence",
+                        "pos":  [
+                                    52.8,
+                                    0,
+                                    55.8
+                                ],
+                        "id":  "garden_fence",
+                        "kind":  "garden_fence",
+                        "name":  "Shared fence"
+                    },
+                    {
+                        "zone":  "fields",
+                        "fn":  "_add_npc",
+                        "pos":  [
+                                    57,
+                                    0,
+                                    51.5
+                                ],
+                        "id":  "abu_omar",
+                        "kind":  "npc",
+                        "name":  "Abu Omar",
+                        "yaw":  -0.6,
+                        "radius":  3,
+                        "look":  {
+                                     "style":  "robe",
+                                     "skin":  [
+                                                  0.85,
+                                                  0.65,
+                                                  0.48
+                                              ],
+                                     "robe":  [
+                                                  0.55,
+                                                  0.48,
+                                                  0.38
+                                              ],
+                                     "kufi":  [
+                                                  0.96,
+                                                  0.95,
+                                                  0.92
+                                              ],
+                                     "beard":  [
+                                                   0.88,
+                                                   0.86,
+                                                   0.82
+                                               ]
+                                 }
+                    }
+                ]
+}

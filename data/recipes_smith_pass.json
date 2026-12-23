@@ -1,0 +1,72 @@
+[
+    {
+        "out":  "iron_axe",
+        "out_n":  1,
+        "in":  "iron_bar",
+        "in_n":  2,
+        "xp":  90,
+        "label":  "Iron axe"
+    },
+    {
+        "out":  "iron_pickaxe",
+        "out_n":  1,
+        "in":  "iron_bar",
+        "in_n":  2,
+        "xp":  90,
+        "label":  "Iron pickaxe"
+    },
+    {
+        "out":  "steel_axe",
+        "out_n":  1,
+        "in":  "steel_bar",
+        "in_n":  2,
+        "xp":  130,
+        "label":  "Steel axe",
+        "level":  40
+    },
+    {
+        "out":  "steel_pickaxe",
+        "out_n":  1,
+        "in":  "steel_bar",
+        "in_n":  2,
+        "xp":  130,
+        "label":  "Steel pickaxe",
+        "level":  40
+    },
+    {
+        "out":  "gold_axe",
+        "out_n":  1,
+        "in":  "gold_bar",
+        "in_n":  2,
+        "xp":  180,
+        "label":  "Gold axe",
+        "level":  60
+    },
+    {
+        "out":  "gold_pickaxe",
+        "out_n":  1,
+        "in":  "gold_bar",
+        "in_n":  2,
+        "xp":  180,
+        "label":  "Gold pickaxe",
+        "level":  60
+    },
+    {
+        "out":  "masterwork_axe",
+        "out_n":  1,
+        "in":  "gold_bar",
+        "in_n":  3,
+        "xp":  320,
+        "label":  "Masterwork axe",
+        "level":  75
+    },
+    {
+        "out":  "masterwork_pickaxe",
+        "out_n":  1,
+        "in":  "gold_bar",
+        "in_n":  3,
+        "xp":  320,
+        "label":  "Masterwork pickaxe",
+        "level":  75
+    }
+]

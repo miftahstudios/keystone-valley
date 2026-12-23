@@ -1,0 +1,546 @@
+{
+ "_note": "The owner's own words for the lines that were placeholders, exactly as written. Each string is one dialogue box. Written by tools/import-lines.mjs: change the Word document, not this file.",
+ "sources": {
+  "_talk_abdullah#0#2": "Source: Abu Shuja translation (Drive), \"The Book of Game and Slaughtered Animals\" — obligatory cuts windpipe + esophagus; best adds the two jugular veins; anything that cuts except teeth/claws; unreachable wild animal slaughtered however one is able."
+ },
+ "lines": {
+  "_talk_abdullah#0#2": [
+   "The lawful taking — thakāh — is a cut at the neck, at its upper part or its lower. Two cuts are the obligation: the windpipe, and the gullet beside it. The best of it takes the two jugular veins as well, and lets the blood run.",
+   "Your blade may be anything that cuts — except a tooth, and except a claw. And the wild one, that you cannot reach to slaughter in this way, is slaughtered however you are able. That is the ruling for the hunt."
+  ],
+  "first_boat_offer": [
+   "You've seen how it is at the Port. Fishers enough, and not one boat to call our own — we borrow hulls, or we stand on the shore and watch the water.",
+   "Build us the first one: keel, ribs and planking, every part shaped at the carpenter's bench. No shop sells a hull. It has to come from your hands."
+  ],
+  "first_boat_active": [
+   "Still no hull on the beach, friend. The Port won't fish from a promise."
+  ],
+  "first_boat_finish": [
+   "So that's her, then. The Port's first boat, built by valley hands.",
+   "Half the town will want to be carried in her, and the other half will want to fish from her — and both halves will owe it to you. You didn't just build a boat, friend. You gave the Port its start."
+  ],
+  "harbours_table_offer": [
+   "There's a feast coming, and the table wants fish from beyond the harbour wall — the deep-water kind that never see a market stall. They take a practised line, and yours is practised now; I've seen to that. Bring them in, and the whole valley eats well because of it."
+  ],
+  "harbours_table_active": [
+   "The feast table is still short its fish, friend. Beyond the wall — that's where they run."
+  ],
+  "harbours_table_finish": [
+   "Six, and every one a deep-water fish. The feast table will carry what no market stall ever sees. When the valley sits down to eat, friend, they'll be eating your morning's work — remember that when they thank the cook."
+  ],
+  "hunters_lesson_offer": [
+   "So. You've sat with the Shaykh, and learned how a life is lawfully taken. Now the forest.",
+   "Bring its first game to the town's table — take it from a trail in the Deep Forest, cook the meat, and carry it to Hassan by the market. Nobody hunts that forest untaught, friend, and nobody else in this valley has had the lesson. It's you."
+  ],
+  "hunters_lesson_active": [
+   "Hassan's table is still waiting, friend. The forest doesn't give up its game to the half-hearted."
+  ],
+  "hunters_lesson_finish": [
+   "So this is the forest's first game. Cooked well, and carried by the one pair of hands in this valley taught to take it lawfully.",
+   "Sit a moment, friend. Tonight this table is yours as much as it is anyone's."
+  ],
+  "mini_comb_offer": [
+   "My weaving comb fell from the cart on the way to the Fields, and without it I cannot make tight cloth — everything comes off my loom loose as netting. Find it for me, north of the Fields road. And weave me three cloth with it when you do, so I know the old thing still beats true."
+  ],
+  "mini_comb_active": [
+   "No comb yet? North of the Fields road, where the cart went — that's where to look. And my loom is standing idle, which it hates almost as much as I do."
+  ],
+  "mini_comb_done": [
+   "There it is. A little road-worn, and none the worse for it. And look at this cloth — tight as you like; the old comb still beats true.",
+   "You've a weaver's patience when you want it, child. Sit a moment, and I'll put the kettle on."
+  ],
+  "mini_satchel_offer": [
+   "A copyist set his satchel down by the Port road and walked on without it — just past the barrier. Everything he was carrying is in there, and I have pages here that cannot be finished without it.",
+   "Bring it back to me. And bind me one book as well: the rain spoiled one of ours, and a gap on a shelf bothers me more than it should."
+  ],
+  "mini_satchel_active": [
+   "The satchel is still out there — Port road, just past the barrier. Pages do not improve with weather, so sooner is better than later."
+  ],
+  "mini_satchel_done": [
+   "Dry, all of it — you got there ahead of the weather. Now these pages can be finished, and the shelf has its book back where the gap was.",
+   "A library is mostly other people's care, kept in order. Some of that care is yours now."
+  ],
+  "mini_level_offer": [
+   "Half this road was laid true with one brass level, and it's lying somewhere on the slope in the Pass, where the rockfall came down. I want it back.",
+   "Find it — and while it's in your hands, square me four blocks at the stonecutter's and check every one against it. If the bubble sits true, the level's still honest, and so is the road."
+  ],
+  "mini_level_active": [
+   "The level's still on that slope, and the road's still waiting on it. Mountain Pass — and mind the loose stone on the way up."
+  ],
+  "mini_level_done": [
+   "Heavier than it looks, isn't it. Half a road in one strip of brass.",
+   "And your four blocks are squared true — I can see it in the faces before I even lay this on them. The road gets finished now, and it gets finished honest."
+  ],
+  "barber_hello": [
+   "Sit, sit. This chair has heard half the valley's news and never repeated a word of it. Now — the usual, or are we being brave today?"
+  ],
+  "tailor_hello": [
+   "Mind the pins. Now then — a good cut can make an old coat forget who wore it last. What are we changing today?"
+  ],
+  "pilgrim_found": [
+   "You found me. I have been walking in a circle since noon and calling it a road.",
+   "They said in the last town that this valley helps people like me. I did not believe it — until you came over the hill."
+  ],
+  "keeper_talk": [
+   "I keep the Ledger of the Great Souq: every measure, every debt, every honest weight in the valley, written down.",
+   "For a fee I can also re-write one small page of yours — which skills your trade favours. The past stays as it was. Only the learning changes."
+  ],
+  "cistern_slab": [
+   "We brought this water up out of the dark, and we left it running. Whoever drinks here, keep it clean. Whoever keeps it clean — the valley keeps them."
+  ],
+  "bg_caravan": [
+   "I know that walk. You were raised the way I was — between two towns, the road for a floor and the sky doing most of the parenting.",
+   "A caravan child never loses it from their feet. Well. The road has brought you to a good valley, friend."
+  ],
+  "bg_apprentice": [
+   "I can tell by the hands. Bench hands — somebody raised you the way I was raised: measure twice, cut once, and let nobody hurry you out of either.",
+   "A guild apprentice. Keep the habit and you'll do well in this valley."
+  ],
+  "bg_fisher": [
+   "Up before the light, and your hands don't mind the wet. A fisher's household — I'd know it anywhere; I was raised in one myself.",
+   "Supper in the net before the sun is, eh? You'll fit here, friend. The pond and I will see to that."
+  ],
+  "bg_orchard": [
+   "You look at a tree the right way — not for what it gives this year. An orchard hand.",
+   "Whoever raised you planted more than trees, friend. They planted patience. It grows well in this valley; you'll see."
+  ],
+  "bg_student": [
+   "Ink on the fingers. And, unless I miss my guess, a book somewhere that was due back a while ago.",
+   "A student of the library — I know my own when I see them. Mind you bring ours back on time. I'll be checking, and I say that with love."
+  ],
+  "bg_ferryman": [
+   "You handle a rope like family taught you. Ferryman's kin — someone in your house always had the far bank in view, am I right?",
+   "Then you and I speak the same language already. Mind the harbour mud while you're here; it keeps what it catches."
+  ],
+  "warm_yusuf": [
+   "There you are. A valley is only walls and wells until the people in it know one another — and I am glad, truly, to count you among the known. Stay a moment, if your work allows it."
+  ],
+  "warm_karim": [
+   "You again. — No, don't take it that way.",
+   "These days, when I see you coming, I don't check my scales first. Coming from me, that's not nothing."
+  ],
+  "warm_bilal": [
+   "Good to see you — mind the shavings. Most people in this valley, I nod at over the bench.",
+   "You, I put my tools down for. There's a difference, and we both know it."
+  ],
+  "warm_omar": [
+   "Ah — a face the shop knows. Come in, come in.",
+   "Half of trade is goods, and the other half is knowing whose hands they're in. Yours, I'm pleased to say, I know."
+  ],
+  "warm_hamza": [
+   "You walk in like a person who's owed a seat — so sit. The forge can spare me a minute. It owes me a few, if we're counting honestly."
+  ],
+  "warm_abu_khalid": [
+   "Come and stand in the shade a moment — the field will keep. I talk to the trees all day, you know. It's a pleasure when the company answers back."
+  ],
+  "warm_salim": [
+   "There you are. The pond's been asking after you — well, the fish have, and they don't ask after just anyone.",
+   "Sit down a moment. Fishermen's minutes are longer than other people's; we'll spend one properly."
+  ],
+  "warm_yasir": [
+   "Well met. You know you've become one of ours when the caravan stops asking where you're headed and starts asking when you'll be back. Sit — coffee first, and news after."
+  ],
+  "warm_tariq": [
+   "Mm. Good to see you. — That's a long speech, from me.",
+   "The trees and I mostly understand each other in quiet. You're one of the few people I'd spend words on."
+  ],
+  "warm_marwan": [
+   "A visitor the east gate is glad of. Most people pass through here on their way to somewhere else. You've started stopping — and that makes you ours, whether you planned it or not."
+  ],
+  "warm_sakina": [
+   "Mind the wet clay. You know, I can tell your step now before I look up from the wheel.",
+   "It teaches you that — whose step is a stranger's, and whose isn't. Yours isn't."
+  ],
+  "warm_umm_layla": [
+   "Come here, child, and let me look at you properly. There.",
+   "When a face stops being \"the new one\" and is just — yours — that's the valley claiming a person. It's claimed you. The kettle's on."
+  ],
+  "warm_fatimah": [
+   "Mind the kettle. I keep a list in my head, you know — who I would send for if a winter turned cruel.",
+   "Your name went on it some time ago. That is not a small thing, coming from me."
+  ],
+  "warm_khadijah": [
+   "You again — good. The square could use a familiar face in it.",
+   "Stay for a story this time. I tell them better when it's you listening."
+  ],
+  "warm_aisha": [
+   "Come in — mind the stack by the door. I've started writing your name in the borrowers' book in ink, you know.",
+   "Everyone starts in pencil. Ink means I expect you back."
+  ],
+  "warm_nura": [
+   "Good — a pair of hands the harbour trusts. Mind where you step: these boards know the regulars and trip everyone else. You're a regular now."
+  ],
+  "own_sakina_offer": [
+   "I want twelve pots that nobody could tell apart. Twelve, from one pair of hands, so alike that if you mixed them in the dark you could not sort them again.",
+   "People say the wheel cannot still do it. My hands say otherwise — but hands are biased witnesses. Throw them for me, and let the pots make the argument."
+  ],
+  "own_sakina_active": [
+   "Twelve, and alike. Don't rush the wheel for me — rushed pots lean, and leaning pots confess."
+  ],
+  "own_sakina_done": [
+   "Look at them. If I mixed these in the dark I could not sort them again — and neither could anyone who said the wheel was finished.",
+   "You have honest hands, and patient ones. Put them up on the wall for me. Let the argument stand where everyone can see it."
+  ],
+  "own_umm_layla_offer": [
+   "The feast table has stood in this valley longer than anyone's memory, and it has never — not once — had a cloth that reached both ends. Fourteen lengths, child, woven true.",
+   "Sewn end to end, that table will finally be dressed the way it deserves. And it does deserve it. People eat straighter at a table that has been honoured."
+  ],
+  "own_umm_layla_active": [
+   "Fourteen lengths, child, and not one of them skimpy. That table has waited longer than you have been alive. It can wait a little longer for cloth done properly."
+  ],
+  "own_umm_layla_done": [
+   "Hold it up — no, all of it, let it fall. Oh, child. Both ends.",
+   "Both ends, for the first time in this valley's life. When it is laid at the next feast, I want you seated where I can see you. Some of that cloth is your patience, and patience should be fed."
+  ],
+  "own_fatimah_offer": [
+   "Every winter someone falls ill in the week my kettle runs dry — every winter, as if the cold kept a calendar. This year will be different. Gather herbs for me, and bring me twenty of them with four combs of honey, and the shelf will be ready before the coughs are."
+  ],
+  "own_fatimah_active": [
+   "Still short, then — twenty herbs and four combs of honey is what the shelf wants. The cold will not wait for us. But then, it never has."
+  ],
+  "own_fatimah_done": [
+   "Up they go — herbs here, honey here. Look at that shelf. Full, and filled before the cold.",
+   "When the coughs start this winter, half the valley will come through my door, and every one of them will be warmed by your work. That is how a shelf becomes a promise."
+  ],
+  "own_khadijah_offer": [
+   "When the roads closed, I was a child, and my grandmother put her box in a hollow tree for safekeeping. I remember which wood — the west of the Deep Forest — but not which tree. Find it for me, and bring it home."
+  ],
+  "own_khadijah_active": [
+   "No box yet? The west of the Deep Forest — a hollow tree, from the year the roads closed.",
+   "She chose her hiding places well, my grandmother. Too well, maybe."
+  ],
+  "own_khadijah_done": [
+   "That is it. That is her inlay — I would know it with my eyes shut.",
+   "All these years in a hollow tree, and the wood kept it dry for her. Thank you. Some boxes you open slowly."
+  ],
+  "own_aisha_offer": [
+   "Eight leaves of the harbour chronicle went to the Port to be copied thirty years ago, and never came back. The book has been short ever since — a chronicle with a hole in it.",
+   "They will be at the south end of the harbour still. Find them, and bind me a book as well, so we have thread and boards ready when you do."
+  ],
+  "own_aisha_active": [
+   "The leaves are still at the south end of the harbour, and the chronicle is still short eight pages. They have waited thirty years. They can wait a little longer — but not much longer, please."
+  ],
+  "own_aisha_done": [
+   "All eight. Let me count them against the gap... yes, all eight — and the hand still legible after thirty years by the harbour.",
+   "You have closed a hole in this valley's memory. Not many people get to do that."
+  ],
+  "own_nura_offer": [
+   "My plane went over the side of the breakwater with a box of other tools. The others can be replaced — that one can't.",
+   "It is the plane I learned with. Search the north shore for me. The tide gives things back there, sometimes."
+  ],
+  "own_nura_active": [
+   "No plane yet? The north shore — walk it slow, and look where the tide leaves things.",
+   "It has had time to miss me. I have certainly missed it."
+  ],
+  "own_nura_done": [
+   "That is her. Salt in the grain and all — that is her.",
+   "My hands knew before my eyes did; they learned on this one. Now watch. She still remembers me too."
+  ],
+  "own_bilal_offer": [
+   "The next roof is not spoken for yet — and that is exactly when to make its timber. Ready before the question is asked: that is how a workshop earns its name. Make me four beams, good ones, and bring them here."
+  ],
+  "own_bilal_active": [
+   "Four beams, and not one of them hurried.",
+   "The roof they will hold up has not been asked for yet. It will be. Timber first."
+  ],
+  "own_bilal_done": [
+   "Four. And every one true — I can hear it before I knock, but I will knock anyway. A beam deserves the courtesy.",
+   "When the roof question comes, we will be ready before it has finished being asked. That is the whole game, friend."
+  ],
+  "own_omar_offer": [
+   "I have a new measure, friend, and I want the whole valley to see it filled — nobody should trust a measure they have never watched work. Sell twenty goods over my counter, and bring me twenty wheat for the measuring. Let them see it come out honest with their own eyes."
+  ],
+  "own_omar_active": [
+   "Twenty goods over the counter, and twenty wheat for the measuring — until then, my new measure is just a handsome bucket, friend. Fill it in front of everyone."
+  ],
+  "own_omar_done": [
+   "Twenty wheat — now watch it with me, all of you. ...There. That is a measure a man can stand behind, and a valley can watch without wondering.",
+   "Thank you, friend. You did not just fill it. You witnessed it."
+  ],
+  "own_hamza_offer": [
+   "There is a forge up in the Pass that has not been lit since before I was born. Cold all my life, and it offends me.",
+   "Smelt six folded steel bars in it — the first fire it has had in two generations — and bring me four of them. I want to hear what that old forge sounds like working again."
+  ],
+  "own_hamza_active": [
+   "Six bars to smelt up in the Pass, and four of them down to me. Until then, that forge is still cold. Light it."
+  ],
+  "own_hamza_done": [
+   "Four bars, out of a forge that had not breathed in two generations.",
+   "Feel that weight — that is a cold hearth remembering itself. You did not just smelt steel up there. You woke something."
+  ],
+  "own_abu_khalid_offer": [
+   "There is one row, right at the end of the field, that I have never once got to in time. Every year, it beats me. Harvest sixty wheat for me, and bring me thirty of it for seed — and this year, that row gets done."
+  ],
+  "own_abu_khalid_active": [
+   "Sixty to harvest, thirty to me for seed — and the far row still standing there, patient as ever. It has outwaited me for years, friend. Do not let it outwait you."
+  ],
+  "own_abu_khalid_done": [
+   "Thirty, and good seed in every grain of it. The far row is done — do you hear that, field? Done.",
+   "Come spring this goes back in the ground, and the row that beat me every year will feed the valley instead."
+  ],
+  "own_salim_offer": [
+   "The deep water has changed, friend. I feel it in the line — but a man can fool himself about his own water.",
+   "Catch twenty-five out there, and bring me five of them cooked. Then tell me true: has it changed, or have I?"
+  ],
+  "own_salim_active": [
+   "Twenty-five out of the deep water, five of them cooked for me — and the question still open, friend. The water is waiting on your verdict. So am I."
+  ],
+  "own_salim_done": [
+   "Five, and cooked just right. Now sit, eat with me, and give me your verdict plain. ...There — you taste it too.",
+   "The deep water has changed, or I am a landsman. Two fishermen agreeing: that is as close to proof as water gives."
+  ],
+  "own_yasir_offer": [
+   "The first camel of every caravan wears a bell — you hear a caravan before you see it, and that bell is its voice.",
+   "The best one I ever had fell somewhere in the sand, south on the Oasis Road. Find it, hang it, and bring a caravan to the Oasis wearing it. Then give an old man back his voice."
+  ],
+  "own_yasir_active": [
+   "No bell yet? South on the Oasis Road, in the sand. Sand keeps what the road drops, friend — but it keeps it buried.",
+   "Walk slow, and listen. Sometimes the wind rings it for you."
+  ],
+  "own_yasir_done": [
+   "That is it. That is the sound — I would know it through a sandstorm. You heard her coming into the Oasis before you saw her, didn't you?",
+   "So did I, friend. So did I. Some things, the sand gives back."
+  ],
+  "own_tariq_offer": [
+   "My father left his axe in a trunk at noon, meaning to come back for it. That was the day the gate was shut.",
+   "He never did come back. The head will be in the far north of the Deep Forest still. Bring it to me."
+  ],
+  "own_tariq_active": [
+   "Far north of the Deep Forest. In a trunk, where a man left it at noon, meaning to come back.",
+   "Trees keep what they are given. Go and ask them."
+  ],
+  "own_tariq_done": [
+   "That is it. His grip wore that groove. ...It will not be sharpened.",
+   "It did its work, and so did he. Over the door, where I can see it. Thank you."
+  ],
+  "own_marwan_offer": [
+   "The room behind the east gate was shut thirty years ago with everything still in it. I would like it to have white walls again — a room can come back, if its walls do. Burn me ten tubs of lime plaster, and bring them to me."
+  ],
+  "own_marwan_active": [
+   "Ten tubs of lime plaster, burned clean. Until then, the room keeps its thirty years — and so do I."
+  ],
+  "own_marwan_done": [
+   "Ten tubs, and burned clean — I can smell the kiln on them. Tonight that room gets its white walls back, and its window opens for the first time in thirty years.",
+   "You have not just brought plaster, friend. You have unshut a room."
+  ],
+  "own_yusuf_offer": [
+   "The study has room for a shelf that anybody may borrow from — and nothing yet to put on it. A shelf like that should never stand empty. Bind me six books, and bring them here, and the borrowing can begin."
+  ],
+  "own_yusuf_active": [
+   "Six books to bind, and the lending shelf still empty. Every day it stands bare is a day nobody borrows. Bind them kindly — strangers will handle these."
+  ],
+  "own_yusuf_done": [
+   "Six, and bound to be borrowed — I can tell by the bindings; these will survive being loved. Up they go.",
+   "By evening I expect a gap already, and I will be glad of it. A full lending shelf is a failed one."
+  ],
+  "night_keys": [
+   "I brought bread, and no errand with it — sometimes a knock is just a knock. The street was quiet and the loaf was warm, and that seemed reason enough. Eat it while it is both."
+  ],
+  "night_grain": [
+   "Sorry to come at lamp-time, friend. The year has been kind, and there is grain over — more than the shop needs.",
+   "Keep it back against a bad year, or sell it cheap now, while people can use it? You have a head for this. Tell me, and I will write it down."
+  ],
+  "night_wellroad": [
+   "Do not get up. There is stone enough for one job, not two — the well or the road, and both want doing.",
+   "I could pick myself, but you are the one who walks them both. Which first?"
+  ],
+  "night_prentice": [
+   "It is my apprentice I have come about. The lad has outgrown my bench — hands better than mine were at his age, and hungry for more than I can teach him. Do I keep him here, where he is safe and useful?",
+   "Or send him out to learn what this valley cannot show him? You have watched us both. What would you do?"
+  ],
+  "night_sender_1": [
+   "You see the wax. Good — I did not hide it. Some of those letters pass through my hands, and that is all I will say; a sealed letter is a trust, and trusts are not opened on doorsteps.",
+   "You carry them true. That is why they come to you."
+  ],
+  "night_sender_2": [
+   "Look here. Every cross is a place a letter sent you — eight letters, and the marks run all round the valley.",
+   "I keep this chart so the valley remembers where its errands of kindness have gone. Now you have seen it. That makes two of us who know."
+  ],
+  "night_after_feast": [
+   "The last of the dates, from the long table. A feast should end the way it began — shared, with a little left for whoever comes late.",
+   "The big story is told now. What you do in this valley from here is your own, and I think it will be good. Eat."
+  ],
+  "night_water": [
+   "I carried this from the masjid and spilled none of it, so drink it properly.",
+   "It is cistern water — it ran under the whole valley to reach this kettle, and everything you gave back out of that place is part of why it runs clean. Taste it. Just tea, the way water should let it be."
+  ],
+  "night_own_bilal": [
+   "For you. It was broken — split leg, loose wedges — and now it is not. Sit on it before you thank me; a stool should be tested, not admired.",
+   "There. That is a mended thing, and it will outlast the new one in my shop."
+  ],
+  "night_own_omar": [
+   "The good olives, friend — the jar from the back shelf, not the counter stock. You have kept my shop honest and my measure busy, and a shopkeeper pays his debts in the best he has.",
+   "Put them by the bread. Olives are a breakfast food, whatever anyone tells you."
+  ],
+  "night_own_hamza": [
+   "Your latch sticks. I have heard it from the road — and a door that argues gets left unlatched, and then where are you?",
+   "Hold this. Oiled already. Stand back and let me fit it; it will take less time than your kettle."
+  ],
+  "night_own_abu_khalid": [
+   "The first ears of the new wheat, friend — the very first. They go over your lintel, the way my father put them over ours.",
+   "First fruits belong on a door that has been worked for. By the time these dry, the field will be ready. So will you."
+  ],
+  "night_own_salim": [
+   "Brought you a fish, friend, and a forecast with it: rain by morning — good rain, the settling kind.",
+   "Eat the fish tonight. Trust the forecast by breakfast. I stake my name on both."
+  ],
+  "night_own_yasir": [
+   "Coffee, from a road you have not walked yet — beyond the Oasis, where the beans come down from the high country.",
+   "Brew it strong and drink it standing, the caravan way. One day you will walk that road yourself, friend. When you do, the coffee there will taste like tonight."
+  ],
+  "night_own_tariq": [
+   "Oak. From the far side of the forest — good stock. Plant it where you will see it every day, not where it will be admired once a year.",
+   "Water it when it is dry, not when you remember. It will outlive us both. That is the point of it."
+  ],
+  "night_own_marwan": [
+   "This key opens a door that has no wall round it any more — the old storehouse by the east gate, gone these twenty years. The door stood a while after the walls fell.",
+   "Now there is only the key. Keep it. A valley should keep the keys to its lost rooms, in case the rooms come back."
+  ],
+  "night_own_sakina": [
+   "Two cups, same clay, same firing — one for your house, one for mine. Drink from yours and think of the pair of them; that is what they are for.",
+   "A cup alone is just crockery. A cup with a twin somewhere is company."
+  ],
+  "night_own_umm_layla": [
+   "For you, child. I wove it myself — and see here, one thread the wrong colour, on purpose. Everything I make for someone has one, so they will know it from anyone's.",
+   "When you wrap up in it, that is my mark. You will know it is yours. So will I."
+  ],
+  "night_own_fatimah": [
+   "For the shelf, before you need it — this is for the cough you have not got yet, and with winter coming, you will. Herbs and honey, made up proper.",
+   "Do not wait until you are rattling to take it; the first spoonful wants to be early. The label faces out. Even half-asleep, you will find it."
+  ],
+  "night_own_khadijah": [
+   "Sit with me on your own step, and I will tell you about this house before it was yours. A widow kept it last, and kept it kind — no traveller passed her door unfed, not in forty years.",
+   "They say the roof still remembers her. Houses do, you know. They keep the shape of the hands that loved them."
+  ],
+  "night_own_aisha": [
+   "I copied the same page twice. Do not laugh — forty pages in, my hand went on ahead of my head.",
+   "But waste nothing: one copy is the better of the two, and it is yours. Check my work, if you like. Everyone should have one reader who checks."
+  ],
+  "night_own_nura": [
+   "Your door wants a proper handle, and rope is better than iron for a house that works — it gives a little, and it never rusts. Stand aside. A splice should be done by feel anyway; eyes only slow it down."
+  ],
+  "night_own_yusuf": [
+   "The study's spare lamp — take it for your house. A house should have one lamp more than it needs, for the night a traveller knocks, or a neighbour's goes out. Let me trim the wick before I hand it over; a lamp given badly trimmed is a gift half given."
+  ],
+  "night_own_karim": [
+   "This is the first coin I ever overcharged a man. I have kept it thirty years — not spent, not hidden. Just kept, where I would see it.",
+   "I do not want it in my house any more, and I will not spend it. Keep it somewhere you will see it too. It teaches better than I can."
+  ],
+  "night_road_khadijah_1": [
+   "Sit. Tonight I will tell you about the wells, and who dug them. The first was dug by two brothers who had quarrelled for a year — they dug in silence, side by side, and by the bottom they had run out of quarrel.",
+   "That is why this valley digs its wells in pairs. Water remembers the hands that reached for it together."
+  ],
+  "night_road_khadijah_2": [
+   "This was my father's rod — the water-keeper's rod. He measured every well in this valley with it, and knocked twice on the curb when the water ran true.",
+   "I found it at the caravanserai, where he left it in his last year. It does not belong in my house. It belongs at the well, where his work was."
+  ],
+  "night_road_nura_1": [
+   "Mind the cups. This is her — the boat I would build if I ever built for myself alone. Every line is mine: nobody's cargo, nobody's timetable.",
+   "East of the Oasis Road there is a shore I have only ever drawn. One day I will stand on it, and then I will know if the drawing is true."
+  ],
+  "night_road_nura_2": [
+   "Smell that? Sand — from east of the Oasis Road. I stood on my shore, and the drawing was wrong in three places: the water lies flatter than I drew it, and the wind comes round the point, not over it.",
+   "So there is a second set of lines now, in my hand, over the first. A drawing you never test is just a wish with measurements."
+  ],
+  "night_road_aisha_1": [
+   "Three books, three different hands, three different centuries — and look: the same small hill drawn at the end of each.",
+   "A copyist's mark? A place? Nobody living knows.",
+   "It is east of the Pass, if it is anywhere. Books keep some secrets even from their keepers. This one, I mean to go and look for."
+  ],
+  "night_road_aisha_2": [
+   "I found it. East of the Pass, on a rock face where no path goes — the hill, and a star above it, and forty names cut below. Forty people signed that rock in a year nobody recorded.",
+   "I took a rubbing, nothing more; the rock keeps the original. Whatever they stood for, they wanted it remembered standing up, in stone, where only the stubborn would find it."
+  ],
+  "night_road_tariq_1": [
+   "Forty trees, west of the Deep Forest. I planted every one, and I can give you each one's place: the oak by the fork, the pair by the stone, the one that leans and holds anyway.",
+   "Men plant orchards in rows. I planted a wood, one tree at a time, where each was needed.",
+   "Forty. I mean to go and count them. A man should count what he is answerable for."
+  ],
+  "night_road_tariq_2": [
+   "I counted.",
+   "Thirty-seven stood. Three did not — the storm took two, and one just stopped. Here are thirty-seven acorns, one from each that stood.",
+   "Three seedlings go in where the three are missing, and then it is forty again. A wood is not a number. But mine starts again at forty."
+  ],
+  "night_road_marwan_1": [
+   "You have stood by the sea. I have only read of it — forty years with this book, and the sea is still just words to me.",
+   "So tell me plain, friend: is it true? Does the water really go on past seeing, and breathe the way this page says it breathes?"
+  ],
+  "night_road_marwan_2": [
+   "I went. I stood in the lighthouse at the Port and watched it breathe, the way the page says — almost.",
+   "One line in this book is wrong. I have crossed it out and written the true one above it, in my own hand.",
+   "No, I will not say which. A reader should have to go and see for himself. That is what the book is for now."
+  ],
+  "night_road_bilal_1": [
+   "Watch, before it dries. There — that joint. I saw it in a frame west of the Oasis Road, in a building older than this valley, and I cannot make it sit right in my head.",
+   "A joint that holds without a peg, friend. Either it is the cleverest thing I ever saw, or I saw it wrong. I mean to go and look again."
+  ],
+  "night_road_bilal_2": [
+   "I worked it out. I went and stood in that old frame west of the Oasis Road until it gave up its secret — it is not pegless at all; the peg hides inside the cut, where the wood swells round it.",
+   "I have cut it twice in offcuts since, and both of them hold. Forty years at a bench, friend, and the valley still had a joint to teach me."
+  ],
+  "guest_yusuf": [
+   "A guest room in a friend's house, and the valley quiet outside — this is a good place to end a day. Sleep well. We will talk at breakfast, or not at all, and both are fine."
+  ],
+  "guest_bilal": [
+   "Good bed. Level floor — I checked; it is a sickness. Leave the lamp if you like; a workman sleeps fine in the dark.",
+   "Mind the step in the morning — it is the one thing in this house I did not make."
+  ],
+  "guest_salim": [
+   "A bed that does not move, friend — takes some getting used to, after a boat. I will sleep like a stone. If I snore, the harbour will vouch it is a small sound."
+  ],
+  "guest_hassan": [
+   "You keep a kind house. A man could forget he is a guest here — and I mean that as the highest praise a host can earn.",
+   "Rest well. I will be up early, and I will try not to wake the house being grateful."
+  ],
+  "guest_abu_khalid": [
+   "A field man's hours, friend — I will be asleep before the lamp cools, and up before the birds have decided anything. Your house has a good quiet in it. Houses learn that from the people in them."
+  ],
+  "guest_abu_omar": [
+   "An old man sleeps lightly in a strange house — but this one does not feel strange.",
+   "You have a gift for that. Wake me if the house needs anything in the night. Old men are good for watches."
+  ],
+  "guest_hamza": [
+   "Do not fuss. A forge man can sleep on an anvil if the day has been honest.",
+   "This bed is luxury, and I will not say so twice. Up at first light — do not keep me from the fire."
+  ],
+  "guest_karim": [
+   "I will keep my boots by the door and my thanks short: the room is good.",
+   "I do not sleep easy under other men's roofs, as a rule. Tonight may be an exception. Do not make a speech of it in the morning."
+  ],
+  "guest_nura": [
+   "I will be gone before you are properly awake — the tide will not wait for breakfast, and neither will I. Leave the door unlatched. A sailor hates to wake a house on her way out."
+  ],
+  "guest_omar": [
+   "A shopkeeper counts a house the way he counts stock, friend — and yours comes out generous.",
+   "Bed, lamp, quiet: full measure, heaped up. I will sleep on it. My thanks in the morning, with the reckoning square."
+  ],
+  "guest_yasir": [
+   "The caravanserai man sleeping as a guest — the road has a sense of humour, friend. Your roof is a good one. If I dream, it will be of roads, and I will try to keep them quiet."
+  ],
+  "guest_umm_layla": [
+   "Bless this house and the hands that keep it, child. I will sleep the way I sleep at home — all at once, and up with the light.",
+   "If you hear me about before dawn, it is only the kettle. Go back to sleep."
+  ],
+  "guest_aisha": [
+   "I have slept in libraries that were less quiet than this room, and been less welcome in most of them.",
+   "There is a shelf by the bed. A guest room with a shelf is a house that understands people. Good night."
+  ],
+  "own_karim_offer": [
+   "There is a thing in the harbour I put there myself, years back. A brass weight — stamped a full measure, and never one, not once.",
+   "I weighed with it a whole season before my nerve went, and then I threw it deep rather than face what it meant. Find it.",
+   "Then trade a day at this market with every weight true, where the men who watched me can watch you. Bring me the weight when it is done. I want to hold what I was."
+  ],
+  "own_karim_active": [
+   "Still short — the weight, the fifteen, all of it, done properly or not at all. I am not a man who asks twice, so hear it once: there is no version of this where half counts."
+  ],
+  "own_karim_done": [
+   "Lighter than I remembered. That is the thing about a shame you carry in your head — it gains weight there.",
+   "In the hand it is just brass, and a lie, and a season. Fifteen goods, weighed true, in front of the whole market. You did in a day what I ran from for years.",
+   "Leave it with me. It does not go back in the water. It goes where men can pick it up."
+  ],
+  "karim_waiting": [
+   "I am still here. Do not read kindness into it — the weight is still in the harbour, and I am not leaving it, or this, unfinished.",
+   "When it is done, I will go with a clear account. Till then, we have the weather."
+  ]
+ }
+}

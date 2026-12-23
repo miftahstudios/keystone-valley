@@ -1,0 +1,18 @@
+[
+    {
+        "out":  "bound_book",
+        "out_n":  1,
+        "in":  "cloth",
+        "in_n":  2,
+        "xp":  40,
+        "label":  "Bound book"
+    },
+    {
+        "out":  "cut_gem",
+        "out_n":  1,
+        "in":  "gem",
+        "in_n":  1,
+        "xp":  50,
+        "label":  "Cut gem"
+    }
+]

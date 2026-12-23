@@ -1,0 +1,54 @@
+{
+  "_status": "proposed",
+  "_note": "The pacing pass: a ladder of work orders in each circle's hall. Six rungs, each asking for more than the last. A rung asks for a level in any one of the circle's skills, takes the goods, and pays the coins and the XP written on it, in every skill of the circle. After the sixth the ladder starts again. Nothing about it is rolled.",
+  "halls": {
+    "smiths": [
+      {"level": 40, "items": {"iron_fittings": 20}, "coins": 1200, "xp": 1500},
+      {"level": 50, "items": {"cut_stone": 50}, "coins": 1250, "xp": 4000},
+      {"level": 60, "items": {"steel_bar": 25}, "coins": 3750, "xp": 10000},
+      {"level": 70, "items": {"iron_fittings": 90}, "coins": 5400, "xp": 24000},
+      {"level": 80, "items": {"folded_hinge": 25}, "coins": 7250, "xp": 60000},
+      {"level": 90, "items": {"folded_hinge": 50}, "coins": 14500, "xp": 150000}
+    ],
+    "timber": [
+      {"level": 40, "items": {"beam": 15}, "coins": 750, "xp": 1500},
+      {"level": 50, "items": {"frame": 50}, "coins": 1750, "xp": 4000},
+      {"level": 60, "items": {"old_oak_beam": 12}, "coins": 850, "xp": 10000},
+      {"level": 70, "items": {"lattice_panel": 18}, "coins": 2350, "xp": 24000},
+      {"level": 80, "items": {"beam": 80}, "coins": 4000, "xp": 60000},
+      {"level": 90, "items": {"lattice_panel": 45}, "coins": 5850, "xp": 150000}
+    ],
+    "shore": [
+      {"level": 40, "items": {"raw_deep_fish": 50}, "coins": 1100, "xp": 1500},
+      {"level": 50, "items": {"cooked_deep_fish": 80}, "coins": 2250, "xp": 4000},
+      {"level": 60, "items": {"smoked_fish": 30}, "coins": 1950, "xp": 10000},
+      {"level": 70, "items": {"raw_deep_fish": 180}, "coins": 3950, "xp": 24000},
+      {"level": 80, "items": {"smoked_fish": 75}, "coins": 4900, "xp": 60000},
+      {"level": 90, "items": {"smoked_fish": 130}, "coins": 8450, "xp": 150000}
+    ],
+    "field": [
+      {"level": 40, "items": {"honey": 10}, "coins": 200, "xp": 1500},
+      {"level": 50, "items": {"olives": 60}, "coins": 700, "xp": 4000},
+      {"level": 60, "items": {"herb_bundle": 15}, "coins": 1400, "xp": 10000},
+      {"level": 70, "items": {"raw_meat": 30}, "coins": 750, "xp": 24000},
+      {"level": 80, "items": {"honey": 35}, "coins": 700, "xp": 60000},
+      {"level": 90, "items": {"herb_bundle": 50}, "coins": 4750, "xp": 150000}
+    ],
+    "letters": [
+      {"level": 40, "items": {"sketch_map": 25}, "coins": 700, "xp": 1500},
+      {"level": 50, "items": {"bound_book": 50}, "coins": 2500, "xp": 4000},
+      {"level": 60, "items": {"route_map": 12}, "coins": 1250, "xp": 10000},
+      {"level": 70, "items": {"copied_almanac": 25}, "coins": 2750, "xp": 24000},
+      {"level": 80, "items": {"valley_chart": 9}, "coins": 2600, "xp": 60000},
+      {"level": 90, "items": {"pressed_atlas": 25}, "coins": 6250, "xp": 150000}
+    ],
+    "market": [
+      {"level": 40, "items": {"clay_pot": 60}, "coins": 900, "xp": 1500},
+      {"level": 50, "items": {"cloth": 110}, "coins": 2200, "xp": 4000},
+      {"level": 60, "items": {"cut_gem": 20}, "coins": 3400, "xp": 10000},
+      {"level": 70, "items": {"trade_bale": 20}, "coins": 4700, "xp": 24000},
+      {"level": 80, "items": {"cut_gem": 50}, "coins": 8500, "xp": 60000},
+      {"level": 90, "items": {"trade_bale": 60}, "coins": 14100, "xp": 150000}
+    ]
+  }
+}

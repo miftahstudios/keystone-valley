@@ -1,0 +1,279 @@
+{
+  "_note": "Owner-approved 10 Dec 2026 (Docs/COMBAT-PROPOSALS.md B1, B2). Armour: one recipe per tier x piece; inputs = units x per_unit, XP = xp_per_input x inputs. Stations draw on the pack, then the bank. The station menus that use these come with Stage 2 (the anvil, craft table and great furnace are built but not yet usable).",
+  "armour_units": {
+    "body": 3,
+    "legs": 2,
+    "shield": 2,
+    "head": 1,
+    "hands": 1,
+    "feet": 1
+  },
+  "armour": {
+    "padded": {
+      "in": "cloth",
+      "per_unit": 1,
+      "xp_per_input": 20,
+      "station": "craft_table",
+      "skill": "Crafting",
+      "level": 1
+    },
+    "leather": {
+      "in": "pelt",
+      "per_unit": 1,
+      "xp_per_input": 30,
+      "station": "craft_table",
+      "skill": "Crafting",
+      "level": 5
+    },
+    "copper": {
+      "in": "copper_bar",
+      "per_unit": 1,
+      "xp_per_input": 30,
+      "station": "anvil",
+      "skill": "Smithing",
+      "level": 1
+    },
+    "iron": {
+      "in": "iron_bar",
+      "per_unit": 1,
+      "xp_per_input": 45,
+      "station": "anvil",
+      "skill": "Smithing",
+      "level": 20
+    },
+    "steel": {
+      "in": "steel_bar",
+      "per_unit": 1,
+      "xp_per_input": 65,
+      "station": "anvil",
+      "skill": "Smithing",
+      "level": 40
+    },
+    "folded": {
+      "in": "steel_bar",
+      "per_unit": 2,
+      "xp_per_input": 65,
+      "station": "anvil",
+      "skill": "Smithing",
+      "level": 55
+    }
+  },
+  "recipes": [
+    {
+      "out": "wooden_staff",
+      "out_n": 1,
+      "in": [
+        [
+          "logs",
+          2
+        ]
+      ],
+      "station": "craft_table",
+      "skill": "Carpentry",
+      "level": 1,
+      "xp": 25
+    },
+    {
+      "out": "shod_staff",
+      "out_n": 1,
+      "in": [
+        [
+          "wooden_staff",
+          1
+        ],
+        [
+          "copper_bar",
+          1
+        ]
+      ],
+      "station": "anvil",
+      "skill": "Smithing",
+      "level": 5,
+      "xp": 30
+    },
+    {
+      "out": "copper_cudgel",
+      "out_n": 1,
+      "in": [
+        [
+          "copper_bar",
+          2
+        ]
+      ],
+      "station": "anvil",
+      "skill": "Smithing",
+      "level": 1,
+      "xp": 60
+    },
+    {
+      "out": "iron_cudgel",
+      "out_n": 1,
+      "in": [
+        [
+          "iron_bar",
+          2
+        ]
+      ],
+      "station": "anvil",
+      "skill": "Smithing",
+      "level": 20,
+      "xp": 90
+    },
+    {
+      "out": "steel_cudgel",
+      "out_n": 1,
+      "in": [
+        [
+          "steel_bar",
+          2
+        ]
+      ],
+      "station": "anvil",
+      "skill": "Smithing",
+      "level": 40,
+      "xp": 130
+    },
+    {
+      "out": "folded_staff",
+      "out_n": 1,
+      "in": [
+        [
+          "wooden_staff",
+          1
+        ],
+        [
+          "steel_bar",
+          4
+        ]
+      ],
+      "station": "anvil",
+      "skill": "Smithing",
+      "level": 55,
+      "xp": 260
+    },
+    {
+      "out": "silver_ring",
+      "out_n": 1,
+      "in": [
+        [
+          "silver_bar",
+          1
+        ]
+      ],
+      "station": "craft_table",
+      "skill": "Crafting",
+      "level": 20,
+      "xp": 50
+    },
+    {
+      "out": "silver_turquoise_ring",
+      "out_n": 1,
+      "in": [
+        [
+          "silver_bar",
+          1
+        ],
+        [
+          "turquoise",
+          1
+        ]
+      ],
+      "station": "craft_table",
+      "skill": "Crafting",
+      "level": 25,
+      "xp": 65
+    },
+    {
+      "out": "silver_onyx_ring",
+      "out_n": 1,
+      "in": [
+        [
+          "silver_bar",
+          1
+        ],
+        [
+          "onyx",
+          1
+        ]
+      ],
+      "station": "craft_table",
+      "skill": "Crafting",
+      "level": 25,
+      "xp": 65
+    },
+    {
+      "out": "silver_agate_ring",
+      "out_n": 1,
+      "in": [
+        [
+          "silver_bar",
+          1
+        ],
+        [
+          "agate",
+          1
+        ]
+      ],
+      "station": "craft_table",
+      "skill": "Crafting",
+      "level": 25,
+      "xp": 65
+    },
+    {
+      "out": "gold_ring",
+      "out_n": 1,
+      "in": [
+        [
+          "gold_bar",
+          1
+        ]
+      ],
+      "station": "craft_table",
+      "skill": "Crafting",
+      "level": 30,
+      "xp": 60
+    },
+    {
+      "out": "silver_necklace",
+      "out_n": 1,
+      "in": [
+        [
+          "silver_bar",
+          2
+        ]
+      ],
+      "station": "craft_table",
+      "skill": "Crafting",
+      "level": 25,
+      "xp": 80
+    },
+    {
+      "out": "gold_necklace",
+      "out_n": 1,
+      "in": [
+        [
+          "gold_bar",
+          2
+        ]
+      ],
+      "station": "craft_table",
+      "skill": "Crafting",
+      "level": 35,
+      "xp": 100
+    },
+    {
+      "out": "silver_bar",
+      "out_n": 1,
+      "in": [
+        [
+          "silver_ore",
+          2
+        ]
+      ],
+      "station": "great_furnace",
+      "skill": "Smithing",
+      "level": 35,
+      "xp": 65
+    }
+  ]
+}

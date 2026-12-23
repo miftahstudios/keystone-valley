@@ -1,0 +1,34 @@
+{
+  "_note": "Tools and what they can work (playtest pass, F). Carrying a tool counts as having it in hand; the best one carried is used; tools are never worn or wielded. speed multiplies the time between yields and is Godot's ladder, unchanged. A node kind not listed under node_tiers is tier 1. Only Woodcutting and Mining need a tool.",
+  "_status": "proposed: node_tiers; carrying counts as in hand; gold and masterwork count as tier 4; the starter tools work at the old bare-hand speed",
+  "kinds": {
+    "axe": { "skill": "Woodcutting", "name": "hatchet", "need": { "1": "a hatchet", "2": "a copper axe or better", "3": "an iron axe or better", "4": "a folded steel axe or better" } },
+    "pickaxe": { "skill": "Mining", "name": "pickaxe", "need": { "1": "a pickaxe", "2": "a copper pickaxe or better", "3": "an iron pickaxe or better", "4": "a folded steel pickaxe or better" } }
+  },
+  "where": {
+    "1": "Bilal the smith, at the workbench in Town, gives a starter one.",
+    "2": "Copper tools are forged from copper bars at the anvil.",
+    "3": "Iron tools are forged in the Mountain Pass.",
+    "4": "Folded steel tools are forged in the Mountain Pass, at Smithing 40."
+  },
+  "tools": {
+    "starter_axe": { "kind": "axe", "tier": 1, "speed": 1.0 },
+    "copper_axe": { "kind": "axe", "tier": 2, "speed": 0.75 },
+    "iron_axe": { "kind": "axe", "tier": 3, "speed": 0.6 },
+    "steel_axe": { "kind": "axe", "tier": 4, "speed": 0.5 },
+    "gold_axe": { "kind": "axe", "tier": 4, "speed": 0.45 },
+    "masterwork_axe": { "kind": "axe", "tier": 4, "speed": 0.35 },
+    "starter_pickaxe": { "kind": "pickaxe", "tier": 1, "speed": 1.0 },
+    "copper_pickaxe": { "kind": "pickaxe", "tier": 2, "speed": 0.75 },
+    "iron_pickaxe": { "kind": "pickaxe", "tier": 3, "speed": 0.6 },
+    "steel_pickaxe": { "kind": "pickaxe", "tier": 4, "speed": 0.5 },
+    "gold_pickaxe": { "kind": "pickaxe", "tier": 4, "speed": 0.45 },
+    "masterwork_pickaxe": { "kind": "pickaxe", "tier": 4, "speed": 0.35 }
+  },
+  "node_tiers": { "tree": 1, "rock": 1, "copper_rock": 1, "clay": 1, "old_oak": 2, "iron_rock": 2, "silver_rock": 3, "gem_rock": 3, "gold_rock": 4 },
+  "_note_names": "Shown names changed for items whose ids stay (owner's ruling, 12 Dec 2026: steel tools are the folded steel tier).",
+  "names": {
+    "steel_axe": { "name": "Folded steel axe", "examine": "A folded steel axe. While you carry it, trees fall faster than iron ever managed." },
+    "steel_pickaxe": { "name": "Folded steel pickaxe", "examine": "A folded steel pickaxe. While you carry it, rocks break faster than iron ever managed." }
+  }
+}

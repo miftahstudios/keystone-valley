@@ -1,0 +1,26 @@
+[
+    {
+        "out":  "nails",
+        "out_n":  5,
+        "in":  "copper_bar",
+        "in_n":  1,
+        "xp":  20,
+        "label":  "Copper nails x5"
+    },
+    {
+        "out":  "copper_axe",
+        "out_n":  1,
+        "in":  "copper_bar",
+        "in_n":  2,
+        "xp":  60,
+        "label":  "Copper axe"
+    },
+    {
+        "out":  "copper_pickaxe",
+        "out_n":  1,
+        "in":  "copper_bar",
+        "in_n":  2,
+        "xp":  60,
+        "label":  "Copper pickaxe"
+    }
+]

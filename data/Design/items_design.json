@@ -1,0 +1,204 @@
+{
+  "_note": "Owner ruling 10 Dec 2026 (overrides the Godot build, where every item stacked without limit): stackable items stack to max_stack per inventory slot; past that a new stack starts in the next free slot. Non-stackable items take one slot each. Every equipment item (equipment.json) is non-stackable too. The bank stacks without limit.",
+  "_note_drinks": "Shown as Drink rather than Eat (side-panel addendum, 11 Dec 2026).",
+  "drinks": ["herb_tea", "milk"],
+  "max_stack": 999,
+  "_note_kept": "Cannot be dropped, sold or otherwise lost; banking them is fine (playtest pass, F: no save may lose its tools or keys).",
+  "kept": ["masjid_key", "house_key", "starter_axe", "starter_pickaxe"],
+  "non_stackable": [
+    "masjid_key",
+    "house_key",
+    "starter_axe",
+    "starter_pickaxe",
+    "restorer_cloak",
+    "copper_axe",
+    "copper_pickaxe",
+    "iron_axe",
+    "iron_pickaxe",
+    "steel_axe",
+    "steel_pickaxe",
+    "gold_axe",
+    "gold_pickaxe",
+    "masterwork_axe",
+    "masterwork_pickaxe",
+    "wood_bed",
+    "wood_table",
+    "wood_stool",
+    "wood_shelves",
+    "kitchen_dresser",
+    "woven_rug"
+  ],
+  "_note_items": "New materials approved by the owner on 10 Dec 2026 (silver, turquoise, onyx, agate; the bird's nest from drop table B3). Shop values are for when shops exist (Stage 2).",
+  "items": {
+    "starter_axe": {
+      "name": "Starter hatchet",
+      "short": "Hatchet",
+      "color": [0.62, 0.45, 0.28],
+      "examine": "A plain wooden hatchet from Bilal's bench. It fells valley trees; harder timber needs better."
+    },
+    "starter_pickaxe": {
+      "name": "Starter pickaxe",
+      "short": "Pick",
+      "color": [0.62, 0.45, 0.28],
+      "examine": "A plain wooden pickaxe from Bilal's bench. Good for stone, copper and clay; harder rock needs better."
+    },
+    "house_key": {
+      "name": "House key",
+      "short": "Key",
+      "color": [0.55, 0.56, 0.60],
+      "examine": "The key to your own house, at the east end of Town."
+    },
+    "silver_ore": {
+      "name": "Silver ore",
+      "short": "Ore",
+      "color": [
+        0.78,
+        0.8,
+        0.84
+      ],
+      "examine": "Grey rock threaded with bright silver."
+    },
+    "silver_bar": {
+      "name": "Silver bar",
+      "short": "Bar",
+      "color": [
+        0.82,
+        0.84,
+        0.88
+      ],
+      "examine": "A bar of smelted silver, soft enough for a ring."
+    },
+    "turquoise": {
+      "name": "Turquoise",
+      "short": "Stone",
+      "color": [
+        0.25,
+        0.7,
+        0.68
+      ],
+      "examine": "A blue-green stone from the silver seams."
+    },
+    "onyx": {
+      "name": "Onyx",
+      "short": "Stone",
+      "color": [
+        0.1,
+        0.1,
+        0.12
+      ],
+      "examine": "A black stone that takes a deep polish."
+    },
+    "agate": {
+      "name": "Agate",
+      "short": "Stone",
+      "color": [
+        0.72,
+        0.38,
+        0.22
+      ],
+      "examine": "A banded red-brown stone."
+    },
+    "birds_nest": {
+      "name": "Bird's nest",
+      "short": "Nest",
+      "color": [
+        0.55,
+        0.42,
+        0.26
+      ],
+      "examine": "A nest fallen from the branches. Something is tucked inside.",
+      "search": [
+        [
+          "wheat",
+          3
+        ],
+        [
+          "herbs",
+          2
+        ],
+        [
+          "flax",
+          2
+        ]
+      ]
+    },
+    "beam": {
+      "name": "Beam", "short": "Beam", "color": [0.60, 0.43, 0.25], "region": "valley",
+      "examine": "Three planks pegged into one stout beam. It will carry a roof."
+    },
+    "frame": {
+      "name": "Frame", "short": "Frame", "color": [0.66, 0.49, 0.30], "region": "valley",
+      "examine": "A squared wooden frame, its corners cut to lock together."
+    },
+    "lime_plaster": {
+      "name": "Lime plaster", "short": "Lime", "color": [0.93, 0.92, 0.87], "region": "port",
+      "examine": "A tub of white lime plaster, burnt from shells on the Port's shore. Rain only makes it harder."
+    },
+    "cut_stone": {
+      "name": "Cut stone", "short": "Cut", "color": [0.78, 0.76, 0.70], "region": "pass",
+      "examine": "A block of pale stone, quarried and squared in the Mountain Pass."
+    },
+    "iron_fittings": {
+      "name": "Iron fittings", "short": "Iron", "color": [0.42, 0.42, 0.45], "region": "pass",
+      "examine": "Cramps, straps and pins of Mountain Pass iron. They hold lead to a dome and stone to stone."
+    },
+    "hardwood": {
+      "name": "Oasis hardwood", "short": "Hard", "color": [0.45, 0.26, 0.16], "region": "oasis",
+      "examine": "Dense red timber from the Oasis. It does not bend and it does not rot."
+    },
+    "old_oak_beam": {
+      "name": "Old-oak beam", "short": "Oak", "color": [0.36, 0.27, 0.18], "region": "forest",
+      "examine": "A beam hewn from an old oak of the Deep Forest, dark and heavy as iron."
+    },
+    "wood_bed": {
+      "name": "Wooden bed", "short": "Bed", "color": [0.62, 0.44, 0.26],
+      "examine": "A wide bed of beams and frames, with a stuffed mattress and a green blanket. It goes in your house."
+    },
+    "wood_table": {
+      "name": "Wooden table", "short": "Table", "color": [0.60, 0.43, 0.25],
+      "examine": "A solid table, big enough for guests. It goes in your house."
+    },
+    "wood_stool": {
+      "name": "Stool", "short": "Stool", "color": [0.64, 0.47, 0.28],
+      "examine": "A three-legged stool. It never wobbles. It goes in your house."
+    },
+    "wood_shelves": {
+      "name": "Shelves", "short": "Shelf", "color": [0.58, 0.41, 0.24],
+      "examine": "Low shelves with room for books and jars. They go in your house."
+    },
+    "kitchen_dresser": {
+      "name": "Kitchen dresser", "short": "Dresser", "color": [0.55, 0.39, 0.23],
+      "examine": "A cupboard below, a rack of plates above, and a pot of its own. It goes in your house."
+    },
+    "woven_rug": {
+      "name": "Woven rug", "short": "Rug", "color": [0.52, 0.16, 0.13],
+      "examine": "A thick rug in red and cream, in a plain pattern of diamonds. It goes in your house."
+    },
+    "road_meal": {
+      "name": "Road meal", "short": "Meal", "color": [0.78, 0.62, 0.40], "food": 60,
+      "examine": "Trout and bread wrapped in a cloth, packed in your own kitchen. It keeps for days on the road."
+    }
+  },
+  "_note_region": "region = where an item comes from, for cards (masjid_stages.json 'regions'); valley = made here. Added for the masjid's stages (playtest pass, E). Their shop values are proposed; no shop trades in them yet.",
+  "shop_values": {
+    "silver_ore": 24,
+    "silver_bar": 95,
+    "turquoise": 60,
+    "onyx": 60,
+    "agate": 60,
+    "beam": 40,
+    "frame": 28,
+    "lime_plaster": 12,
+    "cut_stone": 18,
+    "iron_fittings": 30,
+    "hardwood": 35,
+    "old_oak_beam": 70,
+    "wood_bed": 180,
+    "wood_table": 80,
+    "wood_stool": 26,
+    "wood_shelves": 95,
+    "kitchen_dresser": 120,
+    "woven_rug": 90,
+    "road_meal": 35
+  }
+}

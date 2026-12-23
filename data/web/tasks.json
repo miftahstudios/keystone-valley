@@ -1,0 +1,188 @@
+{
+  "_note": "E2, region task sets (owner's order of 22 Dec 2026), written from what each region really holds. Tasks, powers and rewards are PROPOSED [P]. A tier counts once every task in it and the tiers before it are done. The region item comes with the Easy tier and gains the next power with each tier after it. Rewards are fixed.",
+  "tier_names": ["Easy", "Medium", "Hard", "Elite"], "coins": [200, 500, 1500, 4000], "renown": [10, 20, 40, 80],
+  "items": {
+    "valley_lantern": {"name": "Valley Lantern", "short": "Lantern", "color": [0.86, 0.66, 0.28], "single": true, "kept": true, "power": "valley", "examine": "A brass lantern the valley gives to those who look after it."},
+    "port_compass": {"name": "Port Compass", "short": "Compass", "color": [0.3, 0.5, 0.58], "single": true, "kept": true, "power": "port", "examine": "A harbour pilot's compass."},
+    "pass_pin": {"name": "Pass Cloak-pin", "short": "Pin", "color": [0.6, 0.62, 0.66], "single": true, "kept": true, "power": "pass", "examine": "A steel cloak-pin from the forge town."},
+    "oasis_flask": {"name": "Oasis Flask", "short": "Flask", "color": [0.55, 0.36, 0.2], "single": true, "kept": true, "power": "oasis", "examine": "A leather flask. It keeps water cool all day."},
+    "forest_charm": {"name": "Forest Charm", "short": "Token", "color": [0.4, 0.3, 0.18], "single": true, "kept": true, "power": "forest", "examine": "A carved oak keepsake from the hunters. It is only wood, and well made."}
+  },
+  "regions": {
+    "valley": {"name": "Valley", "item": "valley_lantern", "powers": ["Walk 4% faster in the Valley.","Every tenth thing you gather in the Valley comes with a second.","Work orders teach a tenth more Construction.","Once a day, use the lantern to recover all your Resolve where you stand."], "tiers": [
+      [
+        {"text":"Cut 25 logs in the Valley.","goal":["at","valley","gather:logs",25]},
+        {"text":"Catch 10 fish in the masjid pond.","goal":["at","valley","gather:raw_fish",10]},
+        {"text":"Bake 5 loaves of bread.","goal":["tally","cook:bread",5]},
+        {"text":"Shear 5 fleeces.","goal":["at","valley","gather:wool",5]},
+        {"text":"Hand in 5 work orders at the notice board.","goal":["tally","order",5]},
+        {"text":"Read the builders' mark by the stream.","goal":["mark","mark_valley"]}
+      ],
+      [
+        {"text":"Harvest 60 wheat from Abu Khalid's fields.","goal":["at","valley","gather:wheat",60]},
+        {"text":"Throw 10 clay pots at Sakina's wheel.","goal":["at","valley","make:clay_pot",10]},
+        {"text":"Weave 10 cloth at Umm Layla's loom.","goal":["at","valley","make:cloth",10]},
+        {"text":"Survey the six valley posts.","goal":["posts",6]},
+        {"text":"Finish the three restoration projects.","goal":["projects",3]},
+        {"text":"Catch 60 fish in the masjid pond.","goal":["at","valley","gather:raw_fish",60]}
+      ],
+      [
+        {"text":"Build the kitchen in your house.","goal":["kitchen"]},
+        {"text":"Finish the third stage of the masjid.","goal":["stage",3]},
+        {"text":"Bind 10 books at Aisha's table.","goal":["at","valley","make:bound_book",10]},
+        {"text":"Hand in 50 work orders.","goal":["tally","order",50]},
+        {"text":"Make a wardrobe.","goal":["tally","make:wardrobe",1]},
+        {"text":"Bake 100 loaves of bread.","goal":["tally","cook:bread",100]}
+      ],
+      [
+        {"text":"Finish the restoration of the masjid.","goal":["stage",5]},
+        {"text":"Build all ten works inside it.","goal":["upgrades",10]},
+        {"text":"Set the Valley Capstone.","goal":["master","capstone"]},
+        {"text":"Cut 300 logs in the Valley.","goal":["at","valley","gather:logs",300]},
+        {"text":"Bind 5 valley charts.","goal":["tally","make:valley_chart",5]},
+        {"text":"Finish a round of the Market Circle's work orders.","goal":["tally","ladder:market",1]},
+        {"text":"Throw 300 clay pots at Sakina's wheel.","goal":["at","valley","make:clay_pot",300]}
+      ]
+    ]},
+    "port": {"name": "Port", "item": "port_compass", "powers": ["Walk 4% faster in the Port.","Every tenth thing you gather in the Port comes with a second.","Standing orders pay a tenth more.","The caravan carries you to the Port for nothing."], "tiers": [
+      [
+        {"text":"Sell 10 goods at the Port.","goal":["tally","sell:port",10]},
+        {"text":"Catch 10 fish in deep water.","goal":["at","port","gather:raw_deep_fish",10]},
+        {"text":"Dig 10 shells.","goal":["at","port","gather:shells",10]},
+        {"text":"Bring a caravan to the Port.","goal":["tally","deliver:port",1]},
+        {"text":"Fill a standing order.","goal":["tally","standing",1]},
+        {"text":"Cook 10 deep-water fish.","goal":["tally","cook:cooked_deep_fish",10]}
+      ],
+      [
+        {"text":"Burn 10 tubs of lime.","goal":["at","port","make:lime_plaster",10]},
+        {"text":"Sew 5 sailcloths in the sail loft.","goal":["at","port","make:sailcloth",5]},
+        {"text":"Fill 5 standing orders.","goal":["tally","standing",5]},
+        {"text":"Catch 50 deep-water fish.","goal":["at","port","gather:raw_deep_fish",50]},
+        {"text":"Read the builders' mark near the lime kiln.","goal":["mark","mark_port"]},
+        {"text":"Dig 60 shells.","goal":["at","port","gather:shells",60]}
+      ],
+      [
+        {"text":"Bring 10 caravans to the Port.","goal":["tally","deliver:port",10]},
+        {"text":"Bring in 60 fish on the net floats.","goal":["tally","node:net_float",60]},
+        {"text":"Relight the lighthouse.","goal":["master","lighthouse"]},
+        {"text":"Fill 25 standing orders.","goal":["tally","standing",25]},
+        {"text":"Fill the order for route maps.","goal":["tally","standing:maps",1]},
+        {"text":"Burn 60 tubs of lime.","goal":["at","port","make:lime_plaster",60]},
+        {"text":"Smoke 20 fish at the Shore Circle's rack.","goal":["tally","make:smoked_fish",20]}
+      ],
+      [
+        {"text":"Fill the steel order 10 times.","goal":["tally","standing:steel",10]},
+        {"text":"Bring 30 caravans to the Port.","goal":["tally","deliver:port",30]},
+        {"text":"Catch 500 deep-water fish.","goal":["at","port","gather:raw_deep_fish",500]},
+        {"text":"Sew 40 sailcloths.","goal":["at","port","make:sailcloth",40]},
+        {"text":"Finish a round of the Shore Circle's work orders.","goal":["tally","ladder:shore",1]},
+        {"text":"Fill 100 standing orders.","goal":["tally","standing",100]}
+      ]
+    ]},
+    "pass": {"name": "Mountain Pass", "item": "pass_pin", "powers": ["Walk 4% faster in the Pass.","Every tenth thing you gather in the Pass comes with a second.","Smithing in the Pass costs no Resolve.","Raiders and beasts press a tenth softer, wherever you are."], "tiers": [
+      [
+        {"text":"Mine 20 iron ore in the Pass.","goal":["at","pass","gather:iron_ore",20]},
+        {"text":"Smelt 10 iron bars.","goal":["tally","make:iron_bar",10]},
+        {"text":"Square 5 blocks of stone.","goal":["at","pass","make:cut_stone",5]},
+        {"text":"Cook 5 meals on the Pass fire.","goal":["at","pass","cook",5]},
+        {"text":"Dig 5 stone in the Pass.","goal":["at","pass","gather:stone",5]},
+        {"text":"Smelt 10 copper bars in the Pass.","goal":["at","pass","make:copper_bar",10]}
+      ],
+      [
+        {"text":"Mine 10 silver ore.","goal":["at","pass","gather:silver_ore",10]},
+        {"text":"Pick 20 olives on the terraces.","goal":["at","pass","gather:olives",20]},
+        {"text":"Forge 10 iron fittings.","goal":["tally","make:iron_fittings",10]},
+        {"text":"Forge an iron tool.","goal":["any","iron_axe","iron_pickaxe"]},
+        {"text":"Read the builders' mark on the west slope.","goal":["mark","mark_pass"]},
+        {"text":"Square 40 blocks of stone.","goal":["at","pass","make:cut_stone",40]}
+      ],
+      [
+        {"text":"Smelt 10 folded steel bars.","goal":["tally","make:steel_bar",10]},
+        {"text":"Take 20 birds in the fowler's nets.","goal":["tally","node:fowl_net",20]},
+        {"text":"Mine 10 gold ore.","goal":["at","pass","gather:gold_ore",10]},
+        {"text":"Forge a folded steel tool.","goal":["any","steel_axe","steel_pickaxe"]},
+        {"text":"Mine 5 gems from the gem rocks.","goal":["tally","node:gem_rock",5]},
+        {"text":"Mine 100 silver ore.","goal":["at","pass","gather:silver_ore",100]},
+        {"text":"Fold 10 gate hinges.","goal":["tally","make:folded_hinge",10]}
+      ],
+      [
+        {"text":"Forge a masterwork tool.","goal":["any","masterwork_axe","masterwork_pickaxe"]},
+        {"text":"Forge folded body armour.","goal":["tally","make:folded_body",1]},
+        {"text":"Smelt 100 folded steel bars.","goal":["tally","make:steel_bar",100]},
+        {"text":"Deliver Uthman's commission.","goal":["commission","mc_smithing"]},
+        {"text":"Finish a round of the Smiths' Circle's work orders.","goal":["tally","ladder:smiths",1]},
+        {"text":"Mine 200 gold ore.","goal":["at","pass","gather:gold_ore",200]}
+      ]
+    ]},
+    "oasis": {"name": "Oasis", "item": "oasis_flask", "powers": ["Walk 4% faster on the Oasis Road.","Every tenth thing you gather at the Oasis comes with a second.","Once a day, drink from the flask: 40 Resolve.","The caravan carries you to the Oasis for nothing."], "tiers": [
+      [
+        {"text":"Pick 15 dates.","goal":["at","oasis","gather:dates",15]},
+        {"text":"Gather 10 desert herbs.","goal":["tally","node:desert_herb",10]},
+        {"text":"Mend both road wells.","goal":["works","well_oasis_1","well_oasis_2"]},
+        {"text":"Sell 10 goods at Huda's stall.","goal":["tally","sell:oasis",10]},
+        {"text":"Bring a caravan to the Oasis.","goal":["tally","deliver:oasis",1]},
+        {"text":"Cut 5 hardwood.","goal":["at","oasis","gather:hardwood",5]}
+      ],
+      [
+        {"text":"Cut 20 hardwood.","goal":["at","oasis","gather:hardwood",20]},
+        {"text":"Hold five waves at the caravan cart.","goal":["wave",5]},
+        {"text":"Survey both far posts at the Oasis.","goal":["survey","survey_oasis_w","survey_oasis_e"]},
+        {"text":"Follow the desert trails for 10 catches.","goal":["tally","node:desert_trail",10]},
+        {"text":"Read the builders' mark off the road.","goal":["mark","mark_oasis"]},
+        {"text":"Pick 80 dates.","goal":["at","oasis","gather:dates",80]}
+      ],
+      [
+        {"text":"Hold ten waves at the caravan cart.","goal":["wave",10]},
+        {"text":"Gather 100 desert herbs.","goal":["tally","node:desert_herb",100]},
+        {"text":"Reline the great well.","goal":["master","great_well"]},
+        {"text":"Bring 15 caravans to the Oasis.","goal":["tally","deliver:oasis",15]},
+        {"text":"Sell 50 goods in the closed town.","goal":["tally","sell:town",50]},
+        {"text":"Cut 150 hardwood.","goal":["at","oasis","gather:hardwood",150]},
+        {"text":"Follow the desert trails for 60 catches.","goal":["tally","node:desert_trail",60]}
+      ],
+      [
+        {"text":"Hold twenty-five waves at the caravan cart.","goal":["wave",25]},
+        {"text":"Restore the caravanserai.","goal":["master","caravanserai"]},
+        {"text":"Pick 300 dates.","goal":["at","oasis","gather:dates",300]},
+        {"text":"Sell 200 goods in the closed town.","goal":["tally","sell:town",200]},
+        {"text":"Bring 40 caravans to the Oasis.","goal":["tally","deliver:oasis",40]},
+        {"text":"Gather 400 desert herbs.","goal":["tally","node:desert_herb",400]}
+      ]
+    ]},
+    "forest": {"name": "Deep Forest", "item": "forest_charm", "powers": ["Walk 4% faster in the Deep Forest.","Every tenth thing you gather in the Forest comes with a second.","Ground you have held stays yours twice as long.","Old oaks and rare herbs grow back a third sooner."], "tiers": [
+      [
+        {"text":"Gather 15 herbs in the Forest.","goal":["at","forest","gather:herbs",15]},
+        {"text":"Cut 10 logs from the old oaks.","goal":["tally","node:old_oak",10]},
+        {"text":"Hew 3 old-oak beams.","goal":["at","forest","make:old_oak_beam",3]},
+        {"text":"Hold a guarded place.","goal":["tally","held:node",1]},
+        {"text":"Sell 10 goods at the hunters' stall.","goal":["tally","sell:forest",10]},
+        {"text":"Follow the game trails for 3 catches.","goal":["tally","node:game_trail",3]}
+      ],
+      [
+        {"text":"Take 10 combs of honey.","goal":["at","forest","gather:honey",10]},
+        {"text":"Survey both far posts in the Forest.","goal":["survey","survey_forest_w","survey_forest_e"]},
+        {"text":"Gather 10 rare herbs.","goal":["tally","node:rare_herb",10]},
+        {"text":"Follow the game trails for 10 catches.","goal":["tally","node:game_trail",10]},
+        {"text":"Hold guarded ground 5 times.","goal":["tally","held:node",5]},
+        {"text":"Take 30 combs of honey.","goal":["at","forest","gather:honey",30]}
+      ],
+      [
+        {"text":"Cut 60 logs from the old oaks.","goal":["tally","node:old_oak",60]},
+        {"text":"Read the builders' mark in the west wood.","goal":["mark","mark_forest"]},
+        {"text":"Gather 60 rare herbs.","goal":["tally","node:rare_herb",60]},
+        {"text":"Hold guarded ground 20 times.","goal":["tally","held:node",20]},
+        {"text":"Deliver Tariq's commission.","goal":["commission","mc_woodcutting"]},
+        {"text":"Join 10 lattice panels.","goal":["tally","make:lattice_panel",10]},
+        {"text":"Hew 40 old-oak beams.","goal":["at","forest","make:old_oak_beam",40]}
+      ],
+      [
+        {"text":"Replant the oak circle.","goal":["master","oak_circle"]},
+        {"text":"Cut 200 logs from the old oaks.","goal":["tally","node:old_oak",200]},
+        {"text":"Take 100 combs of honey.","goal":["at","forest","gather:honey",100]},
+        {"text":"Hold guarded ground 60 times.","goal":["tally","held:node",60]},
+        {"text":"Finish a round of the Timber Circle's work orders.","goal":["tally","ladder:timber",1]},
+        {"text":"Gather 250 rare herbs.","goal":["tally","node:rare_herb",250]}
+      ]
+    ]}
+  }
+}

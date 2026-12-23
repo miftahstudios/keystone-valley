@@ -1,0 +1,72 @@
+[
+    {
+        "id":  "lighthouse",
+        "name":  "Relight the Port Lighthouse",
+        "region":  "The Port",
+        "desc":  "A new lamp of Pass iron and cut gems, hoisted to the tower top. The harbour\u0027s eye opens again.",
+        "skill":  "Construction",
+        "level":  61,
+        "items":  {
+                      "iron_bar":  8,
+                      "cut_gem":  4
+                  },
+        "coins":  1500,
+        "xp":  800
+    },
+    {
+        "id":  "great_well",
+        "name":  "Reline the Great Well",
+        "region":  "The Closed Town",
+        "desc":  "Down the shaft of the town\u0027s great well with fresh stone and iron bands, so its water runs sweet for another hundred years.",
+        "skill":  "Mining",
+        "level":  61,
+        "items":  {
+                      "stone":  20,
+                      "iron_bar":  4
+                  },
+        "coins":  1200,
+        "xp":  800
+    },
+    {
+        "id":  "caravanserai",
+        "name":  "Restore the Caravanserai",
+        "region":  "The Oasis Road",
+        "desc":  "New beams, new sailcloth shade, a courtyard fit for every caravan the road can carry. Yasir\u0027s front door, rebuilt.",
+        "skill":  "Carpentry",
+        "level":  61,
+        "items":  {
+                      "planks":  16,
+                      "sailcloth":  6
+                  },
+        "coins":  1500,
+        "xp":  800
+    },
+    {
+        "id":  "oak_circle",
+        "name":  "Replant the Oak Circle",
+        "region":  "The Deep Forest",
+        "desc":  "Young oaks in the ring of the giants, tended with the forest\u0027s own herbs, so the circle outlives us all.",
+        "skill":  "Farming",
+        "level":  61,
+        "items":  {
+                      "herbs":  12,
+                      "logs":  12
+                  },
+        "coins":  1000,
+        "xp":  800
+    },
+    {
+        "id":  "capstone",
+        "name":  "The Valley Capstone",
+        "region":  "The Valley",
+        "desc":  "The last stone of the restoration: gold and cut gems set into the masjid courtyard, and the finial raised bright. It waits until the other four stand complete.",
+        "skill":  "Construction",
+        "level":  75,
+        "items":  {
+                      "gold_bar":  4,
+                      "cut_gem":  4
+                  },
+        "coins":  3000,
+        "xp":  1500
+    }
+]

@@ -1,0 +1,136 @@
+{
+  "_note": "New and changed conversation lines (playtest pass, B and C), over the frozen Godot lines in dialogue_slice.json. Each line is [speaker, text]. A quest's offer uses <quest>_offer, _ask, _accept, _decline. Tokens: {quest} {giver} {place} the next quest, its giver and where they are; {step} the current step; {then} what to do about it; {speaker} whoever is talking. Amounts are on the quest card, never in a line.",
+  "lines": {
+    "new_keys_offer": [
+      ["Imam Yusuf", "Peace be upon you. So the traveler stays. Good. The valley can use willing hands."],
+      ["Imam Yusuf", "I have keys to hand over, and a first task that will teach you the land: who has the tools, where the trees are, where the stone is. Will you take it on?"]
+    ],
+    "new_keys_ask": [
+      ["Imam Yusuf", "It is a small errand. Fetch tools from Bilal the smith, gather a little wood and a little stone, and come back to tell me."],
+      ["Imam Yusuf", "One key is for the masjid. The other is for a house at the east end of Town that has stood empty too long. You will need somewhere to rest."]
+    ],
+    "new_keys_accept": [
+      ["Imam Yusuf", "Here. These are the masjid keys, and this one is for your own house, at the east end of Town. Go in whenever you like."],
+      ["Imam Yusuf", "Before you gather anything you need tools. Follow the road east to Town and find Bilal the smith at his workbench. Tell him I sent you."],
+      ["Imam Yusuf", "Then bring word back to me. And mind Maroosh: the cat has supervised this courtyard for years."]
+    ],
+    "new_keys_decline": [
+      ["Imam Yusuf", "Then walk a while and look around. There is no hurry. The keys and I will both be here."]
+    ],
+    "new_keys_finish": [
+      ["Imam Yusuf", "A log and a stone. You learn fast. Keep the keys; the masjid door is yours to open now, and so is your own."]
+    ],
+    "yusuf_active": [
+      ["Imam Yusuf", "You have {quest} in hand, friend. {step}"],
+      ["Imam Yusuf", "{then}"]
+    ],
+    "yusuf_next": [
+      ["Imam Yusuf", "The courtyard already looks better for having you in it, friend."],
+      ["Imam Yusuf", "You might visit {giver}, {place}. There is work waiting there: {quest}."]
+    ],
+    "yusuf_none": [
+      ["Imam Yusuf", "Nobody is waiting on you just now, friend. That is a rare thing. Enjoy it."],
+      ["Imam Yusuf", "If your hands want work, the masjid still needs its furnishings; the marked places in the hall say what each one takes. And there is always timber to fell, stone to cut and trout to catch. Every bit of practice tells."]
+    ],
+    "yusuf_board": [
+      ["Imam Yusuf", "Nobody is waiting on you just now, friend. The masjid is, though, as patient as ever."],
+      ["Imam Yusuf", "The next work is this: {quest}. The restoration board by the courtyard gate says what it takes."]
+    ],
+    "after_board": [
+      ["{speaker}", "Nobody else is waiting on you just now. But the masjid's next work can begin: {quest}. Look at the restoration board by the courtyard gate."]
+    ],
+    "after_next": [
+      ["{speaker}", "When you are ready, you might visit {giver}, {place}. There is work waiting there: {quest}."]
+    ],
+    "after_none": [
+      ["{speaker}", "Nobody else is waiting on you just now. Rest, or practise your trades. The masjid still needs its furnishings too."]
+    ],
+    "bilal_early": [
+      ["Bilal", "Peace be upon you. New to the valley? I am Bilal. I forge the tools and saw the timber here."],
+      ["Bilal", "See Imam Yusuf first, by the masjid, west along the road. He looks after newcomers, and he will send you back to me."]
+    ],
+    "bilal_tools": [
+      ["Bilal", "Yusuf sent you? Then these are yours: a starter hatchet for the trees and a starter pickaxe for the rocks. The first pair is free, because nobody should begin with empty hands."],
+      ["Bilal", "They are the first tier, plain wood, and they will work valley trees, stone, copper and clay. After them come copper, then iron, then folded steel."],
+      ["Bilal", "Each tier works harder wood and harder rock than the one before. Those you forge or buy; I only give the first pair. Keep them in your pack and they are always to hand."]
+    ],
+    "bilal_gather": [
+      ["Bilal", "Trees stand all round the masjid, and the stone is by the old cistern, south-west of it. With the tools in your pack, just click and work."],
+      ["Bilal", "When Yusuf is content, come back to me. I have a fence to mend."]
+    ],
+    "beams_nails_offer": [
+      ["Bilal", "You saw the masjid courtyard fence? Half down, and the rest leaning. It has stood since before the roads went quiet."],
+      ["Bilal", "I have the nails. What I lack is sawn planks, sound stone, and somebody to set the rails. Will you help me mend it?"]
+    ],
+    "beams_nails_ask": [
+      ["Bilal", "Fell trees for logs, then saw the logs into planks at my workbench, right here. That is carpentry: making the parts. The stone comes from the rocks by the old cistern."],
+      ["Bilal", "Bring it all to me and I will cut the rails. Then you set them in place. That is construction, and it is how everything in this valley gets mended."]
+    ],
+    "beams_nails_accept": [
+      ["Bilal", "Good. Start with the trees, then come and use the workbench. Your journal keeps the list if you forget it."]
+    ],
+    "beams_nails_decline": [
+      ["Bilal", "It has leaned for thirty years; it can lean a while longer. Come back when you have the time."]
+    ],
+    "hassan_early": [
+      ["Hassan", "Peace be upon you! I'm Hassan. I cook for half the town."],
+      ["Hassan", "Settle in first. See Imam Yusuf, give Bilal a hand with that fence, and let Salim show you how to fish at the pond. Then come and find me, and we will cook."]
+    ],
+    "full_table_offer": [
+      ["Hassan", "You are the one who mended the fence! Perfect timing. Tonight the whole town eats together, and my pot is empty."],
+      ["Hassan", "I need trout, cooked, and good bread to go with it. Will you help me fill the table?"]
+    ],
+    "full_table_ask": [
+      ["Hassan", "The trout are in the pond by the masjid, and you need no tool to fish. Khadijah lets anyone cook at her oven, down the lane."],
+      ["Hassan", "She bakes the bread as well. Ask her for it once the fish is cooked, then bring everything here to me."]
+    ],
+    "full_table_accept": [
+      ["Hassan", "Wonderful. Start at the pond, and I will get the fire ready."]
+    ],
+    "full_table_decline": [
+      ["Hassan", "No matter, friend. The pot will still be here when you have the time, and so will I."]
+    ],
+    "salim_early": [["Salim", "The trout in this pond bite for anyone with patience. You look busy, though."], ["Salim", "Help Bilal with his beams and nails first. Then come back, and I will show you how to fish."]],
+    "first_catch_offer": [["Salim", "Bilal says you have good hands. Have you ever fished?"], ["Salim", "Hassan will want trout for his table soon. Catch two here and show me, and you will know how."]],
+    "first_catch_ask": [["Salim", "Click a fishing spot, the rings on the water by the dock. You need no tool. Stand still and be patient, and the fish come to you."], ["Salim", "Two trout is enough. Show them to me, then keep them. They make a good meal once cooked."]],
+    "first_catch_accept": [["Salim", "Good. The spots are just there, by the dock."]],
+    "first_catch_decline": [["Salim", "The fish are not going anywhere. Neither am I."]],
+    "first_catch_finish": [["Salim", "Two fine trout. Now you know how. The pond is yours to fish whenever you like."], ["Salim", "Keep them. Hassan in Town needs help with his table, and he will want fresh ones. Go and see him."]],
+    "salim_active": [["Salim", "Patience, friend. {stage_text}"]],
+    "salim_after": [["Salim", "The pond trout bite best when the water is calm. Click a fishing spot and be patient. The fish come to you."], ["Salim", "Hassan in Town cooks for half the valley. He always wants trout."]],
+    "abu_khalid_early": [
+      ["Abu Khalid", "Peace be upon you. These fields fed the whole valley once: wheat, flax, herbs, all of it. The soil is still good. It only wants hands."],
+      ["Abu Khalid", "Hassan has a table to fill in Town first, I hear. Help him, then come and see me. There is wheat to be grown."]
+    ],
+    "first_harvest_offer": [
+      ["Abu Khalid", "Hassan's table was a fine thing. The bread on it came from wheat, and wheat comes from plots like these."],
+      ["Abu Khalid", "They have stood bare too long. Will you plant some and bring in the first harvest with me?"]
+    ],
+    "first_harvest_ask": [
+      ["Abu Khalid", "Click a plot to plant wheat. It ripens while you work elsewhere; come back and harvest it. Each ripe plot gives two sheaves."],
+      ["Abu Khalid", "Show me what you bring in, then keep it. Khadijah's oven turns wheat into bread."]
+    ],
+    "first_harvest_accept": [
+      ["Abu Khalid", "Good. The plots are just south of me. Plant, give it a little while, then harvest."]
+    ],
+    "first_harvest_decline": [
+      ["Abu Khalid", "The soil has waited this long. It can wait for you."]
+    ],
+    "first_harvest_finish": [
+      ["Abu Khalid", "That is a proper harvest. The plots are yours to use whenever you like. Plant, go about your work, come back and harvest."]
+    ],
+    "abu_khalid_active": [
+      ["Abu Khalid", "The wheat will not grow by talking about it, friend. {stage_text}"]
+    ],
+    "abu_khalid_after": [
+      ["Abu Khalid", "Peace be upon you. These fields fed the whole valley once: wheat, flax, herbs, all of it. The soil is still good. It only wants hands."],
+      ["Abu Khalid", "Click a plot to plant wheat. It ripens while you work elsewhere; come back and harvest."]
+    ],
+    "khadijah_more": [
+      ["Khadijah", "The bread did not last the walk? It happens. Here, take some more for Hassan's table."]
+    ]
+  },
+  "examine": {
+    "bilal": "Bilal, the town smith and carpenter. If it is made of metal, or of wood that stands straight, Bilal probably made it."
+  }
+}

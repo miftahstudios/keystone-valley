@@ -1,0 +1,374 @@
+{
+ "_note": "E7 to E9 (owner's order of 22 Dec 2026): the Store Room and the Guest Room, riding with the caravans, and the companions. Places, levels, materials, fares and milestones are PROPOSED [P]. The guests' lines are the owner's, or placeholders until she writes them (owner_lines.json). Nobody of the other gender stays the night. guest.when says when somebody who gives no quest of the main game may stay [P]. A sister's guests are sisters and a brother's are brothers. Everything is fixed: no guest, ride or animal comes by chance.",
+ "annex": {
+  "store": {
+   "name": "Store Room",
+   "level": 30,
+   "items": {
+    "planks": 30,
+    "nails": 40,
+    "lime_plaster": 6
+   },
+   "xp": 600,
+   "text": "Shelves, pegs and a stand for the things you have earned: the rewards of the Sealed Letters, cloaks, region items, and the Key."
+  },
+  "guest": {
+   "name": "Guest Room",
+   "level": 45,
+   "items": {
+    "planks": 24,
+    "nails": 30,
+    "cloth": 12,
+    "lime_plaster": 6
+   },
+   "xp": 900,
+   "text": "A bed, a table and a lamp. People you have helped will stay a night when the road is long."
+  }
+ },
+ "rooms": {
+  "store": {
+   "rect": [65.25, 10.75, 70.75, 15.25],
+   "door": "s",
+   "at": 68,
+   "w": 1.4,
+   "wall": 0.25,
+   "cloth": "blue",
+   "seed": 41,
+   "plain": 1
+  },
+  "guest": {
+   "rect": [57.25, 13.15, 62.75, 17.65],
+   "door": "s",
+   "at": 60,
+   "w": 1.4,
+   "wall": 0.25,
+   "cloth": "green",
+   "seed": 43,
+   "plain": 1
+  }
+ },
+ "guest": {
+  "every": 3,
+  "from": 1080,
+  "until": 540,
+  "at": [0, -0.9],
+  "when": {
+   "khadijah": [["quest", "full_table"]],
+   "fatimah": [["regard", "fatimah", 20]],
+   "sakina": [["regard", "sakina", 20]],
+   "zaynab": [["quest", "full_table"]],
+   "huda": [["quest", "caravan_through"]],
+   "umm_maryam": [["letters", 3]]
+  }
+ },
+ "lines": {
+  "guest_yusuf": [
+   [
+    "Imam Yusuf",
+    "[PLACEHOLDER: Imam Yusuf is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_bilal": [
+   [
+    "Bilal",
+    "[PLACEHOLDER: Bilal is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_salim": [
+   [
+    "Salim",
+    "[PLACEHOLDER: Salim is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_hassan": [
+   [
+    "Hassan",
+    "[PLACEHOLDER: Hassan is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_abu_khalid": [
+   [
+    "Abu Khalid",
+    "[PLACEHOLDER: Abu Khalid is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_abu_omar": [
+   [
+    "Abu Omar",
+    "[PLACEHOLDER: Abu Omar is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_hamza": [
+   [
+    "Hamza",
+    "[PLACEHOLDER: Hamza is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_karim": [
+   [
+    "Karim",
+    "[PLACEHOLDER: Karim is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_nura": [
+   [
+    "Nura",
+    "[PLACEHOLDER: Nura is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_omar": [
+   [
+    "Omar",
+    "[PLACEHOLDER: Omar is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_yasir": [
+   [
+    "Yasir",
+    "[PLACEHOLDER: Yasir is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_umm_layla": [
+   [
+    "Umm Layla",
+    "[PLACEHOLDER: Umm Layla is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_aisha": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_khadijah": [
+   [
+    "Khadijah",
+    "[PLACEHOLDER: Khadijah is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_fatimah": [
+   [
+    "Fatimah",
+    "[PLACEHOLDER: Fatimah is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_sakina": [
+   [
+    "Sakina",
+    "[PLACEHOLDER: Sakina is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_zaynab": [
+   [
+    "Zaynab",
+    "[PLACEHOLDER: Zaynab is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_huda": [
+   [
+    "Huda",
+    "[PLACEHOLDER: Huda is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ],
+  "guest_umm_maryam": [
+   [
+    "Umm Maryam",
+    "[PLACEHOLDER: Umm Maryam is staying the night and says one new thing. The owner has not written it yet.]"
+   ]
+  ]
+ },
+ "posts": {
+  "per_coin": 2,
+  "least": 5,
+  "metres_a_minute": 3,
+  "near": 6,
+  "list": {
+   "cart_valley": {
+    "name": "Town market"
+   },
+   "ride_fields": {
+    "name": "The Fields"
+   },
+   "cart_port": {
+    "name": "The Port",
+    "free": "port"
+   },
+   "ride_pass": {
+    "name": "The Mountain Pass"
+   },
+   "cart_oasis": {
+    "name": "The Oasis caravanserai",
+    "free": "oasis"
+   },
+   "ride_forest": {
+    "name": "The Deep Forest gate"
+   },
+   "cart_town": {
+    "name": "The town in the east"
+   }
+  }
+ },
+ "pals": {
+  "bond": [{"at": 100, "name": "it knows your step"}, {"at": 300, "name": "it trusts you"}, {"at": 600, "name": "bonded to mastery"}], "level": 90,
+  "list": {
+   "letters": {
+    "name": "Maroosh",
+    "kind": "cat",
+    "text": "The masjid's cat has decided that you read enough to be worth following."
+   },
+   "smiths": {
+    "name": "Pack donkey",
+    "kind": "donkey",
+    "text": "It has carried ore all its life, and would rather walk with you."
+   },
+   "timber": {
+    "name": "Forest hare",
+    "kind": "hare",
+    "text": "It knows the sound of your axe, and is not afraid of it."
+   },
+   "shore": {
+    "name": "Harbour otter",
+    "kind": "otter",
+    "text": "It has watched you fish for a long time, and thinks you could use advice."
+   },
+   "field": {
+    "name": "Lamb",
+    "kind": "lamb",
+    "text": "It was the smallest of the flock. It follows whoever closes the gate."
+   },
+   "market": {
+    "name": "Camel calf",
+    "kind": "camel",
+    "text": "It is learning the caravan road, and has picked you to learn it from."
+   },
+   "road": {
+    "name": "Foal",
+    "kind": "foal",
+    "text": "It was frightened of the road once. It is not frightened beside you.",
+    "skills": ["Attack", "Strength", "Defence"],
+    "circle": "The road watch"
+   }
+  }
+ },
+ "place": [
+  {
+   "zone": "town",
+   "kind": "annex",
+   "id": "annex_store",
+   "name": "Store Room, to be fitted out",
+   "pos": [69.6, 0, 16],
+   "foot": [0.25, 0.25, 1]
+  },
+  {
+   "zone": "town",
+   "kind": "annex",
+   "id": "annex_guest",
+   "name": "Guest Room, to be fitted out",
+   "pos": [61.6, 0, 18.4],
+   "foot": [0.25, 0.25, 1]
+  },
+  {
+   "zone": "town",
+   "kind": "show_rack",
+   "id": "show_rack",
+   "name": "Cloak pegs",
+   "pos": [68, 0, 11.28],
+   "foot": [2.3, 0.22, 1],
+   "room": "store"
+  },
+  {
+   "zone": "town",
+   "kind": "show_shelf",
+   "id": "show_shelf",
+   "name": "Shelves",
+   "pos": [65.88, 0, 13.1],
+   "foot": [0.28, 1.1, 1],
+   "room": "store"
+  },
+  {
+   "zone": "town",
+   "kind": "show_case",
+   "id": "show_case",
+   "name": "Region table",
+   "pos": [70.1, 0, 13.1],
+   "foot": [0.3, 1.1, 1],
+   "room": "store"
+  },
+  {
+   "zone": "town",
+   "kind": "show_key",
+   "id": "show_key",
+   "name": "The Key's stand",
+   "pos": [68, 0, 12.65],
+   "foot": [0.28, 0.28, 1],
+   "room": "store"
+  },
+  {
+   "zone": "town",
+   "kind": "guest_bed",
+   "id": "guest_bed",
+   "name": "Guest bed",
+   "pos": [58.25, 0, 14.35],
+   "foot": [0.55, 0.95, 1],
+   "room": "guest"
+  },
+  {
+   "zone": "town",
+   "kind": "guest_shelf",
+   "id": "guest_shelf",
+   "name": "Guest shelf",
+   "pos": [59.25, 0, 13.6],
+   "foot": [0.42, 0.16, 1],
+   "room": "guest"
+  },
+  {
+   "zone": "town",
+   "kind": "guest_table",
+   "id": "guest_table",
+   "name": "Guest table",
+   "pos": [61.75, 0, 13.9],
+   "foot": [0.6, 0.35, 1],
+   "room": "guest"
+  },
+  {
+   "zone": "town",
+   "kind": "guest_book",
+   "id": "guest_book",
+   "name": "Guest book",
+   "pos": [62.05, 0, 15.9],
+   "foot": [0.3, 0.3, 1],
+   "room": "guest"
+  },
+  {
+   "zone": "pass",
+   "kind": "ride_post",
+   "id": "ride_pass",
+   "name": "Caravan post",
+   "pos": [46, 0, -28],
+   "foot": [1.1, 0.6, 1]
+  },
+  {
+   "zone": "forest",
+   "kind": "ride_post",
+   "id": "ride_forest",
+   "name": "Caravan post",
+   "pos": [6, 0, -27],
+   "foot": [1.1, 0.6, 1]
+  },
+  {
+   "zone": "fields",
+   "kind": "ride_post",
+   "id": "ride_fields",
+   "name": "Caravan post",
+   "pos": [9.2, 0, 33],
+   "foot": [1.1, 0.6, 1]
+  }
+ ],
+ "examine": {
+  "annex": "Four walls and a door. It wants fitting out.",
+  "ride_post": "A cart stands here most days, going one way or another.",
+  "guest_bed": "Clean sheets, and a folded blanket.",
+  "guest_table": "A lamp, a jug, and something to eat.",
+  "guest_shelf": "A few books, for anyone who reads before they sleep."
+ }
+}

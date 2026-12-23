@@ -1,0 +1,110 @@
+{
+ "_note": "How each quest runs in the browser build. Words, coins, XP and choices are Godot's (../quests.json, godot_dialogue.json) or the owner's design files (../Design/quest_cards.json, dialogue.json). Quests flagged new carry PROPOSED numbers and placeholder lines. No quest is refused for its own skill's level; region gates keep theirs. Stage types: talk (someone, with what they need), event (something you do, counted), flag (something that becomes true), choice.",
+ "order": ["new_keys", "beams_nails", "first_catch", "full_table", "first_harvest", "garden_argument", "silted_road", "first_boat", "guilds_price", "nets_sails", "harbours_table", "blocked_pass", "forge_town", "enforcers_road", "water_road", "caravan_through", "salims_condition", "hunters_lesson", "closed_town", "guild_reckons", "feast_masjid"],
+ "quests": {
+  "new_keys": {"early": null, "active": {"bilal": "bilal_gather"}, "stages": [
+    {"type": "talk", "npc": "bilal", "lines": ["bilal_tools"], "gives": "bilal", "text": "Get your tools from Bilal the smith, at the workbench in Town.", "then": "Follow the road east to Town and talk to Bilal."},
+    {"type": "talk", "npc": "yusuf", "lines": ["new_keys_finish"], "needs": "card", "text": "Chop a tree and mine a rock: 1 log and 1 stone.", "ready": "Return to Imam Yusuf, by the masjid.", "then": "Trees stand round the courtyard; the rocks are by the old cistern, south-west."}]},
+  "beams_nails": {"active": {"bilal": "_talk_bilal#4"}, "stages": [
+    {"type": "talk", "npc": "bilal", "lines": ["_talk_bilal#2"], "needs": "card", "take": true, "text": "Gather 5 planks and 3 stone for Bilal.", "ready": "Take the planks and stone to Bilal, at his workbench in Town.", "then": "Saw logs into planks at the workbench. Stone is by the old cistern."},
+    {"id": "rails", "type": "event", "on": "work:fence", "n": 1, "target": "fence", "text": "Set the rails of the courtyard fence, by the masjid.", "then": "Click the fence and work."},
+    {"type": "talk", "npc": "bilal", "lines": ["_talk_bilal#3"], "text": "Tell Bilal the fence is mended.", "then": "He is at his workbench in Town."}]},
+  "first_catch": {"active": {"salim": "salim_active"}, "stages": [
+    {"type": "talk", "npc": "salim", "lines": ["first_catch_finish"], "needs": "card", "text": "Catch 2 trout at the pond by the masjid.", "ready": "Show Salim your catch.", "then": "Click a fishing spot by the dock. Fishing needs no tool."}]},
+  "full_table": {"active": {"hassan": "_talk_hassan#3"}, "stages": [
+    {"type": "event", "on": "gather:raw_fish", "n": 3, "label": "Caught", "target": "fish_spot", "text": "Catch 3 trout at the pond by the masjid.", "then": "Click a fishing spot by the dock."},
+    {"type": "event", "on": "cook:cooked_fish", "n": 3, "label": "Cooked", "target": "oven", "text": "Cook 3 trout at Khadijah's bakery oven in Town.", "then": "Click the oven with the trout in your pack."},
+    {"type": "talk", "npc": "khadijah", "lines": ["_talk_khadijah#0"], "gives": "khadijah", "text": "Ask Khadijah for bread for the meal.", "then": "She is beside the bakery oven in Town."},
+    {"type": "talk", "npc": "hassan", "lines": ["_talk_hassan#2"], "needs": "card", "take": true, "refill": {"npc": "khadijah", "item": "bread", "lines": "khadijah_more"}, "text": "Bring Hassan 3 cooked trout and 2 bread.", "ready": "Bring the trout and the bread to Hassan, by the market.", "then": "Khadijah has more bread if yours is gone."}]},
+  "first_harvest": {"active": {"abu_khalid": "abu_khalid_active"}, "stages": [
+    {"type": "talk", "npc": "abu_khalid", "lines": ["first_harvest_finish"], "needs": "card", "text": "Grow and harvest 2 wheat at Abu Khalid's plots.", "ready": "Show Abu Khalid your harvest.", "then": "Click a plot to plant wheat; harvest it when it is ripe."}]},
+
+  "garden_argument": {"giver": "abu_omar", "place": "at his garden, in the south-east fields", "after": ["beams_nails"], "early": "_talk_abu_omar#0", "offer": "_talk_abu_omar#1", "active": {"abu_omar": "_talk_abu_omar#3"}, "done": "_talk_abu_omar#4", "line": "Abu Omar and Umm Layla have fallen out over a shared fence. Hear both sides, then mend it.", "rewards": {"coins": 130, "qp": 1, "xp": {"Farming": 40, "Construction": 30}}, "stages": [
+    {"type": "talk", "npc": "umm_layla", "lines": ["_talk_umm_layla#0"], "text": "Hear Umm Layla's side.", "then": "She is by her house in Town, west of the market."},
+    {"id": "rebuild", "type": "event", "on": "work:garden_fence", "n": 1, "target": "garden_fence", "wants": {"planks": 3, "stone": 2}, "text": "Rebuild the shared fence in the fields. It takes 3 planks and 2 stone.", "then": "The fence stands beside Abu Omar's garden."},
+    {"type": "talk", "npc": "abu_omar", "lines": ["_talk_abu_omar#2"], "text": "Return to Abu Omar in the fields."}]},
+  "silted_road": {"giver": "hamza", "place": "at the east end of Town", "after": ["full_table"], "early": "_talk_hamza#0", "early_only": 1, "offer": "_talk_hamza#1", "active": {"hamza": "_talk_hamza#3"}, "done": "_talk_hamza#4", "line": "The river road east lies under silt and rubble. Clear it and lay it again.", "rewards": {"coins": 250, "qp": 1, "xp": {"Construction": 100, "Carpentry": 50}}, "banner": "The barrier on the Port road asks for Construction 15.", "stages": [
+    {"id": "clear", "type": "event", "on": "work:silt", "n": 5, "label": "Cleared", "target": "silt", "text": "Clear the silt piles on the east road.", "then": "They lie across the road east of your house."},
+    {"type": "talk", "npc": "hamza", "lines": ["_talk_hamza#2"], "needs": {"planks": 6, "stone": 4}, "take": true, "text": "Bring Hamza 6 planks and 4 stone.", "then": "Hamza is at the east end of Town."}]},
+  "guilds_price": {"giver": "karim", "place": "by the guild hall at the Port", "gate": "port", "after": ["silted_road"], "early": "_talk_karim#0", "offer": "_talk_karim#1", "active": {"karim": "_talk_karim#2"}, "done": "_talk_karim#3", "line": "Karim, the guild's man at the Port, has an offer for you. What you do with it will be remembered.", "rewards": {"coins": 300, "qp": 1, "xp": {"Trading": 80}}, "stages": [
+    {"type": "choice", "npc": "karim", "key": "guilds_price", "text": "Answer Karim's offer.", "prompt": "Karim waits, smiling. What do you do with his offer?", "options": [
+      {"value": "quiet", "label": "Take the quiet price", "lines": ["_on_karim_choice#0"]}, {"value": "refuse", "label": "Refuse — honest weights only", "lines": ["_on_karim_choice#2"]}, {"value": "open", "label": "Challenge the guild openly", "lines": ["_on_karim_choice#1"]}]},
+    {"type": "talk", "npc": "omar", "lines": ["_talk_to#3"], "text": "Carry word to Omar at his stall in the Valley market."},
+    {"type": "event", "on": "sell:port", "n": 10, "by": "qty", "label": "Sold", "target": "fadi", "text": "Sell 10 goods at the Port market, to Fadi."},
+    {"type": "talk", "npc": "karim", "lines": ["_talk_karim#line_0", {"by": "guilds_price", "quiet": "_talk_karim#line_1", "open": "_talk_karim#line_2", "refuse": "_talk_karim#line_3"}, "_talk_karim#line_4"], "text": "Return to Karim by the guild hall at the Port."}]},
+  "nets_sails": {"giver": "nura", "place": "at the sail loft in the Port", "gate": "port", "after": ["guilds_price"], "early": "_talk_nura#0", "offer": "_talk_nura#1", "active": {"nura": "_talk_nura#3"}, "done": "_talk_nura#4", "line": "Nura is setting up as the Port's sail-weaver. Weave the first sailcloth with her, and fish for the crews.", "rewards": {"coins": 260, "qp": 1, "xp": {"Weaving": 70, "Fishing": 50}}, "stages": [
+    {"type": "event", "on": "make:sailcloth", "n": 3, "label": "Woven", "target": "sail_loft", "text": "Weave 3 sailcloth at the sail loft by the Port.", "then": "Each takes 2 cloth. The loom in Town makes cloth from flax."},
+    {"type": "event", "on": "gather:raw_deep_fish", "n": 5, "label": "Caught", "target": "deep_fish", "text": "Catch 5 mackerel at the deep-water spots off the docks."},
+    {"type": "talk", "npc": "nura", "lines": ["_talk_nura#2"], "needs": {"sailcloth": 3, "raw_deep_fish": 5}, "take": true, "text": "Bring Nura 3 sailcloth and 5 raw mackerel."}]},
+  "blocked_pass": {"giver": "hamza", "place": "at the east end of Town", "after": ["nets_sails"], "offer": "_talk_hamza_p3#0", "active": {"hamza": "_talk_hamza_p3#2"}, "line": "The mountain came down across the north road. Open it again.", "rewards": {"coins": 280, "qp": 1, "xp": {"Mining": 80, "Construction": 40}}, "stages": [
+    {"type": "flag", "flag": "gate:pass", "target": "pass_gate", "text": "Clear the rockfall across the north road, past the market. The rock itself asks Mining 20 and Smithing 12."},
+    {"type": "talk", "npc": "hamza", "lines": ["_talk_hamza_p3#1"], "text": "Return to Hamza in Town."}]},
+  "forge_town": {"giver": "hamza", "place": "at the east end of Town", "after": ["blocked_pass"], "offer": "_talk_hamza_p3#3", "active": {"hamza": "_talk_hamza_p3#4", "uthman": "_talk_uthman#3"}, "line": "Light Master Uthman's forge again, and give the forge town its fire back.", "rewards": {"coins": 350, "qp": 1, "xp": {"Smithing": 100, "Mining": 50}}, "set": {"forge_lit": true}, "stages": [
+    {"type": "talk", "npc": "uthman", "lines": ["_talk_uthman#1"], "text": "Speak with Master Uthman at the forge town in the Mountain Pass."},
+    {"type": "event", "on": "gather:iron_ore", "n": 5, "label": "Mined", "target": "iron_rock", "text": "Mine 5 iron ore from the dark rocks of the Pass.", "then": "Iron asks for a copper pickaxe or better: 2 copper bars at the anvil in Town."},
+    {"type": "event", "on": "make:iron_bar", "n": 3, "label": "Smelted", "target": "great_furnace", "text": "Smelt 3 iron bars at the great furnace.", "then": "Each takes 2 iron ore."},
+    {"type": "talk", "npc": "uthman", "lines": ["_talk_uthman#2"], "needs": {"iron_bar": 3}, "take": true, "text": "Bring Master Uthman 3 iron bars."}]},
+  "enforcers_road": {"giver": "omar", "place": "at his stall in the market", "after": ["forge_town"], "offer": "_talk_omar_p4#0", "active": {"omar": "_talk_omar_p4#1"}, "line": "Take one caravan to the Port, past the guild's enforcers.", "rewards": {"coins": 400, "qp": 1, "xp": {"Trading": 100}}, "stages": [
+    {"id": "road", "type": "event", "on": "ambush:port", "n": 1, "target": "cart_valley", "text": "Load the market cart by Omar's stall with trade goods and run the caravan to the Port.", "then": "The guild's enforcers are on that road. Hold, yield or flee: any of them will do."},
+    {"type": "event", "on": "deliver:port", "n": 1, "target": "cart_port", "active": {"omar": "_talk_omar_p4#2"}, "text": "The enforcers have had their say. Deliver the caravan at the Port cart, by the harbour."},
+    {"type": "choice", "npc": "karim", "key": "enforcers_road", "lines": ["_talk_karim_p4#0"], "active": {"omar": "_talk_omar_p4#3"}, "text": "Speak with Karim by the guild hall at the Port.", "prompt": "Karim waits. The valley will remember what you say about him.", "options": [
+      {"value": "vouch", "label": "Vouch for him — he hesitated", "lines": ["_on_karim_q10_choice#0"]}, {"value": "nothing", "label": "Say nothing either way", "lines": ["_on_karim_q10_choice#1"]}, {"value": "warn", "label": "Warn him: the guild discards its tools", "lines": ["_on_karim_q10_choice#2"]}]}]},
+  "water_road": {"giver": "abu_khalid", "place": "at his fields, south of the masjid", "after": ["forge_town", "first_harvest"], "offer": "_talk_abu_khalid#1", "active": {"abu_khalid": "_talk_abu_khalid#3"}, "line": "The Oasis Road's wells silted up and the green strip beside them died. Bring both back.", "rewards": {"coins": 300, "qp": 1, "xp": {"Farming": 80, "Herbalism": 40}}, "stages": [
+    {"type": "flag", "flag": "gate:oasis", "target": "oasis_gate", "text": "Open the Oasis Road gate, south of the Port. The gate itself asks Farming 25 and Herbalism 15."},
+    {"id": "wells", "type": "event", "on": "work:road_well", "n": 2, "label": "Mended", "target": "road_well", "wants": {"stone": 8, "planks": 2}, "active": {"abu_khalid": "_talk_abu_khalid#4"}, "text": "Mend the two dry road wells along the Oasis Road.", "then": "Stone for the first; stone and planks for the second: 8 stone and 2 planks in all."},
+    {"type": "talk", "npc": "abu_khalid", "lines": ["_talk_abu_khalid#5"], "text": "Return to Abu Khalid in the fields."}]},
+  "caravan_through": {"giver": "yasir", "place": "at the caravanserai on the Oasis Road", "after": ["water_road", "enforcers_road"], "offer": "_talk_yasir#1", "active": {"yasir": "_talk_yasir#3"}, "line": "Ten goods from the Valley market to the caravanserai, through raider country, whatever the road sends.", "rewards": {"coins": 500, "qp": 1, "xp": {"Trading": 150}}, "stages": [
+    {"id": "run", "type": "event", "on": "deliver:oasis", "n": 1, "min": 10, "target": "cart_valley", "text": "Load at least 10 trade goods at the Valley market cart and run them to the caravanserai."},
+    {"id": "defend", "type": "event", "on": "wave", "n": 3, "best": true, "label": "Waves held in one run", "target": "caravan_post", "text": "The raiders want the caravan back. Hold three waves at the caravan-defence cart.", "then": "It stands north of the caravanserai cart, by Yasir."},
+    {"type": "choice", "npc": "karim", "key": "caravan_through", "lines": ["_talk_karim_p4#1"], "active": {"yasir": "_talk_yasir#4"}, "text": "Word has come from the Port. Speak with Karim by the guild hall.", "prompt": "Karim's ask hangs in the Port air.", "options": [
+      {"value": "help", "label": "Help him settle it honestly", "lines": ["_on_karim_q12_choice#0"]}, {"value": "out", "label": "Stay out of guild business", "lines": ["_on_karim_q12_choice#1"]}, {"value": "cut", "label": "Cut him loose", "lines": ["_on_karim_q12_choice#2"]}]}]},
+  "salims_condition": {"giver": "salim", "place": "at the pond by the masjid", "after": ["water_road"], "offer": "_talk_salim#1", "offer_if": {"flag": "zabiha", "lines": "_talk_salim#0"}, "active": {"salim": "_talk_salim#2"}, "done": "_talk_salim#5", "line": "Take the shaykh's lesson first, then open the forest gate.", "rewards": {"coins": 300, "qp": 1, "xp": {"Hunting": 80, "Scholarship": 40}}, "stages": [
+    {"type": "flag", "flag": "zabiha", "target": "abdullah", "text": "Take the shaykh's zabiha lesson from Shaykh Abdullah by the masjid."},
+    {"type": "talk", "npc": "salim", "lines": ["_talk_salim#3"], "text": "Return to Salim at the pond — lesson learned."},
+    {"type": "flag", "flag": "seen:forest", "target": "forest_gate", "active": {"salim": "_talk_salim#4"}, "text": "Open the Deep Forest gate, north of the masjid ground, and step into the forest. The gate asks Woodcutting 20."}]},
+  "closed_town": {"giver": "yasir", "place": "at the caravanserai on the Oasis Road", "after": ["caravan_through"], "offer": "_talk_yasir#2", "active": {"yasir": "_talk_yasir#5"}, "done": "_talk_yasir#6", "line": "There is no battle for that town. There is a well to mend, and then restitution.", "rewards": {"coins": 450, "qp": 1, "xp": {"Construction": 80, "Trading": 60}}, "set": {"town_open": true}, "stages": [
+    {"id": "well", "type": "event", "on": "work:great_well", "n": 1, "target": "great_well", "wants": {"stone": 8, "planks": 4}, "text": "Mend the closed town's great well, east of the caravanserai. It takes 8 stone, 4 planks and 150 coins."},
+    {"type": "talk", "npc": "yasir", "lines": ["_talk_yasir#0"], "text": "The well is mended. Return to Yasir at the caravanserai and tell him the town has water."}]},
+  "guild_reckons": {"giver": "omar", "place": "at his stall in the market", "after": ["closed_town"], "offer": "_talk_omar_p5#0", "active": {"omar": "_talk_omar_p5#1"}, "line": "The guild is calling in its accounts, and Karim must choose.", "rewards": {"coins": 600, "qp": 1, "xp": {"Trading": 200}}, "set": {"karim": "ending"}, "stages": [
+    {"type": "talk", "npc": "karim", "lines": ["_talk_karim_p5#line_0", "_talk_karim_p5#line_1", {"by": "ending", "redeemed": ["_talk_karim_p5#line_2", "_talk_karim_p5#line_3"], "truce": ["_talk_karim_p5#line_4", "_talk_karim_p5#line_5"], "bitter": ["_talk_karim_p5#line_6", "_talk_karim_p5#line_7"]}, "_talk_karim_p5#line_8"], "text": "Go to Karim by the guild hall at the Port — his reckoning, and his choice."}]},
+  "feast_masjid": {"giver": "yusuf", "place": "by the masjid", "after": ["guild_reckons"], "offer": "_talk_yusuf_p5#0", "active": {"yusuf": "_talk_yusuf_p5#1"}, "line": "Every road runs again. Bring the feast, and eat it with everyone you carried there.", "rewards": {"coins": 750, "qp": 1}, "set": {"story": true}, "feast": true, "stages": [
+    {"type": "talk", "npc": "yusuf", "lines": ["_talk_yusuf_p5#2"], "needs": {"cooked_meat": 3, "cooked_deep_fish": 3, "bread": 4, "dates": 3}, "take": true, "text": "Bring the feast to Imam Yusuf: 3 cooked meat, 3 cooked mackerel, 4 bread and 3 dates."}]},
+
+  "first_boat": {"new": true, "sq": "sq_carpentry", "giver": "salim", "place": "at the pond by the masjid", "after": ["silted_road"], "rewards": {"coins": 200, "qp": 1, "xp": {"Carpentry": 80}}, "stages": [
+    {"id": "build", "type": "event", "on": "work:boat_frame", "n": 3, "label": "Built", "target": "boat_frame", "wants": {"beam": 2, "frame": 2, "planks": 4}, "text": "Build the boat on the Port's beach: a keel of 2 beams, ribs of 2 frames, a planking of 4 planks.", "then": "The frame lies on the sand between the docks."},
+    {"type": "talk", "npc": "salim", "lines": ["first_boat_finish"], "text": "Tell Salim the boat is built."}]},
+  "harbours_table": {"new": true, "sq": "sq_fishing", "giver": "salim", "place": "at the pond by the masjid", "after": ["nets_sails"], "rewards": {"coins": 220, "qp": 1, "xp": {"Fishing": 80}}, "stages": [
+    {"type": "talk", "npc": "salim", "lines": ["harbours_table_finish"], "needs": {"raw_deep_fish": 6}, "take": true, "text": "Bring Salim 6 raw mackerel from beyond the harbour wall.", "then": "They run off the ends of the Port docks."}]},
+  "hunters_lesson": {"new": true, "sq": "sq_hunting", "giver": "salim", "place": "at the pond by the masjid", "after": ["salims_condition"], "rewards": {"coins": 220, "qp": 1, "xp": {"Hunting": 80}}, "stages": [
+    {"type": "event", "on": "gather:raw_meat", "n": 1, "label": "Taken", "target": "game_trail", "text": "Take game from a trail in the Deep Forest."},
+    {"type": "event", "on": "cook:cooked_meat", "n": 1, "label": "Cooked", "target": "oven", "text": "Cook the meat."},
+    {"type": "talk", "npc": "hassan", "lines": ["hunters_lesson_finish"], "needs": {"cooked_meat": 1}, "take": true, "text": "Bring the forest's first game to Hassan's table, by the market."}]}
+ },
+ "lines": {
+  "first_boat_offer": [["Salim", "[PLACEHOLDER — Salim offers The First Boat.]"]], "first_boat_active": [["Salim", "[PLACEHOLDER — Salim, while the boat is building.] {stage_text}"]], "first_boat_finish": [["Salim", "[PLACEHOLDER — Salim sees the finished boat.]"]],
+  "harbours_table_offer": [["Salim", "[PLACEHOLDER — Salim offers The Harbour's Table.]"]], "harbours_table_active": [["Salim", "[PLACEHOLDER — Salim, waiting for mackerel.] {stage_text}"]], "harbours_table_finish": [["Salim", "[PLACEHOLDER — Salim takes the mackerel for the feast.]"]],
+  "hunters_lesson_offer": [["Salim", "[PLACEHOLDER — Salim offers The Hunter's Lesson.]"]], "hunters_lesson_active": [["Salim", "[PLACEHOLDER — Salim, while the hunt is on.] {stage_text}"]], "hunters_lesson_finish": [["Hassan", "[PLACEHOLDER — Hassan receives the forest's first game.]"]]
+ },
+ "npcs": {
+  "yusuf": [{"lines": "_talk_yusuf#3"}],
+  "bilal": [{"if": "not:new_keys", "lines": "bilal_early"}, {"if": "done:beams_nails", "lines": "_talk_bilal#5"}, {"lines": "bilal_gather"}],
+  "khadijah": [{"lines": "_talk_khadijah#1"}],
+  "hassan": [{"if": "done:full_table", "lines": "_talk_hassan#4"}, {"lines": "hassan_early"}],
+  "salim": [{"if": "done:salims_condition", "lines": "_talk_salim#5"}, {"if": "done:first_catch", "lines": "salim_after"}, {"lines": "salim_early"}],
+  "abu_khalid": [{"if": "done:first_harvest", "lines": "abu_khalid_after"}, {"lines": "abu_khalid_early"}],
+  "abu_omar": [{"if": "done:garden_argument", "lines": "_talk_abu_omar#4"}, {"lines": "_talk_abu_omar#0"}],
+  "umm_layla": [{"lines": "_talk_umm_layla#1"}],
+  "hamza": [{"if": "done:silted_road", "lines": "_talk_hamza#4"}, {"lines": "_talk_hamza#0", "only": 1}],
+  "karim": [{"if": "karim:redeemed", "lines": "_talk_karim_p5#0"}, {"if": "karim:truce", "lines": "_talk_karim_p5#1"}, {"if": "done:guilds_price", "lines": "_talk_karim#3"}, {"lines": "_talk_karim#0"}],
+  "factor": [{"lines": "_talk_factor#0"}],
+  "nura": [{"if": "done:nets_sails", "lines": "_talk_nura#4"}, {"lines": "_talk_nura#0"}],
+  "uthman": [{"if": "done:forge_town", "lines": "_talk_uthman#4"}, {"lines": "_talk_uthman#0"}],
+  "omar": [{"if": "gate:port", "lines": "_talk_to#4"}, {"lines": "_talk_to#4"}],
+  "fadi": [{"lines": "_talk_to#2"}], "huda": [{"lines": "_talk_to#0"}],
+  "crew_1": [{"lines": "_talk_to#1"}], "crew_2": [{"lines": "_talk_to#1"}],
+  "fatimah": [{"lines": "_talk_to#5"}], "zaynab": [{"lines": "_talk_to#6"}], "aisha": [{"lines": "_talk_to#7"}], "sakina": [{"lines": "_talk_to#8"}], "tariq": [{"lines": "_talk_to#9"}],
+  "yasir": [{"if": "done:closed_town", "lines": "_talk_yasir#6"}, {"lines": "_talk_yasir#7"}],
+  "marwan": [{"if": "town_open", "lines": "_talk_marwan#0"}, {"lines": "_talk_marwan#1"}],
+  "umm_maryam": [{"if": "has:bound_book", "lines": "_talk_umm_maryam#0"}, {"lines": "_talk_umm_maryam#1"}]
+ }
+}

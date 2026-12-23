@@ -1,0 +1,12 @@
+{
+  "_status": "proposed",
+  "_note": "The pacing pass's numbers for the masjid, laid over Design/masjid_stages.json and Design/masjid_upgrades.json, which stay as they came. The five levels are the owner's (22 Dec 2026). The kinds of material are hers too; only the amounts grow, stage by stage, with the minaret and the cistern the heaviest. Two additions wait at each level, so that there is always a next one. What an older save has built stays built.",
+  "stages": {
+    "fence": { "level": 1, "items": { "logs": 12, "planks": 20 } },
+    "roof": { "level": 20, "items": { "beam": 14, "lime_plaster": 20 } },
+    "domes": { "level": 40, "items": { "frame": 20, "cut_stone": 40, "iron_fittings": 32 } },
+    "minaret": { "level": 60, "items": { "hardwood": 90, "old_oak_beam": 30 } },
+    "cistern": { "level": 75, "items": { "frame": 40, "cut_stone": 120, "lime_plaster": 60 } }
+  },
+  "upgrades": { "shoe_racks": 1, "rugs": 1, "mihrab": 20, "women_section": 20, "minbar": 40, "lanterns": 40, "carpet_rows": 60, "hanging_lamps": 60, "wudu_men": 75, "wudu_women": 75 }
+}

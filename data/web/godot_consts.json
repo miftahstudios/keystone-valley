@@ -1,0 +1,268 @@
+{
+ "_source": "Extracted by tools/extract-godot.mjs from main.gd (SHA-1 e689ad65a64a0abafe6618d18b26fa529484a10f). Do not edit.",
+ "shops": {
+  "oasis": {
+   "sell": {
+    "logs": 5,
+    "stone": 4,
+    "planks": 13,
+    "wheat": 9,
+    "herbs": 13,
+    "flax": 6,
+    "raw_fish": 14,
+    "cooked_fish": 30,
+    "raw_deep_fish": 22,
+    "cooked_deep_fish": 48,
+    "copper_ore": 9,
+    "copper_bar": 30,
+    "iron_ore": 14,
+    "iron_bar": 46,
+    "clay": 4,
+    "clay_pot": 16,
+    "cloth": 30,
+    "sailcloth": 34,
+    "bound_book": 48,
+    "nails": 3,
+    "gem": 58,
+    "cut_gem": 125,
+    "copper_axe": 80,
+    "copper_pickaxe": 80,
+    "iron_axe": 145,
+    "iron_pickaxe": 145,
+    "gold_ore": 40,
+    "gold_bar": 165,
+    "steel_bar": 112,
+    "steel_axe": 265,
+    "steel_pickaxe": 265,
+    "gold_axe": 430,
+    "gold_pickaxe": 430,
+    "masterwork_axe": 925,
+    "masterwork_pickaxe": 925,
+    "bread": 7,
+    "herb_tea": 24,
+    "dates": 6,
+    "raw_meat": 13,
+    "cooked_meat": 30,
+    "pelt": 38,
+    "wool": 11,
+    "milk": 9
+   },
+   "buy": {
+    "dates": 8,
+    "bread": 13,
+    "cooked_fish": 34,
+    "herb_tea": 30,
+    "milk": 12,
+    "cooked_meat": 36
+   }
+  },
+  "town": {
+   "sell": {
+    "logs": 5,
+    "stone": 4,
+    "planks": 12,
+    "wheat": 8,
+    "herbs": 11,
+    "flax": 6,
+    "raw_fish": 11,
+    "cooked_fish": 26,
+    "raw_deep_fish": 16,
+    "cooked_deep_fish": 38,
+    "clay_pot": 15,
+    "cloth": 24,
+    "bound_book": 45,
+    "nails": 3,
+    "bread": 8,
+    "herb_tea": 22,
+    "dates": 9,
+    "raw_meat": 12,
+    "cooked_meat": 32,
+    "pelt": 32,
+    "wool": 9,
+    "milk": 10,
+    "copper_bar": 30,
+    "iron_bar": 46,
+    "cut_gem": 118
+   },
+   "buy": {
+    "dates": 9,
+    "bread": 12,
+    "herb_tea": 28,
+    "milk": 11
+   }
+  },
+  "forest": {
+   "sell": {
+    "logs": 6,
+    "herbs": 12,
+    "raw_meat": 13,
+    "cooked_meat": 28,
+    "pelt": 42,
+    "wool": 9,
+    "raw_fish": 8,
+    "wheat": 8,
+    "flax": 6,
+    "clay_pot": 14
+   },
+   "buy": {
+    "bread": 12,
+    "herb_tea": 30,
+    "cooked_fish": 26,
+    "milk": 12
+   }
+  }
+ },
+ "guards": {
+  "old_oak_1": {
+   "animal": "boar",
+   "count": 1
+  },
+  "old_oak_2": {
+   "animal": "wolf",
+   "count": 1
+  },
+  "rare_herb_1": {
+   "animal": "wolf",
+   "count": 2
+  }
+ },
+ "ambush_zones": {
+  "port_road": {
+   "rect": [
+    56,
+    -2,
+    20,
+    12
+   ],
+   "kind": "enforcer"
+  },
+  "oasis_road": {
+   "rect": [
+    83,
+    26,
+    15,
+    26
+   ],
+   "kind": "raider"
+  }
+ },
+ "hub_shop": {
+  "valley": "omar",
+  "port": "port",
+  "oasis": "oasis",
+  "town": "town"
+ },
+ "hub_name": {
+  "valley": "the Valley market",
+  "port": "the Port",
+  "oasis": "the caravanserai",
+  "town": "the closed town"
+ },
+ "gate_road": {
+  "port": "the Port road",
+  "pass": "the Mountain Pass road",
+  "oasis": "the Oasis Road",
+  "forest": "the Deep Forest path"
+ },
+ "survey_posts": {
+  "survey_masjid": [
+   20,
+   0,
+   -18
+  ],
+  "survey_town": [
+   66,
+   0,
+   -16
+  ],
+  "survey_fields": [
+   6,
+   0,
+   62
+  ],
+  "survey_port": [
+   100,
+   0,
+   18
+  ],
+  "survey_pass_w": [
+   28,
+   0,
+   -34
+  ],
+  "survey_pass_e": [
+   68,
+   0,
+   -58
+  ]
+ },
+ "survey_xp": 60,
+ "feast_goods": {
+  "cooked_meat": 3,
+  "cooked_deep_fish": 3,
+  "bread": 4,
+  "dates": 3
+ },
+ "feast_spots": {
+  "hassan": [
+   -3.4,
+   0,
+   0.5
+  ],
+  "khadijah": [
+   -1.8,
+   0,
+   1.8
+  ],
+  "bilal": [
+   4.6,
+   0,
+   0.2
+  ],
+  "hamza": [
+   3.2,
+   0,
+   2
+  ],
+  "omar": [
+   6,
+   0,
+   -1.6
+  ],
+  "abu_khalid": [
+   -5.2,
+   0,
+   -1.2
+  ],
+  "salim": [
+   -4.4,
+   0,
+   2.6
+  ],
+  "fatimah": [
+   -0.6,
+   0,
+   3.4
+  ],
+  "umm_layla": [
+   1.6,
+   0,
+   3.6
+  ],
+  "tariq": [
+   5.6,
+   0,
+   2.8
+  ],
+  "idris": [
+   0.8,
+   0,
+   -2.6
+  ],
+  "zaynab": [
+   -2.8,
+   0,
+   -2.8
+  ]
+ }
+}

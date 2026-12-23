@@ -1,0 +1,39 @@
+{
+ "_note": "New design numbers for the browser build. Everything here is PROPOSED [P] by the builder where the design data has no answer: how the five regional building materials are made, the work spots, and the caravan-defence quest step. Numbers that are Godot's say so.",
+ "items": {
+  "shells": {"name": "Shells", "short": "Shells", "color": [0.93, 0.87, 0.78], "examine": "Broken shells from the Port's shore. Burnt in the kiln, they make lime."},
+  "oak_timber": {"name": "Old-oak timber", "short": "Oak log", "color": [0.32, 0.24, 0.16], "examine": "The heart of a felled old oak, too big to saw at a bench. It is hewn on the forest trestle."}
+ },
+ "shop_values": {"shells": 2, "oak_timber": 20},
+ "nodes": {
+  "shell_bed": {"skill": "Mining", "item": "shells", "xp": 15, "charges": 4, "respawn": 12, "verb": "Dig", "_note": "[P] numbers copied from clay"},
+  "hardwood_tree": {"skill": "Woodcutting", "item": "hardwood", "xp": 50, "charges": 3, "respawn": 24, "verb": "Chop", "_note": "[P] between a tree (25) and an old oak (60)"}
+ },
+ "node_tiers": {"shell_bed": 1, "hardwood_tree": 2},
+ "felled": {"old_oak": "oak_timber"},
+ "stations": {
+  "lime_kiln": {"in": "shells", "in_n": 2, "out": "lime_plaster", "skill": "Crafting", "xp": 20, "interval": 1.0, "verb": "Burn", "menu": "Burn shells for lime", "need": "A tub of lime takes 2 shells. Dig them from the beds along the shore."},
+  "stonecutter": {"in": "stone", "in_n": 2, "out": "cut_stone", "skill": "Mining", "xp": 20, "interval": 1.0, "verb": "Square", "menu": "Square stone", "need": "A cut block takes 2 stone."},
+  "hewing_trestle": {"in": "oak_timber", "in_n": 1, "out": "old_oak_beam", "skill": "Carpentry", "xp": 60, "interval": 1.6, "verb": "Hew", "menu": "Hew old-oak beams", "need": "Hewing takes old-oak timber. Fell an old oak to the ground and its heart is yours."}
+ },
+ "recipes": [
+  {"out": "iron_fittings", "out_n": 2, "in": [["iron_bar", 1]], "station": "pass_forge", "skill": "Smithing", "level": 1, "xp": 45}
+ ],
+ "works": {
+  "fence": {"quest": "beams_nails", "stage": "rails", "verb": "Mend", "xp": {"Construction": 25}, "say": "The rails go in straight. The courtyard fence stands again.", "idle": "EXAMINE_FENCE_BROKEN", "done": "EXAMINE_FENCE_FIXED"},
+  "garden_fence": {"quest": "garden_argument", "stage": "rebuild", "verb": "Rebuild", "items": {"planks": 3, "stone": 2}, "xp": {"Construction": 15}, "say": "The shared fence stands straight again. Tell Abu Omar!", "idle": "The shared garden fence is down in the mud. It has lain there since the winter storms.", "done": "The shared garden fence — rebuilt by your own hands."},
+  "silt": {"quest": "silted_road", "stage": "clear", "verb": "Clear", "xp": {"Construction": 30}, "say": "Silt cleared.", "idle": "Silt and rubble washed across the road. Heavy work — Hamza by the road's edge knows the job."},
+  "well_oasis_1": {"quest": "water_road", "stage": "wells", "verb": "Mend", "items": {"stone": 4}, "xp": {"Construction": 40}, "say": "The well holds water again.", "idle": "A dry road well, silted to the rim.", "done": "The road well runs clear."},
+  "well_oasis_2": {"quest": "water_road", "stage": "wells", "verb": "Mend", "items": {"stone": 4, "planks": 2}, "xp": {"Construction": 40}, "say": "The well holds water again.", "idle": "A dry road well, silted to the rim.", "done": "The road well runs clear."},
+  "great_well": {"quest": "closed_town", "stage": "well", "verb": "Mend", "items": {"stone": 8, "planks": 4}, "coins": 150, "xp": {"Construction": 60}, "say": "Water rises in the great well. Tell Yasir.", "idle": "The great well is dry, and the town behind it is shut.", "done": "The great well is full."},
+  "boat_frame": {"quest": "first_boat", "stage": "build", "verb": "Build", "parts": [
+    {"items": {"beam": 2}, "xp": {"Carpentry": 60}, "say": "The keel is laid."},
+    {"items": {"frame": 2}, "xp": {"Carpentry": 60}, "say": "The ribs stand. She has a shape now."},
+    {"items": {"planks": 4}, "xp": {"Carpentry": 60}, "say": "The planking is on. The little boat is finished!"}],
+    "idle": "A boat frame waiting for a carpenter. Salim, by the masjid pond, knows whose it is.", "done": "The little boat is finished and sound — caulked, masted, and waiting on a fair tide."}
+ },
+ "caravan_defence": {"quest_waves": 3, "_note": "[P] quest 12 asks for three held waves in one run after the delivery; afterwards the runs are open to repeat."},
+ "study": {"resolve": 0.5, "xp": 20, "interval": 1.2, "_note": "Godot"},
+ "animals": {"sheep": {"item": "wool", "xp": 30, "wait": 60, "verb": "Shear"}, "goat": {"item": "milk", "xp": 25, "wait": 45, "verb": "Milk"}, "_note": "Godot"},
+ "cook": [["raw_fish", "cooked_fish", 35, "Fishing"], ["raw_deep_fish", "cooked_deep_fish", 45], ["wheat", "bread", 30], ["raw_meat", "cooked_meat", 50]]
+}

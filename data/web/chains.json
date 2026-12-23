@@ -1,0 +1,124 @@
+{
+  "_status": "proposed",
+  "_note": "The middle of each personal miniquest: a complication, and the work it makes. It goes in just before the last step, so the owner's lines at both ends keep their meaning and a save in the middle of one carries on. The amounts are proposed: each chain is timed at about 45 to 60 minutes (node tests/side.mjs). The complications' lines are the owner's to write.",
+  "chains": {
+    "own_sakina": [
+      {"type": "talk", "npc": "sakina", "text": "Show Sakina the twelve pots.", "lines": ["own_sakina_twist"], "needs": {"clay_pot": 12}},
+      {"type": "event", "on": "gather:clay", "n": 310, "label": "Clay", "target": "clay", "text": "Dig 310 clay, all from one digging."},
+      {"type": "event", "on": "make:clay_pot", "n": 205, "label": "Pots", "target": "wheel", "text": "Throw 205 pots, to have twelve that match.", "wants": {"clay": 2}},
+      {"type": "event", "on": "gather:logs", "n": 205, "label": "Logs", "target": "tree", "text": "Cut 205 logs, for one long firing."}
+    ],
+    "own_umm_layla": [
+      {"type": "talk", "npc": "khadijah", "text": "Ask Khadijah for the measure of the long table.", "lines": ["own_umm_layla_twist"]},
+      {"type": "event", "on": "gather:flax", "n": 365, "label": "Flax", "target": "flax", "text": "Gather 365 flax."},
+      {"type": "event", "on": "make:cloth", "n": 200, "label": "Cloth", "target": "loom", "text": "Weave 200 more lengths, for the hem and the drop.", "wants": {"flax": 2}},
+      {"type": "event", "on": "gather:wool", "n": 80, "label": "Wool", "target": "sheep", "text": "Shear 80 wool, for the fringe."}
+    ],
+    "own_fatimah": [
+      {"type": "talk", "npc": "yusuf", "text": "Ask Imam Yusuf who will need the shelf this winter.", "lines": ["own_fatimah_twist"]},
+      {"type": "event", "on": "gather:herbs", "n": 400, "label": "Herbs", "target": "herb", "text": "Gather 400 more herbs."},
+      {"type": "event", "on": "make:herb_tea", "n": 200, "label": "Teas", "target": "kettle", "text": "Brew 200 herb teas for the houses he named.", "wants": {"herbs": 2}},
+      {"type": "event", "on": "gather:honey", "n": 50, "label": "Honey", "target": "beehive", "text": "Take 50 combs of honey from the hives."}
+    ],
+    "own_khadijah": [
+      {"type": "talk", "npc": "bilal", "text": "Show the box to Bilal, at the workshop. Its hinge has rusted through.", "lines": ["own_khadijah_twist"]},
+      {"type": "event", "on": "gather:honey", "n": 35, "label": "Honey", "target": "beehive", "text": "Take 35 combs from the hives, for the wax."},
+      {"type": "event", "on": "make:iron_fittings", "n": 55, "label": "Fittings", "target": "pass_forge", "text": "Forge 55 iron fittings, for the hinge and the bands.", "wants": {"iron_bar": 1}},
+      {"type": "event", "on": "gather:hardwood", "n": 275, "label": "Hardwood", "target": "hardwood_tree", "text": "Cut 275 hardwood, to find a piece with the same grain."},
+      {"type": "event", "on": "gather:olives", "n": 140, "label": "Olives", "target": "olive_tree", "text": "Gather 140 olives, for oil to feed the wood."}
+    ],
+    "own_aisha": [
+      {"type": "talk", "npc": "umm_maryam", "text": "Show the leaves to Umm Maryam, at the library. They are damp.", "lines": ["own_aisha_twist"]},
+      {"type": "event", "on": "study", "n": 1385, "label": "Studied", "target": "study_desk", "text": "Study the chronicle at the study desk, to learn the hand (1385 turns of the page)."},
+      {"type": "event", "on": "make:cloth", "n": 105, "label": "Cloth", "target": "loom", "text": "Weave 105 lengths of cloth, to dry the leaves between.", "wants": {"flax": 2}},
+      {"type": "event", "on": "make:bound_book", "n": 65, "label": "Books", "target": "craft_table", "text": "Bind 65 books, to press the leaves flat.", "wants": {"cloth": 2}},
+      {"type": "event", "on": "make:copied_ledger", "n": 55, "label": "Copies", "target": "copy_desk", "text": "Copy 55 ledgers of the pages on either side.", "wants": {"bound_book": 1}}
+    ],
+    "own_nura": [
+      {"type": "talk", "npc": "uthman", "text": "Show the plane to Master Uthman, in the Pass. The iron has rusted away.", "lines": ["own_nura_twist"]},
+      {"type": "event", "on": "make:steel_bar", "n": 65, "label": "Steel bars", "target": "great_furnace", "text": "Smelt 65 steel bars, to have one without a flaw.", "wants": {"iron_bar": 2}},
+      {"type": "event", "on": "make:planks", "n": 235, "label": "Planks", "target": "workbench", "text": "Saw 235 planks, to try the new edge on.", "wants": {"logs": 1}},
+      {"type": "event", "on": "make:sailcloth", "n": 65, "label": "Sailcloth", "target": "sail_loft", "text": "Weave 65 lengths of sailcloth, to keep the salt off it.", "wants": {"cloth": 2}}
+    ],
+    "own_bilal": [
+      {"type": "talk", "npc": "hamza", "text": "Ask Hamza how wide the next roof will be.", "lines": ["own_bilal_twist"]},
+      {"type": "event", "on": "make:beam", "n": 105, "label": "Beams", "target": "workbench", "text": "Make 105 more beams.", "wants": {"planks": 3}},
+      {"type": "event", "on": "make:frame", "n": 95, "label": "Frames", "target": "workbench", "text": "Make 95 frames to stand them on.", "wants": {"planks": 2}},
+      {"type": "event", "on": "make:nails", "n": 120, "label": "Nails", "target": "anvil", "text": "Make 120 nails.", "wants": {"copper_bar": 1}}
+    ],
+    "own_omar": [
+      {"type": "talk", "npc": "fadi", "text": "Ask Fadi for the Port’s own measure, to set beside Omar’s.", "lines": ["own_omar_twist"]},
+      {"type": "event", "on": "sell:port", "n": 220, "label": "Goods sold", "target": "fadi", "text": "Sell 220 goods at the Port market, against both measures."},
+      {"type": "event", "on": "gather:wheat", "n": 245, "label": "Wheat", "target": "plot", "text": "Harvest 245 wheat, for a fair trial."},
+      {"type": "event", "on": "make:clay_pot", "n": 80, "label": "Jars", "target": "wheel", "text": "Throw 80 jars, all of one size.", "wants": {"clay": 2}}
+    ],
+    "own_hamza": [
+      {"type": "talk", "npc": "uthman", "text": "Tell Master Uthman that the old forge smokes.", "lines": ["own_hamza_twist"]},
+      {"type": "event", "on": "make:cut_stone", "n": 175, "label": "Cut stone", "target": "stonecutter", "text": "Square 175 blocks for the forge’s throat.", "wants": {"stone": 2}},
+      {"type": "event", "on": "make:iron_bar", "n": 140, "label": "Iron bars", "target": "great_furnace", "text": "Smelt 140 iron bars, to prove the draught.", "wants": {"iron_ore": 2}},
+      {"type": "event", "on": "make:iron_fittings", "n": 95, "label": "Fittings", "target": "pass_forge", "text": "Forge 95 iron fittings for its door.", "wants": {"iron_bar": 1}}
+    ],
+    "own_abu_khalid": [
+      {"type": "talk", "npc": "abu_omar", "text": "Ask Abu Omar why the far row dries out first.", "lines": ["own_abu_khalid_twist"]},
+      {"type": "event", "on": "gather:clay", "n": 240, "label": "Clay", "target": "clay", "text": "Dig 240 clay, to line the channel."},
+      {"type": "event", "on": "gather:stone", "n": 240, "label": "Stone", "target": "rock", "text": "Gather 240 stone, to hold its banks."},
+      {"type": "event", "on": "gather:wheat", "n": 160, "label": "Wheat", "target": "plot", "text": "Harvest 160 more wheat, now the row is watered."}
+    ],
+    "own_salim": [
+      {"type": "talk", "npc": "fadi", "text": "Ask Fadi what the other boats are landing.", "lines": ["own_salim_twist"]},
+      {"type": "event", "on": "deliver:port", "n": 6, "label": "Caravans", "target": "cart_valley", "text": "Bring 6 caravans to the Port, and look at the water each time.", "min": 1},
+      {"type": "event", "on": "gather:raw_deep_fish", "n": 435, "label": "Deep-water fish", "target": "deep_fish", "text": "Catch 435 more fish in deep water, morning and evening."},
+      {"type": "event", "on": "cook:cooked_deep_fish", "n": 150, "label": "Cooked", "target": "oven", "text": "Cook 150 of the catch, to judge it by taste."},
+      {"type": "event", "on": "make:sailcloth", "n": 85, "label": "Sailcloth", "target": "sail_loft", "text": "Weave 85 lengths of sailcloth, for a boat that is out twice a day.", "wants": {"cloth": 2}}
+    ],
+    "own_yasir": [
+      {"type": "talk", "npc": "uthman", "text": "Take the bell to Master Uthman, in the Pass. It has come home with a crack.", "lines": ["own_yasir_twist"]},
+      {"type": "event", "on": "make:copper_bar", "n": 255, "label": "Copper bars", "target": "furnace", "text": "Smelt 255 copper bars for the mend.", "wants": {"copper_ore": 1}},
+      {"type": "event", "on": "deliver:oasis", "n": 5, "label": "Caravans", "target": "cart_valley", "text": "Bring 5 more caravans to the Oasis, to be sure that the mend holds.", "min": 1},
+      {"type": "event", "on": "gather:dates", "n": 255, "label": "Dates", "target": "palm", "text": "Gather 255 dates for the drivers."}
+    ],
+    "own_tariq": [
+      {"type": "talk", "npc": "bilal", "text": "Ask Bilal about a handle for an old axe.", "lines": ["own_tariq_twist"]},
+      {"type": "event", "on": "gather:hardwood", "n": 305, "label": "Hardwood", "target": "hardwood_tree", "text": "Cut 305 hardwood."},
+      {"type": "event", "on": "make:planks", "n": 190, "label": "Shafts", "target": "workbench", "text": "Split 190 planks, to find the one that runs straight.", "wants": {"logs": 1}},
+      {"type": "event", "on": "gather:raw_meat", "n": 60, "label": "Game", "target": "game_trail", "text": "Take 60 game for the camp, so that Tariq has time to work on it."}
+    ],
+    "own_marwan": [
+      {"type": "talk", "npc": "yasir", "text": "Ask Yasir what became of the old shutters.", "lines": ["own_marwan_twist"]},
+      {"type": "event", "on": "make:cut_stone", "n": 115, "label": "Cut stone", "target": "stonecutter", "text": "Square 115 blocks for the sill and the step.", "wants": {"stone": 2}},
+      {"type": "event", "on": "make:frame", "n": 140, "label": "Frames", "target": "workbench", "text": "Make 140 frames, for the shutters and the shelves.", "wants": {"planks": 2}},
+      {"type": "event", "on": "make:nails", "n": 140, "label": "Nails", "target": "anvil", "text": "Make 140 nails.", "wants": {"copper_bar": 1}}
+    ],
+    "own_yusuf": [
+      {"type": "talk", "npc": "umm_maryam", "text": "Ask Umm Maryam how a lending shelf is kept.", "lines": ["own_yusuf_twist"]},
+      {"type": "event", "on": "study", "n": 125, "label": "Studied", "target": "study_desk", "text": "Read at the study desk, to choose what is worth lending (125 turns of the page)."},
+      {"type": "event", "on": "make:bound_book", "n": 100, "label": "Books", "target": "craft_table", "text": "Bind 100 more books, to stand behind the six.", "wants": {"cloth": 2}},
+      {"type": "event", "on": "make:copied_ledger", "n": 75, "label": "Ledgers", "target": "copy_desk", "text": "Copy 75 ledgers, to write down who has what.", "wants": {"bound_book": 1}},
+      {"type": "event", "on": "make:planks", "n": 315, "label": "Planks", "target": "workbench", "text": "Saw 315 planks, for a second shelf.", "wants": {"logs": 1}}
+    ],
+    "own_karim": [
+      {"type": "talk", "npc": "omar", "text": "Ask Omar to weigh it on his own scale, in Town.", "lines": ["own_karim_twist"]},
+      {"type": "event", "on": "make:copper_bar", "n": 190, "label": "Copper bars", "target": "furnace", "text": "Smelt 190 copper bars, for a set of true weights.", "wants": {"copper_ore": 1}},
+      {"type": "event", "on": "sell:port", "n": 245, "label": "Goods sold", "target": "fadi", "text": "Sell 245 goods at the Port market, against the true weights."},
+      {"type": "event", "on": "make:iron_fittings", "n": 55, "label": "Fittings", "target": "pass_forge", "text": "Forge 55 iron fittings, for scales to hang them from.", "wants": {"iron_bar": 1}}
+    ]
+  },
+  "lines": {
+    "own_sakina_twist": [["Sakina", "[PLACEHOLDER: Sakina sees at once that the clay came from two banks, and the colours will not match. The owner has not written it yet.]"]],
+    "own_umm_layla_twist": [["Khadijah", "[PLACEHOLDER: Khadijah remembers the length of the table, and it is longer than Umm Layla thinks. The owner has not written it yet.]"]],
+    "own_fatimah_twist": [["Imam Yusuf", "[PLACEHOLDER: Imam Yusuf names more houses than Fatimah has counted. The owner has not written it yet.]"]],
+    "own_khadijah_twist": [["Bilal", "[PLACEHOLDER: Bilal looks at the hinge, and says what it will take to save the box. The owner has not written it yet.]"]],
+    "own_aisha_twist": [["Umm Maryam", "[PLACEHOLDER: Umm Maryam says how damp pages are saved, and how much dry cloth and board it takes. The owner has not written it yet.]"]],
+    "own_nura_twist": [["Master Uthman", "[PLACEHOLDER: Master Uthman says that the plane needs a new iron, and the best steel for it. The owner has not written it yet.]"]],
+    "own_bilal_twist": [["Hamza", "[PLACEHOLDER: Hamza gives a span wider than four beams can carry. The owner has not written it yet.]"]],
+    "own_omar_twist": [["Fadi", "[PLACEHOLDER: Fadi finds that the two measures do not quite agree. The owner has not written it yet.]"]],
+    "own_hamza_twist": [["Master Uthman", "[PLACEHOLDER: Master Uthman knows what is wrong with the old forge: its throat has fallen in. The owner has not written it yet.]"]],
+    "own_abu_khalid_twist": [["Abu Omar", "[PLACEHOLDER: Abu Omar shows where the water has been leaking away, on his side of the fence. The owner has not written it yet.]"]],
+    "own_salim_twist": [["Fadi", "[PLACEHOLDER: Fadi reads out the harbour’s count, and it does not settle the question. The owner has not written it yet.]"]],
+    "own_yasir_twist": [["Master Uthman", "[PLACEHOLDER: Master Uthman rings it once, hears the crack, and says what the mend will take. The owner has not written it yet.]"]],
+    "own_tariq_twist": [["Bilal", "[PLACEHOLDER: Bilal says what wood the first handle was, and how rarely a piece runs straight. The owner has not written it yet.]"]],
+    "own_marwan_twist": [["Yasir", "[PLACEHOLDER: Yasir remembers who took the shutters, and that they are long since firewood. The owner has not written it yet.]"]],
+    "own_yusuf_twist": [["Umm Maryam", "[PLACEHOLDER: Umm Maryam says that six books are gone in a day, and how many a shelf needs behind them. The owner has not written it yet.]"]],
+    "own_karim_twist": [["Omar", "[PLACEHOLDER: Omar weighs it, and says plainly how light it is. The owner has not written it yet.]"]]
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "WALK_SPEED":  3.6,
+    "INTERACT_RANGE":  2.6,
+    "GROW_TIME":  45,
+    "TEA_TIME":  240,
+    "TEA_MAX":  125,
+    "SURGE_DAYS":  3,
+    "EXAMINE_FENCE_BROKEN":  "The masjid courtyard fence — half down and leaning. It has stood here for decades.",
+    "EXAMINE_FENCE_FIXED":  "The courtyard fence, mended by your own hands and standing straight again."
+}

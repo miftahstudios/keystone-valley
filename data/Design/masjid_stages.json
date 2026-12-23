@@ -1,0 +1,52 @@
+{
+  "_status": "proposed",
+  "_note": "The staged restoration of the masjid (playtest pass, E, owner's brief of 12 Dec 2026). The five stages, their levels, regions and kinds of material are the owner's. Proposed, for her approval: the amounts, the XP, the words, and that stage 1 waits for Beams and Nails (its fence must not be straight while the quest's stretch is still down). Stages are done strictly in order; the items come out of the pack when the stage is completed, and not before. 'gates' are region gates (gates.json, ../gate_reqs.json). Where an item comes from is its 'region' in items_design.json.",
+  "regions": {
+    "port":   { "place": "the Port",          "gate": "The Port road open" },
+    "pass":   { "place": "the Mountain Pass", "gate": "The Mountain Pass road open" },
+    "oasis":  { "place": "the Oasis",         "gate": "The Oasis Road open" },
+    "forest": { "place": "the Deep Forest",   "gate": "The Deep Forest open" }
+  },
+  "stages": [
+    {
+      "id": "fence", "name": "Courtyard fence and gate",
+      "line": "The fallen stretch is mended, but the rest of the fence still leans and the gateway has never had a gate.",
+      "done": "The courtyard fence stands straight, and a gate hangs open in it.",
+      "level": 1, "quest": "beams_nails", "gates": [],
+      "items": { "logs": 8, "planks": 12 }, "xp": 150,
+      "opens": ["A bench in the courtyard to rest on", "Places in the hall for the mihrab, the minbar and the sisters' section"]
+    },
+    {
+      "id": "roof", "name": "Prayer-hall roof",
+      "line": "Boards and sailcloth keep the worst of the rain out. It needs new beams, and lime plaster that will not wash away.",
+      "done": "The roof is whole: new beams, and clean white lime over them.",
+      "level": 15, "gates": ["port"],
+      "items": { "beam": 6, "lime_plaster": 10 }, "xp": 400,
+      "opens": ["Places in the hall for the carpet and the hanging lamps, now that nothing drips on them"]
+    },
+    {
+      "id": "domes", "name": "Domes re-leaded",
+      "line": "Half the lead is gone and the rest is streaked. The stone under it crumbles where the water gets in.",
+      "done": "Every dome is sound and leaded again, the study room's with them.",
+      "level": 30, "gates": ["pass"],
+      "items": { "frame": 6, "cut_stone": 12, "iron_fittings": 8 }, "xp": 700,
+      "opens": ["The study room, west of the masjid, and the book table in it"]
+    },
+    {
+      "id": "minaret", "name": "Minaret scaffold and crown",
+      "line": "The east minaret is a stump. It wants timber that will carry a crown: Oasis hardwood for the scaffold, old oak for the beams.",
+      "done": "The minaret stands to its full height, with a stair and a look-out beside it.",
+      "level": 45, "gates": ["oasis", "forest"],
+      "items": { "hardwood": 10, "old_oak_beam": 6 }, "xp": 1000,
+      "opens": ["The look-out by the minaret: a place to rest with the whole valley below"]
+    },
+    {
+      "id": "cistern", "name": "Cistern and ablution court",
+      "line": "The courtyard's cistern is cracked and dry, and the ground round it is bare earth.",
+      "done": "Water stands in the cistern again, in a paved court.",
+      "level": 60, "gates": [],
+      "items": { "frame": 4, "cut_stone": 16, "lime_plaster": 8 }, "xp": 1500,
+      "opens": ["Places for the brothers' and the sisters' washrooms"]
+    }
+  ]
+}

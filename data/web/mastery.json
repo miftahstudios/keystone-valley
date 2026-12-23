@@ -1,0 +1,583 @@
+{
+ "_note": "E5 (owner's order of 22 Dec 2026): Mastery Cloaks, the Valley's Cloak, the Keeper's Cloak, the Completionist Key and three miniquests. Perks, places and rewards are PROPOSED [P]. Miniquests give no Quest Points, so that the total stays the one the quest cards set. What their givers say is marked as a placeholder: the owner writes the lines. Each miniquest is Recovery: lost property found and given back.",
+ "cloaks": {
+  "Woodcutting": {
+   "item": "cloak_woodcutting",
+   "perk": "You chop a tenth faster."
+  },
+  "Carpentry": {
+   "item": "cloak_carpentry",
+   "perk": "You work wood a seventh faster."
+  },
+  "Mining": {
+   "item": "cloak_mining",
+   "perk": "You mine a tenth faster."
+  },
+  "Smithing": {
+   "item": "cloak_smithing",
+   "perk": "You forge and smelt a seventh faster."
+  },
+  "Fishing": {
+   "item": "cloak_fishing",
+   "perk": "You fish a tenth faster."
+  },
+  "Cooking": {
+   "item": "cloak_cooking",
+   "perk": "Food restores a tenth more."
+  },
+  "Farming": {
+   "item": "cloak_farming",
+   "perk": "Your wheat grows a quarter sooner."
+  },
+  "Animal Care": {
+   "item": "cloak_animal_care",
+   "perk": "Animals are ready again a quarter sooner."
+  },
+  "Herbalism": {
+   "item": "cloak_herbalism",
+   "perk": "Picking herbs costs no Resolve."
+  },
+  "Crafting": {
+   "item": "cloak_crafting",
+   "perk": "You craft a seventh faster."
+  },
+  "Weaving": {
+   "item": "cloak_weaving",
+   "perk": "You weave a seventh faster."
+  },
+  "Construction": {
+   "item": "cloak_construction",
+   "perk": "Work orders teach a twentieth more."
+  },
+  "Hunting": {
+   "item": "cloak_hunting",
+   "perk": "Trails and nets are fresh again a quarter sooner."
+  },
+  "Trading": {
+   "item": "cloak_trading",
+   "perk": "Caravan deliveries pay a twentieth more."
+  },
+  "Cartography": {
+   "item": "cloak_cartography",
+   "perk": "You walk 3% faster everywhere."
+  },
+  "Scholarship": {
+   "item": "cloak_scholarship",
+   "perk": "Studying costs no Resolve."
+  },
+  "Attack": {
+   "item": "cloak_attack",
+   "perk": "3 more accuracy."
+  },
+  "Strength": {
+   "item": "cloak_strength",
+   "perk": "1 more strength."
+  },
+  "Defence": {
+   "item": "cloak_defence",
+   "perk": "A press is softened by 3% more."
+  }
+ },
+ "items": {
+  "cloak_woodcutting": {
+   "name": "Mastery Cloak of Woodcutting",
+   "short": "Cloak",
+   "color": [0.22, 0.4, 0.2],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Woodcutting. While you wear it: you chop a tenth faster."
+  },
+  "cloak_carpentry": {
+   "name": "Mastery Cloak of Carpentry",
+   "short": "Cloak",
+   "color": [0.62, 0.44, 0.24],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Carpentry. While you wear it: you work wood a seventh faster."
+  },
+  "cloak_mining": {
+   "name": "Mastery Cloak of Mining",
+   "short": "Cloak",
+   "color": [0.46, 0.44, 0.44],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Mining. While you wear it: you mine a tenth faster."
+  },
+  "cloak_smithing": {
+   "name": "Mastery Cloak of Smithing",
+   "short": "Cloak",
+   "color": [0.5, 0.2, 0.14],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Smithing. While you wear it: you forge and smelt a seventh faster."
+  },
+  "cloak_fishing": {
+   "name": "Mastery Cloak of Fishing",
+   "short": "Cloak",
+   "color": [0.2, 0.44, 0.6],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Fishing. While you wear it: you fish a tenth faster."
+  },
+  "cloak_cooking": {
+   "name": "Mastery Cloak of Cooking",
+   "short": "Cloak",
+   "color": [0.74, 0.4, 0.18],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Cooking. While you wear it: food restores a tenth more."
+  },
+  "cloak_farming": {
+   "name": "Mastery Cloak of Farming",
+   "short": "Cloak",
+   "color": [0.62, 0.56, 0.2],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Farming. While you wear it: your wheat grows a quarter sooner."
+  },
+  "cloak_animal_care": {
+   "name": "Mastery Cloak of Animal Care",
+   "short": "Cloak",
+   "color": [0.7, 0.58, 0.44],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Animal Care. While you wear it: animals are ready again a quarter sooner."
+  },
+  "cloak_herbalism": {
+   "name": "Mastery Cloak of Herbalism",
+   "short": "Cloak",
+   "color": [0.3, 0.52, 0.34],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Herbalism. While you wear it: picking herbs costs no Resolve."
+  },
+  "cloak_crafting": {
+   "name": "Mastery Cloak of Crafting",
+   "short": "Cloak",
+   "color": [0.6, 0.32, 0.42],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Crafting. While you wear it: you craft a seventh faster."
+  },
+  "cloak_weaving": {
+   "name": "Mastery Cloak of Weaving",
+   "short": "Cloak",
+   "color": [0.5, 0.36, 0.62],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Weaving. While you wear it: you weave a seventh faster."
+  },
+  "cloak_construction": {
+   "name": "Mastery Cloak of Construction",
+   "short": "Cloak",
+   "color": [0.72, 0.62, 0.46],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Construction. While you wear it: work orders teach a twentieth more."
+  },
+  "cloak_hunting": {
+   "name": "Mastery Cloak of Hunting",
+   "short": "Cloak",
+   "color": [0.36, 0.3, 0.18],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Hunting. While you wear it: trails and nets are fresh again a quarter sooner."
+  },
+  "cloak_trading": {
+   "name": "Mastery Cloak of Trading",
+   "short": "Cloak",
+   "color": [0.78, 0.56, 0.16],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Trading. While you wear it: caravan deliveries pay a twentieth more."
+  },
+  "cloak_cartography": {
+   "name": "Mastery Cloak of Cartography",
+   "short": "Cloak",
+   "color": [0.18, 0.4, 0.46],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Cartography. While you wear it: you walk 3% faster everywhere."
+  },
+  "cloak_scholarship": {
+   "name": "Mastery Cloak of Scholarship",
+   "short": "Cloak",
+   "color": [0.22, 0.24, 0.46],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Scholarship. While you wear it: studying costs no Resolve."
+  },
+  "cloak_attack": {
+   "name": "Mastery Cloak of Attack",
+   "short": "Cloak",
+   "color": [0.56, 0.24, 0.18],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Attack. While you wear it: 3 more accuracy."
+  },
+  "cloak_strength": {
+   "name": "Mastery Cloak of Strength",
+   "short": "Cloak",
+   "color": [0.42, 0.2, 0.16],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Strength. While you wear it: 1 more strength."
+  },
+  "cloak_defence": {
+   "name": "Mastery Cloak of Defence",
+   "short": "Cloak",
+   "color": [0.32, 0.36, 0.42],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Defence. While you wear it: a press is softened by 3% more."
+  },
+  "valley_cloak": {
+   "name": "The Valley's Cloak",
+   "short": "Cloak",
+   "color": [0.16, 0.42, 0.42],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For level 99 in every skill. While you wear it, every Mastery Cloak's perk is with you."
+  },
+  "keepers_cloak": {
+   "name": "The Keeper's Cloak",
+   "short": "Cloak",
+   "color": [0.93, 0.9, 0.8],
+   "single": true,
+   "kept": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For everyone who was helped: given when no quest in the valley is left undone."
+  },
+  "key_gold": {
+   "name": "Completionist Key",
+   "short": "Key",
+   "color": [0.86, 0.68, 0.26],
+   "single": true,
+   "kept": true,
+   "noLedger": true,
+   "examine": "A golden key clasp. Every quest, every region, every stage of the masjid, and the whole Record."
+  },
+  "key_brass": {
+   "name": "Completionist Key",
+   "short": "Key",
+   "color": [0.7, 0.56, 0.3],
+   "single": true,
+   "kept": true,
+   "noLedger": true,
+   "examine": "A key clasp in bright brass, since men wear no gold. Every quest, every region, every stage of the masjid, and the whole Record."
+  },
+  "weaver_comb": {
+   "name": "Weaving comb",
+   "short": "Comb",
+   "color": [0.62, 0.44, 0.26],
+   "single": true,
+   "kept": true,
+   "examine": "A long wooden comb for beating cloth tight. Somebody is missing it."
+  },
+  "copy_satchel": {
+   "name": "Copyist's satchel",
+   "short": "Satchel",
+   "color": [0.46, 0.28, 0.16],
+   "single": true,
+   "kept": true,
+   "examine": "A leather satchel with ruled pages in it, only a little damp."
+  },
+  "builders_level": {
+   "name": "Builder's level",
+   "short": "Level",
+   "color": [0.72, 0.6, 0.34],
+   "single": true,
+   "kept": true,
+   "examine": "A brass level in a wooden body. The bubble still finds the middle."
+  }
+ },
+ "lines": {
+  "mini_comb_offer": [
+   [
+    "Umm Layla",
+    "[PLACEHOLDER: Umm Layla asks for help with \"The Weaver's Comb\". The owner has not written it yet.]"
+   ]
+  ],
+  "mini_comb_active": [
+   [
+    "Umm Layla",
+    "[PLACEHOLDER: Umm Layla asks how the search is going. The owner has not written it yet.]"
+   ]
+  ],
+  "mini_comb_done": [
+   [
+    "Umm Layla",
+    "[PLACEHOLDER: Umm Layla is given back what was lost. The owner has not written it yet.]"
+   ]
+  ],
+  "mini_satchel_offer": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha asks for help with \"The Copyist's Satchel\". The owner has not written it yet.]"
+   ]
+  ],
+  "mini_satchel_active": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha asks how the search is going. The owner has not written it yet.]"
+   ]
+  ],
+  "mini_satchel_done": [
+   [
+    "Aisha",
+    "[PLACEHOLDER: Aisha is given back what was lost. The owner has not written it yet.]"
+   ]
+  ],
+  "mini_level_offer": [
+   [
+    "Hamza",
+    "[PLACEHOLDER: Hamza asks for help with \"The Builder's Level\". The owner has not written it yet.]"
+   ]
+  ],
+  "mini_level_active": [
+   [
+    "Hamza",
+    "[PLACEHOLDER: Hamza asks how the search is going. The owner has not written it yet.]"
+   ]
+  ],
+  "mini_level_done": [
+   [
+    "Hamza",
+    "[PLACEHOLDER: Hamza is given back what was lost. The owner has not written it yet.]"
+   ]
+  ]
+ },
+ "minis": {
+  "mini_comb": {
+   "giver": "umm_layla",
+   "place": "by her house, in Town",
+   "after": ["garden_argument"],
+   "mini": true,
+   "placeholder": true,
+   "name": "The Weaver's Comb",
+   "desc": "A weaving comb fell from a cart on the way to the Fields. Umm Layla cannot make tight cloth without it.",
+   "rewards": {
+    "coins": 120,
+    "xp": {
+     "Weaving": 150
+    }
+   },
+   "offer": "mini_comb_offer",
+   "active": {
+    "umm_layla": "mini_comb_active"
+   },
+   "stages": [
+    {
+     "id": "find",
+     "type": "event",
+     "on": "find:mini_comb",
+     "n": 1,
+     "target": "cache_mini_comb",
+     "text": "Find the comb that fell from a cart, north of the Fields road."
+    },
+    {
+     "type": "event",
+     "on": "make:cloth",
+     "n": 3,
+     "label": "Cloth",
+     "wants": {
+      "flax": 2
+     },
+     "text": "Weave 3 cloth at the loom, to see that the comb still beats true.",
+     "target": "loom"
+    },
+    {
+     "type": "talk",
+     "npc": "umm_layla",
+     "lines": "mini_comb_done",
+     "needs": {
+      "weaver_comb": 1
+     },
+     "take": true,
+     "text": "Return the weaving comb to Umm Layla."
+    }
+   ]
+  },
+  "mini_satchel": {
+   "giver": "aisha",
+   "place": "by the library, in Town",
+   "after": ["guilds_price"],
+   "gate": "port",
+   "mini": true,
+   "placeholder": true,
+   "name": "The Copyist's Satchel",
+   "desc": "A copyist set a satchel down by the Port road and walked on without it. Aisha has the pages to finish.",
+   "rewards": {
+    "coins": 180,
+    "xp": {
+     "Scholarship": 220,
+     "Crafting": 80
+    }
+   },
+   "offer": "mini_satchel_offer",
+   "active": {
+    "aisha": "mini_satchel_active"
+   },
+   "stages": [
+    {
+     "id": "find",
+     "type": "event",
+     "on": "find:mini_satchel",
+     "n": 1,
+     "target": "cache_mini_satchel",
+     "text": "Find the satchel left beside the Port road, just past the barrier."
+    },
+    {
+     "type": "event",
+     "on": "make:bound_book",
+     "n": 1,
+     "label": "Book",
+     "wants": {
+      "cloth": 1
+     },
+     "text": "Bind 1 book, to replace the one the rain spoiled.",
+     "target": "craft_table"
+    },
+    {
+     "type": "talk",
+     "npc": "aisha",
+     "lines": "mini_satchel_done",
+     "needs": {
+      "copy_satchel": 1
+     },
+     "take": true,
+     "text": "Return the copyist's satchel to Aisha."
+    }
+   ]
+  },
+  "mini_level": {
+   "giver": "hamza",
+   "place": "at the road works, in Town",
+   "after": ["forge_town"],
+   "gate": "pass",
+   "mini": true,
+   "placeholder": true,
+   "name": "The Builder's Level",
+   "desc": "Hamza built half the road with one brass level. It went missing on the slope when the rockfall came.",
+   "rewards": {
+    "coins": 240,
+    "xp": {
+     "Construction": 260,
+     "Mining": 120
+    }
+   },
+   "offer": "mini_level_offer",
+   "active": {
+    "hamza": "mini_level_active"
+   },
+   "stages": [
+    {
+     "id": "find",
+     "type": "event",
+     "on": "find:mini_level",
+     "n": 1,
+     "target": "cache_mini_level",
+     "text": "Find the brass level lost on the slope, in the Mountain Pass."
+    },
+    {
+     "type": "event",
+     "on": "make:cut_stone",
+     "n": 4,
+     "label": "Cut stone",
+     "wants": {
+      "stone": 1
+     },
+     "text": "Square 4 blocks at the stonecutter's, and check them with the level.",
+     "target": "stonecutter"
+    },
+    {
+     "type": "talk",
+     "npc": "hamza",
+     "lines": "mini_level_done",
+     "needs": {
+      "builders_level": 1
+     },
+     "take": true,
+     "text": "Return the builder's level to Hamza."
+    }
+   ]
+  }
+ },
+ "mini_order": ["mini_comb", "mini_satchel", "mini_level"],
+ "place": [
+  {
+   "zone": "fields",
+   "kind": "cache",
+   "id": "cache_mini_comb",
+   "name": "Something in the grass",
+   "pos": [30, 0, 34],
+   "quest": "mini_comb",
+   "item": "weaver_comb",
+   "foot": [0.4, 0.3, 0]
+  },
+  {
+   "zone": "port",
+   "kind": "cache",
+   "id": "cache_mini_satchel",
+   "name": "Something by the road",
+   "pos": [76, 0, 8],
+   "quest": "mini_satchel",
+   "item": "copy_satchel",
+   "foot": [0.4, 0.3, 0]
+  },
+  {
+   "zone": "pass",
+   "kind": "cache",
+   "id": "cache_mini_level",
+   "name": "Something in the scree",
+   "pos": [44, 0, -58],
+   "quest": "mini_level",
+   "item": "builders_level",
+   "foot": [0.4, 0.3, 0]
+  }
+ ],
+ "examine": {
+  "cache": "Something lies here that belongs to somebody."
+ }
+}

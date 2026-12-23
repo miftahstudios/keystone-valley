@@ -1,0 +1,125 @@
+{
+    "workbench":  {
+                      "in":  "logs",
+                      "in_n":  1,
+                      "out":  "planks",
+                      "skill":  "Carpentry",
+                      "xp":  20,
+                      "interval":  0.8,
+                      "verb":  "Saw",
+                      "menu":  "Saw planks",
+                      "need":  "You have no logs to saw."
+                  },
+    "furnace":  {
+                    "in":  "copper_ore",
+                    "in_n":  1,
+                    "out":  "copper_bar",
+                    "skill":  "Smithing",
+                    "xp":  25,
+                    "interval":  1.0,
+                    "verb":  "Smelt",
+                    "menu":  "Smelt ore",
+                    "need":  "You have no copper ore to smelt. The green-flecked rocks by the cistern hold it."
+                },
+    "kettle":  {
+                   "in":  "herbs",
+                   "in_n":  2,
+                   "out":  "herb_tea",
+                   "skill":  "Herbalism",
+                   "xp":  30,
+                   "interval":  1.0,
+                   "verb":  "Brew",
+                   "menu":  "Brew tea",
+                   "need":  "Brewing tea takes 2 herbs."
+               },
+    "loom":  {
+                 "in":  "flax",
+                 "in_n":  1,
+                 "out":  "cloth",
+                 "skill":  "Weaving",
+                 "xp":  25,
+                 "interval":  0.9,
+                 "verb":  "Weave",
+                 "menu":  "Weave cloth",
+                 "need":  "You have no flax to weave. It grows in the fields, south of town."
+             },
+    "loom_wool":  {
+                      "in":  "wool",
+                      "in_n":  1,
+                      "out":  "cloth",
+                      "skill":  "Weaving",
+                      "xp":  25,
+                      "interval":  0.9,
+                      "verb":  "Weave",
+                      "menu":  "Weave wool into cloth",
+                      "need":  "You have no wool to weave. The sheep at Tariq\u0027s pens give a fleece to a steady hand."
+                  },
+    "wheel":  {
+                  "in":  "clay",
+                  "in_n":  1,
+                  "out":  "clay_pot",
+                  "skill":  "Crafting",
+                  "xp":  25,
+                  "interval":  0.9,
+                  "verb":  "Shape",
+                  "menu":  "Shape pottery",
+                  "need":  "You have no clay to shape. Dig it by the cistern."
+              },
+    "great_furnace":  {
+                          "in":  "iron_ore",
+                          "in_n":  2,
+                          "out":  "iron_bar",
+                          "skill":  "Smithing",
+                          "xp":  40,
+                          "interval":  0.8,
+                          "verb":  "Smelt",
+                          "menu":  "Smelt iron",
+                          "need":  "Smelting an iron bar takes 2 iron ore. The dark rocks of the Pass hold it."
+                      },
+    "great_furnace_cu":  {
+                             "in":  "copper_ore",
+                             "in_n":  1,
+                             "out":  "copper_bar",
+                             "skill":  "Smithing",
+                             "xp":  25,
+                             "interval":  0.6,
+                             "verb":  "Smelt",
+                             "menu":  "Smelt copper",
+                             "need":  "You have no ore to smelt."
+                         },
+    "great_furnace_steel":  {
+                                "in":  "iron_bar",
+                                "in_n":  2,
+                                "out":  "steel_bar",
+                                "skill":  "Smithing",
+                                "xp":  70,
+                                "interval":  0.9,
+                                "verb":  "Refine",
+                                "menu":  "Refine steel",
+                                "need":  "Refining a steel bar takes 2 iron bars.",
+                                "level":  30
+                            },
+    "great_furnace_gold":  {
+                               "in":  "gold_ore",
+                               "in_n":  2,
+                               "out":  "gold_bar",
+                               "skill":  "Smithing",
+                               "xp":  90,
+                               "interval":  1.0,
+                               "verb":  "Smelt",
+                               "menu":  "Smelt gold",
+                               "need":  "Smelting a gold bar takes 2 gold ore from the deep Pass rocks.",
+                               "level":  50
+                           },
+    "sail_loft":  {
+                      "in":  "cloth",
+                      "in_n":  2,
+                      "out":  "sailcloth",
+                      "skill":  "Weaving",
+                      "xp":  40,
+                      "interval":  0.9,
+                      "verb":  "Weave",
+                      "menu":  "Weave sailcloth",
+                      "need":  "Weaving sailcloth takes 2 cloth. Umm Layla\u0027s loom in Town makes cloth from flax."
+                  }
+}

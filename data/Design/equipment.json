@@ -1,0 +1,43 @@
+{
+  "_note": "Owner-approved tier ladder (10 Dec 2026): levels 1/5/10/20/30/45, padded cloth, leather, copper, iron, steel, folded steel; blunt weapons only; no gold armour or weapons. Armour pieces are made from tiers x pieces (id = <tier>_<slot>). Stat numbers (armour, accuracy, strength, weight) were approved by the owner on 10 Dec 2026 (Docs/COMBAT-PROPOSALS.md B7). Jewellery is cosmetic: no stats. Necklaces are women only; men may wear silver rings only (gold and silk are banned for men in any form). Recipes are in recipes.json; caravan rewards in combat.json.",
+  "slots": ["head", "cape", "neck", "weapon", "body", "shield", "legs", "hands", "feet", "ring"],
+  "tiers": [
+    {"id": "padded",  "name": "Padded cloth", "level": 1,  "material": "cloth",   "metal": false, "armour": 2,  "weight": 0.6, "color": [0.62, 0.55, 0.42]},
+    {"id": "leather", "name": "Leather",      "level": 5,  "material": "leather", "metal": false, "armour": 4,  "weight": 0.9, "color": [0.45, 0.28, 0.15]},
+    {"id": "copper",  "name": "Copper",       "level": 10, "material": "copper",  "metal": true,  "armour": 7,  "weight": 1.6, "color": [0.78, 0.45, 0.25]},
+    {"id": "iron",    "name": "Iron",         "level": 20, "material": "iron",    "metal": true,  "armour": 12, "weight": 2.0, "color": [0.48, 0.48, 0.50]},
+    {"id": "steel",   "name": "Steel",        "level": 30, "material": "steel",   "metal": true,  "armour": 18, "weight": 2.2, "color": [0.70, 0.73, 0.78]},
+    {"id": "folded",  "name": "Folded steel", "level": 45, "material": "steel",   "metal": true,  "armour": 26, "weight": 2.4, "color": [0.40, 0.45, 0.55]}
+  ],
+  "pieces": [
+    {"slot": "head",   "soft": "hood",     "metal": "helm",      "armour": 0.5,  "weight": 1.0},
+    {"slot": "body",   "soft": "jerkin",   "metal": "hauberk",   "armour": 1.0,  "weight": 4.0},
+    {"slot": "legs",   "soft": "leggings", "metal": "greaves",   "armour": 0.7,  "weight": 2.5},
+    {"slot": "hands",  "soft": "gloves",   "metal": "gauntlets", "armour": 0.25, "weight": 0.5},
+    {"slot": "feet",   "soft": "boots",    "metal": "boots",     "armour": 0.25, "weight": 1.0},
+    {"slot": "shield", "soft": "buckler",  "metal": "shield",    "armour": 0.8,  "weight": 3.0}
+  ],
+  "weapons": [
+    {"id": "wooden_staff",  "name": "Wooden quarterstaff", "tier": "padded",  "accuracy": 0,  "strength": 0, "weight": 1.8, "material": "wood"},
+    {"id": "shod_staff",    "name": "Shod staff",          "tier": "leather", "accuracy": 4,  "strength": 1, "weight": 2.2, "material": "wood"},
+    {"id": "copper_cudgel", "name": "Copper cudgel",       "tier": "copper",  "accuracy": 8,  "strength": 2, "weight": 2.0, "material": "copper"},
+    {"id": "iron_cudgel",   "name": "Iron cudgel",         "tier": "iron",    "accuracy": 14, "strength": 3, "weight": 2.4, "material": "iron"},
+    {"id": "steel_cudgel",  "name": "Steel cudgel",        "tier": "steel",   "accuracy": 20, "strength": 5, "weight": 2.4, "material": "steel"},
+    {"id": "folded_staff",  "name": "Folded-steel staff",  "tier": "folded",  "accuracy": 30, "strength": 7, "weight": 2.6, "material": "steel"}
+  ],
+  "jewellery": [
+    {"id": "silver_ring",           "name": "Silver ring",              "slot": "ring", "material": "silver", "color": [0.82, 0.84, 0.88]},
+    {"id": "silver_turquoise_ring", "name": "Silver ring (turquoise)",  "slot": "ring", "material": "silver", "color": [0.25, 0.70, 0.68]},
+    {"id": "silver_onyx_ring",      "name": "Silver ring (onyx)",       "slot": "ring", "material": "silver", "color": [0.10, 0.10, 0.12]},
+    {"id": "silver_agate_ring",     "name": "Silver ring (agate)",      "slot": "ring", "material": "silver", "color": [0.72, 0.38, 0.22]},
+    {"id": "gold_ring",             "name": "Gold ring",                "slot": "ring", "material": "gold",   "color": [0.95, 0.75, 0.25], "women_only": true},
+    {"id": "silver_necklace",       "name": "Silver necklace",          "slot": "neck", "material": "silver", "color": [0.82, 0.84, 0.88], "women_only": true},
+    {"id": "gold_necklace",         "name": "Gold necklace",            "slot": "neck", "material": "gold",   "color": [0.95, 0.75, 0.25], "women_only": true}
+  ],
+  "worn_overrides": [
+    {"id": "restorer_cloak", "slot": "cape", "material": "steel", "_note": "Owner ruling 10 Dec 2026: the clasp is folded steel (Godot text said gold), so everyone may wear it.",
+     "examine": "The Restorer's cloak: deep green wool with a folded-steel keystone clasp, given to a Master Restorer of the valley. A mark of work done — it has no magical properties, and needs none."}
+  ],
+  "men_banned_materials": ["gold", "silk"],
+  "women_only_slots": ["neck"]
+}
