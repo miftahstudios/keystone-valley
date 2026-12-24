@@ -30,14 +30,12 @@
 <canvas id="world" aria-label="The valley. Click or tap the ground to walk, or a thing to use it."></canvas>
 <div id="stick" aria-hidden="true" hidden><i></i></div>
 <div id="hud" hidden>
-  <section id="me" class="slab" aria-label="Your traveller"></section>
-  <section id="track" aria-live="polite"></section>
-  <div id="corner"><canvas id="mini" width="300" height="300" role="button" tabindex="0" aria-label="Open the map"></canvas><button id="north" class="knob" aria-label="Turn the view to face north" title="Face north"><svg id="needle" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500l3.600 9.500H8.400z" fill="#e0523a"/><path d="M12 21.500l3.600-9.500H8.400z" fill="#f3e6c4"/></svg></button><button id="globe" class="knob" aria-label="Open the full map" title="Map (M)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.500 6l6-2.500 7 2.500 6-2.500V18l-6 2.500-7-2.500-6 2.500z" fill="#e8d3a0"/><path d="M8.500 3.500V18M15.500 6v14.500" stroke="#7a5a30" stroke-width="1.300"/><path d="M4.500 14c3-4 6 1 8-3s4-2 6.500-4" fill="none" stroke="#b5482f" stroke-width="1.600" stroke-dasharray="2.200 1.600"/></svg></button><div id="clock"></div></div>
-  <div id="log" aria-live="polite"></div>
+  <div id="left"><section id="track" class="slab" aria-live="polite"></section><div id="log" aria-live="polite"></div></div>
+  <div id="corner"><canvas id="mini" width="300" height="300" role="button" tabindex="0" aria-label="Open the map"></canvas><button id="north" class="knob" aria-label="Turn the view to face north" title="Face north"><svg id="needle" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500l3.600 9.500H8.400z" fill="#e0523a"/><path d="M12 21.500l3.600-9.500H8.400z" fill="#f3e6c4"/></svg></button><button id="globe" class="knob" aria-label="Open the full map" title="Map (M)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.500 6l6-2.500 7 2.500 6-2.500V18l-6 2.500-7-2.500-6 2.500z" fill="#f0e0b4"/><path d="M8.500 3.500V18M15.500 6v14.500" stroke="#0b6b3a" stroke-width="1.300"/><path d="M4.500 14c3-4 6 1 8-3s4-2 6.500-4" fill="none" stroke="#b5482f" stroke-width="1.600" stroke-dasharray="2.200 1.600"/></svg></button><div id="orb" role="img"></div><div id="clock"></div></div>
+  <section id="me" aria-label="Your traveller"></section>
   <div id="banner" role="status"></div>
   <div id="doing"></div>
-  <nav id="tabs" aria-label="Panels"></nav>
-  <aside id="panel" class="slab" hidden></aside>
+  <div id="side"></div>
 </div>
 <div id="hint" hidden></div>
 <div id="menu" class="slab" role="menu" hidden></div>
@@ -46,6 +44,8 @@
 <div id="talk" class="slab" role="dialog" aria-live="polite" hidden></div>
 <div id="veil" hidden></div>
 <div id="window" class="slab" role="dialog" aria-modal="true" hidden></div>
+<nav id="tabs" aria-label="Panels"></nav>
+<div id="done" role="status"></div>
 <div id="photo" hidden><div id="photomark" aria-hidden="true">Keystone Valley</div><div id="photoflash"></div><div id="photobar" class="slab" role="toolbar" aria-label="Photo mode"></div></div>
 <div id="splash" role="status" hidden></div>
 <div id="night" aria-hidden="true"><p></p></div>

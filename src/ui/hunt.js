@@ -1,3 +1,4 @@
+import { head, esc } from './panels.js'; import { glyph } from './chrome.js';
 // The panel of a hunt under way: wind and stillness for the wait, the signs and the draw for the bow. By mouse, touch or keys.
 const $ = id => document.getElementById(id), GAUGE = '<svg id="h-wind" viewBox="-22 -22 44 44" aria-hidden="true"><circle r="20" fill="#16262b" stroke="#5f7a7c"/><circle id="h-trail" r="4" fill="#f0bf4f"/><g id="h-blow"><path d="M-12 0H8M3-6L10 0L3 6" fill="none" stroke="#cfe6ec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></svg>';
 const PLACE = { near: 'Too near the trail. Step back.', far: 'Too far. Come closer to the trail.', wind: 'Your scent blows onto the trail. Move round it.', '': 'A good stand. Keep still.' };
@@ -25,7 +26,7 @@ export class HuntPanel {
   tick() {
     const { g, scene } = this.ui, h = g.hunt, el = this.el; el.hidden = !h || !!g.talk || !!this.ui.win || !!g.fight; if (!h) { this.was = ''; this.view = null; this.held = this.space = false; return; }
     const v = [scene.yaw, scene.pitch, scene.zoom]; if (this.view) { const d = v.reduce((a, x, i) => a + Math.abs(x - this.view[i]) * (i === 2 ? .5 : 1), 0); if (d > .001) g.huntStir(d * g.D.hunt.wait.turn * 2); } this.view = v;
-    const key = [h.id, h.phase, h.step, h.old?.length, h.draw < 0 ? g.s.ammo : 'drawn'].join(); if (key !== this.was) { this.was = key; el.innerHTML = this.html(h); }
+    const key = [h.id, h.phase, h.step, h.old?.length, h.draw < 0 ? g.s.ammo : 'drawn'].join(); if (key !== this.was) { this.was = key; el.innerHTML = head(esc(h.e.name), 'huntend').replace('<i class="sign"></i>', glyph('hunt')) + `<div class="body">${this.html(h)}</div>`; }
     if (h.phase === 'stand') {
       const y = scene.yaw, turn = (x, z) => Math.atan2(x * Math.sin(y) + z * Math.cos(y), x * Math.cos(y) - z * Math.sin(y)), a = turn(h.e.x - g.p.x, h.e.z - g.p.z), bad = g.huntPlace(), near = g.huntNear(), b = $('h-take');
       $('h-trail').setAttribute('cx', Math.cos(a) * 14); $('h-trail').setAttribute('cy', Math.sin(a) * 14); $('h-blow').setAttribute('transform', `rotate(${turn(...h.wind) * 57.296})`); this.say('h-say', near ? 'Now!' : PLACE[bad]); $('h-say').className = near ? 'good' : bad ? 'bad' : ''; const s = Math.round((1 - h.stir) * 100), i = $('h-still'); i.style.width = s + '%'; i.parentNode.setAttribute('aria-valuenow', s); i.parentNode.classList.toggle('low', s < 40); b.classList.toggle('go', near);

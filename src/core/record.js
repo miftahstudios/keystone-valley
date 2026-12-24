@@ -41,7 +41,7 @@ export const recordRules = {
   checkRecord(quiet, soon) {
     const s = this.s, D = this.D; let fresh = 0;
     for (const [r, R] of Object.entries(D.tasks.regions)) R.tiers.forEach((list, t) => {
-      list.forEach((q, i) => { const k = `${r}:${t}:${i}`; if (!s.tasks[k] && (!soon || (i + t) % 5 === soon) && this.met(q.goal)) { s.tasks[k] = s.day; if (!quiet) this.note(`${R.name} task done: ${q.text}`); } });
+      list.forEach((q, i) => { const k = `${r}:${t}:${i}`; if (!s.tasks[k] && (!soon || (i + t) % 5 === soon) && this.met(q.goal)) { s.tasks[k] = s.day; if (!quiet) { this.note(`${R.name} task done: ${q.text}`); this.emit('taskdone', { name: R.name, text: q.text }); } } });
       if (this.tier(r) === t && list.every((q, i) => this.taskDone(r, t, i))) {
         s.tiers[`${r}:${t + 1}`] = s.day; s.coins += D.tasks.coins[t]; if (!t) this.give({ [R.item]: 1 }); const item = this.name(R.item);
         this.emit('tier', { region: r, name: R.name, tier: D.tasks.tier_names[t], item, power: R.powers[t], coins: D.tasks.coins[t], first: !t });

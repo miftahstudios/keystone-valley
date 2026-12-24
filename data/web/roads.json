@@ -5,6 +5,8 @@
     "garden_basket": {"name": "Garden basket", "short": "Basket", "color": [0.72, 0.5, 0.27], "food": 100, "gift": true, "noLedger": true, "examine": "A basket from Abu Omar's garden. Eating it restores 100 Resolve."}
   },
   "hold_every": 0.8,
+  "_moves": "The owner's combat prompt of 24 Dec 2026, with the nine proposals in docs/COMBAT-AUDIT.md. window: seconds either side of the beat for a steady hold. double_tap: a second tap this soon after a hold is ignored, a later one before the window spoils that beat. steady, heavy: times an ordinary hold's nerve. open: what a press costs after a heavy hold, until the next ordinary one. brace: what a press costs in the breath of a brace. foe_heavy: a foe's heavy press against its ordinary one. pattern: which presses are heavy, over and over, for each kind of foe (highwaymen and the captain are raiders). Nothing rolls.",
+  "moves": {"window": 0.15, "double_tap": 0.2, "steady": 1.25, "heavy": 1.75, "open": 2, "brace": 0.5, "breath": 0.8, "foe_heavy": 2, "pattern": {"raider": [0, 0, 0, 1], "enforcer": [0, 0, 1], "wolf": [0, 0, 0, 1, 1], "boar": [1, 0, 0, 0, 0]}},
   "morning": 300,
   "highwaymen": [
     {"id": "murad", "name": "Murad", "place": "the Port gate", "gate": "port", "at": [76, 3.8], "nerve": 60, "guard": 0, "toll": 20, "near": 5, "quest": "port", "look": {"style": "shirt", "belt": true, "skin": [0.72, 0.52, 0.38], "shirt": [0.5, 0.42, 0.3], "trousers": [0.3, 0.25, 0.2], "vest": [0.3, 0.34, 0.24], "beard": [0.16, 0.12, 0.1]}},
@@ -22,6 +24,11 @@
       {"id": "steady", "name": "Steady", "nerve": 90, "guard": 8, "for": "level 10"},
       {"id": "hard", "name": "Hard", "nerve": 160, "guard": 28, "for": "levels 20 to 30"},
       {"id": "full", "name": "Full", "nerve": 260, "guard": 55, "for": "level 45 and up"}
+    ],
+    "drills": [
+      {"id": "beat", "name": "Steady hold", "nerve": 40, "step": 8, "every": 1000000, "pattern": [0], "staff": true},
+      {"id": "heavy", "name": "Heavy hold", "nerve": 40, "step": 8, "every": 1.6, "pattern": [0], "staff": true},
+      {"id": "brace", "name": "Brace", "nerve": 40, "step": 10, "every": 1.6, "pattern": [0, 1]}
     ]
   },
   "jobs_up": 3,
@@ -80,6 +87,9 @@
     "spar_beat": [["Captain Sulayman", "[PLACEHOLDER — First lesson: when to hold, and why not to rush it.]"]],
     "spar_press": [["Captain Sulayman", "[PLACEHOLDER — First lesson: what a press does to Resolve, and what armour and food do about it.]"]],
     "spar_end": [["Captain Sulayman", "[PLACEHOLDER — The first lesson ends.]"]],
+    "spar_drill_beat": [["Captain Sulayman", "[PLACEHOLDER — Drill: the steady hold. The button's edge lights up as it fills. A hold taken in that light is steady and takes a quarter more nerve. Tapping fast never earns it. He does not press in this drill, and only steady holds move him.]"]],
+    "spar_drill_heavy": [["Captain Sulayman", "[PLACEHOLDER — Drill: the heavy hold. It takes nearly twice the nerve, but any press after it costs double, until the next ordinary hold. Follow each heavy hold with an ordinary one. Only heavy holds move him.]"]],
+    "spar_drill_brace": [["Captain Sulayman", "[PLACEHOLDER — Drill: the brace. When a man draws back and the red sign shows by his name, a heavy press is one breath away. Brace, and it costs half; the next hold comes one beat later. Every second press of his is heavy here, and only a braced heavy press moves him.]"]],
     "spar_again": [["Captain Sulayman", "[PLACEHOLDER — Any later talk, before the player picks a strength.]"]],
     "spar_won": [["Captain Sulayman", "[PLACEHOLDER — The player has held against the captain.]"]],
     "spar_stopped": [["Captain Sulayman", "[PLACEHOLDER — The player has stopped, or run out of Resolve. Nobody is hurt.]"]],

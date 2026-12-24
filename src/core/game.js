@@ -14,7 +14,7 @@ import { lifeRules } from './life.js';
 import { masteryRules } from './mastery.js';
 import { delveRules, PLACE } from './delve.js';
 import { peopleRules } from './people.js'; import { dayRules } from './day.js'; import { stewardRules } from './steward.js'; import { paceRules } from './pace.js';
-import { huntRules } from './hunt.js'; import { roadRules } from './road.js'; import { unlockRules } from './unlocks.js'; import { SAVE_VERSION, migrate } from './save.js';
+import { huntRules } from './hunt.js'; import { roadRules } from './road.js'; import { unlockRules } from './unlocks.js'; import { pinRules } from './pins.js'; import { SAVE_VERSION, migrate } from './save.js';
 
 export const INV = 28, REACH = 2.6;
 export class Game {
@@ -31,7 +31,7 @@ export class Game {
       xp: Object.fromEntries([...D.skills, D.steward.skill].map(k => [k, 0])), inv: Array(INV).fill(null), bank: {}, bankTab: {}, coins: 0, qp: 0, worn: {},
       quests: Object.fromEntries([...D.questOrder, ...D.miniOrder].map(q => [q, { state: 'not_started', stage: 0, n: 0 }])), choices: {}, flags: {}, gates: {}, seen: {}, works: {}, surveys: [],
       stage: 0, upgrades: [], board: {}, masters: {}, commissions: {}, home: [], kitchen: false, plots: {}, caravan: null, claimed: [], bestWave: 0, ammo: 0, snares: {}, surge: null, roll: {}, presets: {}, daily: {}, marks: [], found: {}, tally: {}, record: {}, tasks: {}, tiers: {}, letters: { now: '', step: 0, done: {} }, ladder: {}, fits: {}, wardrobe: { sets: {}, pieces: {} }, awards: {}, events: {}, annex: {}, guests: {}, posts: {}, pals: {}, pal: '', bond: {}, delve: { open: 0, oil: 0, works: {}, marks: {}, finds: {}, back: {}, lit: {}, silt: { week: -1, done: [] } },
-      bg: '', calling: {}, gifts: {}, favours: {}, known: {}, scenes: {}, hungry: false, alloc: null, road: { met: {}, cleared: {}, passed: {} }, spar: { day: 0, nerve: 0, guard: 0, met: false, taught: false }, jobs: { week: -1, up: [], st: {} }, basket: {}, quiet: {}, walk: null, walks: {}, steward: { open: 0, parts: 0, built: {}, care: {}, tools: [], marks: {} }, mode: 'standard', one: false,
+      bg: '', calling: {}, gifts: {}, favours: {}, known: {}, scenes: {}, hungry: false, alloc: null, road: { met: {}, cleared: {}, passed: {} }, spar: { day: 0, nerve: 0, guard: 0, met: false, taught: false }, jobs: { week: -1, up: [], st: {} }, basket: {}, quiet: {}, walk: null, walks: {}, steward: { open: 0, parts: 0, built: {}, care: {}, tools: [], marks: {} }, pins: [], mode: 'standard', one: false,
       pos: [3, 10], rng: 20261222, played: 0,
     };
     this.p = { x: 3, z: 10, dir: Math.PI / 2, path: [], target: null, verb: null, moving: false };
@@ -332,4 +332,4 @@ export class Game {
     }
   }
 }
-for (const m of [questRules, makeRules, tradeRules, fightRules, homeRules, lookRules, kitRules, recordRules, letterRules, masteryRules, lifeRules, delveRules, peopleRules, stewardRules, paceRules, dayRules, huntRules, roadRules, clothesRules, unlockRules]) for (const k of Object.getOwnPropertyNames(m)) Object.defineProperty(Game.prototype, k, Object.getOwnPropertyDescriptor(m, k));
+for (const m of [questRules, makeRules, tradeRules, fightRules, homeRules, lookRules, kitRules, recordRules, letterRules, masteryRules, lifeRules, delveRules, peopleRules, stewardRules, paceRules, dayRules, huntRules, roadRules, clothesRules, unlockRules, pinRules]) for (const k of Object.getOwnPropertyNames(m)) Object.defineProperty(Game.prototype, k, Object.getOwnPropertyDescriptor(m, k));

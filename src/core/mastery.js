@@ -28,7 +28,7 @@ export const masteryRules = {
   repairNow() { return this.week() % this.D.events.repair.jobs.length; }, repairDone() { return this.s.events.repair === this.week(); },
   eventHere(e) { return e.kind === 'fallen_palm' ? e.base === this.palmToday() && !this.palmDone() : e.kind === 'repair_site' ? e.base === this.repairNow() : e.base === this.pilgrimSet() && !this.pilgrimsFound().includes(e.id); },
   newEvents() { if (this.jumuah()) this.note("It is Jumu'ah: a new week. The Lost Pilgrims, the Repair Call and three trouble jobs are on the notice board."); this.note(`Notice board: a palm is down on the ${this.D.events.palm.places[this.palmToday()].name}.`); },
-  reward(name, q, on) { this.s.coins += q.coins; for (const [k, v] of Object.entries(q.xp)) this.gain(k, v); this.event(on); this.emit('coins', q.coins); this.emit('event', { name, coins: q.coins, xp: q.xp }); this.emit('built'); this.emit('change'); this.autosave(); },
+  reward(name, q, on) { this.s.coins += q.coins; for (const [k, v] of Object.entries(q.xp)) this.gain(k, v); this.event(on); this.emit('coins', q.coins); this.emit('event', { name, coins: q.coins, xp: q.xp, on }); this.emit('built'); this.emit('change'); this.autosave(); },
   clearPalm(e) { if (!this.bestTool('axe', 1)) return this.banner('This needs a hatchet.'); if (this.worn_out()) return; this.act = { kind: 'job', id: e.id, verb: 'clear', t: 0, every: .8, left: this.D.events.palm.cuts, total: this.D.events.palm.cuts }; this.emit('change'); },
   jobTick(a) { this.spend(2); if (--a.left > 0) return this.s.resolve > 0 || (this.banner('You are worn out. Eat something or rest.'), false); this.s.events.palm = this.s.day; this.reward(this.D.events.palm.name, this.D.events.palm, 'event:palm'); return false; },
   findPilgrim(e) {
