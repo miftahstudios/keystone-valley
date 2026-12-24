@@ -16,6 +16,7 @@ function draw(c, id, it, col, her) {
   switch (id) {
     case 'logs': case 'hardwood': case 'oak_timber': case 'old_oak_beam': case 'beam': for (const [x, y] of id === 'beam' || id === 'old_oak_beam' ? [[7, 13]] : [[5, 19], [9, 10]]) { B(x, y, 22, 8.5); O(x + 22, y + 4.2, 3, 4.2); f(lift(col, .45)); s(); O(x + 22, y + 4.2, 1.2, 1.9); s(lo, .8); } return;
     case 'hunting_bow': c.beginPath(); c.moveTo(11, 5); c.quadraticCurveTo(31, 9, 24, 18); c.quadraticCurveTo(31, 27, 11, 31); s(C.dark, 4.4); s(col, 2.8); return L(C.white, 1, 11, 5, 11, 31);
+    case 'snare': c.beginPath(); c.moveTo(9, 31); c.lineTo(8, 8); s(C.dark, 4); s(C.wood, 2.6); c.beginPath(); c.moveTo(8, 9); c.quadraticCurveTo(14, 3, 21, 9); s(col, 2.2); c.beginPath(); c.ellipse(21, 19, 7.5, 9.5, 0, 0, 7); s(C.dark, 4); s(col, 2.4); return;
     case 'arrow': for (const x of [-6, 0, 6]) { L(col, 1.8, 10 + x, 29, 24 + x * .6, 8); L(C.white, 3.2, 10 + x, 29, 12.4 + x * .93, 25.4); P(24 + x * .6 + 2, 4.6, 24 + x * .6 + 2.2, 9.6, 24 + x * .6 - 2.4, 8); f(C.iron); } return;
     case 'planks': for (const [x, y] of [[5, 21], [7, 15], [5, 9]]) { B(x, y, 25, 5); L(lo, .8, x + 4, y + 2.5, x + 20, y + 2.5); } return;
     case 'frame': c.beginPath(); c.rect(8, 7, 20, 21); s(C.dark, 5); s(col, 3.2); return L(col, 2.6, 8, 28, 28, 7);

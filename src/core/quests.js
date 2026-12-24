@@ -150,7 +150,7 @@ export const questRules = {
   /** The thing itself, nearest first; or the gate in the way. */
   targetOf(t) {
     if (!t) return null; const who = this.world.byId[t]; if (who?.in && this.livesHere(t)) return this.world.byId[who.in] || null; let list = this.world.byId[t] ? [this.world.byId[t]] : this.world.ents.filter(e => e.kind === t); list = list.filter(e => this.present(e) && !(e.work && (this.s.works[e.id] || e.kind === 'doorstep' && !this.atStage(this.D.works[e.work].quest, 'doors')))); if (!list.length) return null;
-    const live = list.filter(e => !this.nodes[e.id]?.left); if (live.length) list = live; return list.sort((a, b) => Math.hypot(a.x - this.p.x, a.z - this.p.z) - Math.hypot(b.x - this.p.x, b.z - this.p.z))[0];
+    const live = list.filter(e => !this.nodes[e.id]?.left && !(this.s.snares[e.id] && this.snareAt(e.id) === 'set')); if (live.length) list = live; return list.sort((a, b) => Math.hypot(a.x - this.p.x, a.z - this.p.z) - Math.hypot(b.x - this.p.x, b.z - this.p.z))[0];
   },
   tracker() {
     if (this.cave) return this.caveTracker();

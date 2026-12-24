@@ -82,7 +82,7 @@ export function buildData(raw) {
   D.lines = { ...raw['web/godot_dialogue'].lines, ...raw['Design/dialogue'].lines, ...F.lines, ...L.lines, ...all('lines') };
   // The owner's words take the place of each placeholder that has them; a line with more than three sentences fills more than one box.
   const own = raw['web/owner_lines'].lines; for (const [ref, list] of Object.entries(D.lines)) if (list.some(l => (l[1] ?? l.text ?? '').includes('[PLACEHOLDER'))) D.lines[ref] = list.flatMap((l, i) => { const t = l[1] ?? l.text ?? '', w = t.includes('[PLACEHOLDER') && own[i ? `${ref}#${i}` : ref]; return w ? w.map((x, n) => [l[0] ?? l.speaker, x + (n === w.length - 1 && t.includes('{stage_text}') ? ' {stage_text}' : '')]) : [l]; });
-  for (const [id, k] of [['hunting_bow', 'hunt_bow_item'], ['arrow', 'hunt_arrow_item']]) items[id].examine = D.lines[k].map(l => l[1]).join(' ');
+  for (const [id, k] of [['hunting_bow', 'hunt_bow_item'], ['arrow', 'hunt_arrow_item'], ['snare', 'hunt_snare_item']]) items[id].examine = D.lines[k].map(l => l[1]).join(' ');
   D.texts = raw['web/godot_dialogue'].texts; D.npcTalk = { ...F.npcs, ...L.npcs, ...all('npcs') }; const AC = D.acts = raw['web/acts']; D.questOrder = AC.acts.flatMap(a => a.quests);
   D.studentBonus = cards.student_bonus;
   D.quests = {};

@@ -16,6 +16,8 @@ export class HuntPanel {
     const end = '<button type="button" class="btn" data-act="huntend">Leave</button>';
     if (h.phase === 'stand') return `<div class="h-row">${GAUGE}<div class="h-main"><div class="row"><b>Wind</b><span id="h-say" role="status"></span></div><div class="row"><b>Stillness</b><div class="bar" role="meter" aria-label="Stillness" aria-valuemin="0" aria-valuemax="100"><i id="h-still"></i></div></div></div></div><div class="acts"><button type="button" class="btn" id="h-take" data-act="hunttake">Take</button>${end}</div>`;
     if (h.phase === 'sign') { const s = this.ui.g.huntSign(); return `<div class="row"><b>Sign ${h.step + 1} of 3</b><span role="status">It points ${s.way}.</span></div><p class="dim">Walk to the mark it points at.</p><div class="acts">${end}</div>`; }
+    if (h.phase === 'runs') return `<div class="row"><b>Snare</b><span role="status">${h.old.length ? 'Those tracks are old. Try another run.' : 'Three runs cross here.'}</span></div><p class="dim">Walk to the one with fresh tracks: dark, sharp prints in bent grass.</p><div class="acts">${end}</div>`;
+    if (h.phase === 'set') return '<b>You set the snare.</b>';
     if (h.phase === 'aim') return `<div class="row"><b>Bow, ${this.ui.g.s.ammo} arrows</b><span id="h-say" role="status"></span></div><div class="bar" role="meter" aria-label="Draw" aria-valuemin="0" aria-valuemax="100"><i id="h-pull"></i></div><div class="acts"><button type="button" class="btn go" id="h-draw">Hold to draw</button>${end}</div>`;
     return '<b>You walk up to it.</b>';
   }
@@ -23,7 +25,7 @@ export class HuntPanel {
   tick() {
     const { g, scene } = this.ui, h = g.hunt, el = this.el; el.hidden = !h || !!g.talk || !!this.ui.win || !!g.fight; if (!h) { this.was = ''; this.view = null; this.held = this.space = false; return; }
     const v = [scene.yaw, scene.pitch, scene.zoom]; if (this.view) { const d = v.reduce((a, x, i) => a + Math.abs(x - this.view[i]) * (i === 2 ? .5 : 1), 0); if (d > .001) g.huntStir(d * g.D.hunt.wait.turn * 2); } this.view = v;
-    const key = [h.id, h.phase, h.step, h.draw < 0 ? g.s.ammo : 'drawn'].join(); if (key !== this.was) { this.was = key; el.innerHTML = this.html(h); }
+    const key = [h.id, h.phase, h.step, h.old?.length, h.draw < 0 ? g.s.ammo : 'drawn'].join(); if (key !== this.was) { this.was = key; el.innerHTML = this.html(h); }
     if (h.phase === 'stand') {
       const y = scene.yaw, turn = (x, z) => Math.atan2(x * Math.sin(y) + z * Math.cos(y), x * Math.cos(y) - z * Math.sin(y)), a = turn(h.e.x - g.p.x, h.e.z - g.p.z), bad = g.huntPlace(), near = g.huntNear(), b = $('h-take');
       $('h-trail').setAttribute('cx', Math.cos(a) * 14); $('h-trail').setAttribute('cy', Math.sin(a) * 14); $('h-blow').setAttribute('transform', `rotate(${turn(...h.wind) * 57.296})`); this.say('h-say', near ? 'Now!' : PLACE[bad]); $('h-say').className = near ? 'good' : bad ? 'bad' : ''; const s = Math.round((1 - h.stir) * 100), i = $('h-still'); i.style.width = s + '%'; i.parentNode.setAttribute('aria-valuenow', s); i.parentNode.classList.toggle('low', s < 40); b.classList.toggle('go', near);

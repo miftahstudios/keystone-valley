@@ -5,12 +5,17 @@
   },
   "items": {
     "hunting_bow": {"name": "Hunting bow", "short": "Bow", "color": [0.55, 0.36, 0.18], "slot": "weapon", "material": "wood", "bow": true, "accuracy": 4, "strength": 1, "weight": 1.2, "req": ["Attack", 1], "single": true},
-    "arrow": {"name": "Arrows", "short": "Arrows", "color": [0.78, 0.62, 0.4], "slot": "ammo"}
+    "arrow": {"name": "Arrows", "short": "Arrows", "color": [0.78, 0.62, 0.4], "slot": "ammo"},
+    "snare": {"name": "Snare", "short": "Snare", "color": [0.74, 0.6, 0.38], "noLedger": true}
   },
   "_arms": "The bow is a weapon and arrows are its ammunition (the owner's equipment brief, 23 Dec 2026). PROPOSED [P], for the owner to approve: the bow's accuracy, strength and Attack level (the shod staff's numbers, at level 1), and the arrows' recipe and price.",
   "recipes": [{"station": "workbench", "in": [["planks", 2], ["cloth", 1]], "out": "hunting_bow", "skill": "Carpentry", "level": 5, "xp": 40},
-    {"station": "workbench", "in": [["planks", 1]], "out": "arrow", "out_n": 10, "skill": "Carpentry", "level": 5, "xp": 10}],
+    {"station": "workbench", "in": [["planks", 1]], "out": "arrow", "out_n": 10, "skill": "Carpentry", "level": 5, "xp": 10},
+    {"station": "workbench", "in": [["planks", 1], ["cloth", 1]], "out": "snare", "out_n": 2, "skill": "Crafting", "level": 10, "xp": 14}],
   "shop_buy": {"omar": {"hunting_bow": 120, "arrow": 2}},
+  "_snare": "Hunting, phase 2 (approved by the owner, 23 Dec 2026, from docs/HUNTING-SNARES-BRIEF.md). minutes: the game's clock until it holds something. It then holds until the end of the day after. runs: three crossings by each trail; fresh: which of them has new tracks, for seven days and the eight three-hour parts of each. A snared trail cannot be hunted another way.",
+  "snare": {"level": 25, "most": 3, "minutes": 180, "set": 1.6, "reach": 0.9, "beast": "hare", "fresh": ["01202120", "20110212", "12021021", "02102012", "21012201", "10220110", "02121020"],
+    "runs": {"trail_1":[[12.88,-49.28],[8.23,-45.5],[9.31,-48.69]],"trail_2":[[-8.2,-42],[-10.55,-38.49],[-10.55,-45.51]],"trail_3":[[6.58,-59.66],[0.33,-60.98],[3.5,-63.77]],"desert_trail_1":[[86.97,41.99],[85.9,44.89],[83.02,45.27]],"desert_trail_2":[[111.66,48.58],[109.31,43.31],[115.01,43.69]]}},
   "wait": {"near": 4, "far": 9, "leave": 18, "_scent": "the trail is downwind when it lies within this many degrees of the way the wind blows", "scent": 55, "calm": 0.5, "rise": 0.9, "fall": 0.3, "input": 0.2, "turn": 0.15, "pace": 0.95, "window": 1.0},
   "bow": {"reach": 0.9, "draw": 0.9, "round": 2.0, "steady": [0.5, 1.2], "tire": 7, "back": 1.4},
   "beasts": {"game_trail": "deer", "desert_trail": "gazelle"},
@@ -50,6 +55,10 @@
       {"signs":[[109.35,43.57],[106.32,42.85],[103.21,44.14]],"false":[[110.47,49.26],[110.14,40.56],[108.08,45.72]],"at":[96.37,45.62]}]}
   },
   "lines": {
+    "hunt_snare_item": [["", "[PLACEHOLDER — Examining a snare.]"]],
+    "hunt_snare_set": [["", "[PLACEHOLDER — The snare is set on the fresh run. Come back in about three hours.]"]],
+    "hunt_snare_empty": [["", "[PLACEHOLDER — The snare was left too long and is empty.]"]],
+    "hunt_took_snare": [["", "[PLACEHOLDER — The take is made from a snare.]"]],
     "hunters_lesson_accept": [["Salim", "[PLACEHOLDER — Salim explains the wait: taking a stand, minding the wind, keeping still.]"]],
     "hunt_startled": [["Salim", "[PLACEHOLDER — Salim, during the lesson, when the player has startled an animal.]"]],
     "hunt_salim_bow": [["Salim", "[PLACEHOLDER — Salim, after the lesson: a bow is another way, and where to find one.]"]],
