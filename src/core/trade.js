@@ -26,7 +26,7 @@ export const tradeRules = {
   canBuy(shop, id, n) { const p = this.buyPrice(shop, id); return p ? Math.max(0, Math.min(n, Math.floor(this.s.coins / p), this.space(id))) : 0; },
   buy(shop, id, n) { const k = this.canBuy(shop, id, n), p = this.buyPrice(shop, id); if (k < 1) { this.banner(this.s.coins < p ? `Not enough coins: that is ${p}, and you have ${this.s.coins}.` : 'Your pack is full.'); return 0; } this.s.coins -= p * k; this.add(id, k); const b = (this.s.paid ||= {})[id] ||= { n: 0, cost: 0 }; b.n += k; b.cost += p * k; this.banner(`Bought ${k} x ${this.name(id)} for ${p * k} coins.`); this.checkQuests(); this.emit('change'); return k; },
   surging(shop, id) { const u = this.s.surge; return !!(this.s.flags.town_open && u && u.shop === shop && u.item === id && this.s.day <= u.until); },
-  newDay() { if (this.s.flags.town_open && (!this.s.surge || this.s.day > this.s.surge.until)) this.rollSurge(); },
+  newDay() { this.basketDay(); if (this.s.flags.town_open && (!this.s.surge || this.s.day > this.s.surge.until)) this.rollSurge(); },
   rollSurge() {
     const S = this.s, shops = ['omar', ...['port', 'oasis'].filter(g => S.gates[g]), ...(S.flags.town_open ? ['town'] : []), ...(S.gates.forest ? ['forest'] : [])], r = new GodotRng(S.day * 7919 + 101), shop = shops[r.range(0, shops.length - 1)], goods = this.D.surgeGoods[shop];
     S.surge = { shop, item: goods[r.range(0, goods.length - 1)], until: S.day + this.D.tuning.SURGE_DAYS - 1 }; this.note(this.marketNews());

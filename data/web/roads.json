@@ -1,5 +1,9 @@
 {
   "_note": "Combat in the world (the owner's brief, part two, approved as proposed on 23 Dec 2026, docs/COMBAT-BRIEF.md): highwaymen, the sparring ground, trouble jobs, beasts at the work, and escorts. Nothing here rolls. Every place, hour, price and strength is written in these tables. Nobody dies. Captain Sulayman's name, look and post are the owner's (23 Dec 2026). Every spoken line is the owner's to supply.",
+  "_basket": "The owner's lines 475 and 476 promise the garden's first basket when it bears: the giver has it ready this many days after the pay, every time the job is done (24 Dec 2026).",
+  "items": {
+    "garden_basket": {"name": "Garden basket", "short": "Basket", "color": [0.72, 0.5, 0.27], "food": 100, "gift": true, "noLedger": true, "examine": "A basket from Abu Omar's garden. Eating it restores 100 Resolve."}
+  },
   "hold_every": 0.8,
   "morning": 300,
   "highwaymen": [
@@ -24,7 +28,7 @@
   "jobs": [
     {"id": "pasture", "name": "Wolves at the pasture", "giver": "tariq", "where": "the livestock pen in the Fields", "at": [-6, 57], "foes": ["wolf", "wolf"], "pay": 80, "gate": "", "quiets": ["pen"]},
     {"id": "wheat", "name": "A boar in the wheat", "giver": "abu_khalid", "where": "the wheat plots in the Fields", "at": [4, 44.2], "foes": ["boar"], "pay": 70, "gate": "", "quiets": ["wheat"]},
-    {"id": "garden", "name": "A boar by the garden fence", "giver": "abu_omar", "where": "Abu Omar's side of the Fields", "at": [52, 54], "foes": ["boar"], "pay": 70, "gate": ""},
+    {"id": "garden", "name": "A boar by the garden fence", "giver": "abu_omar", "where": "Abu Omar's side of the Fields", "at": [52, 54], "foes": ["boar"], "pay": 70, "gate": "", "basket": {"name": "The garden's first basket", "item": "garden_basket", "days": 3}},
     {"id": "carter", "name": "An enforcer and the carter", "giver": "", "where": "the Port road", "at": [82, 3.2], "foes": ["enforcer"], "pay": 90, "gate": "port"},
     {"id": "pass", "name": "Two enforcers on the Pass", "giver": "uthman", "where": "the bend in the Pass", "at": [50.5, -48.5], "foes": ["enforcer", "enforcer"], "pay": 150, "gate": "pass"},
     {"id": "path", "name": "Wolves on the forest path", "giver": "salim", "where": "the south end of the Deep Forest", "at": [2.6, -31], "foes": ["wolf", "wolf"], "pay": 100, "gate": "forest"},

@@ -67,8 +67,13 @@ export const roadRules = {
   foeText(l) { const n = {}; for (const k of l) n[k] = (n[k] || 0) + 1; return Object.entries(n).map(([k, c]) => `${c} ${k === 'wolf' && c > 1 ? 'wolves' : k + (c > 1 ? 's' : '')}`).join(' and '); },
   jobAsk(j) { this.keepWay(); this.talkNpc = null; this.asked = j.id; this.askChoice(`${j.name}. Against you: ${this.foeText(j.foes)}.`, [{ value: 'hold', label: 'Hold your ground' }, { value: '', label: 'Step back' }], v => { if (v) this.startFight(j.foes, 'job', { at: j.at, who: j.id }); }); },
   jobEnd(F, how) { const j = this.jobOf(F.who); if (how !== 'held') return this.banner('You step back. The job is still yours, and you are unhurt.'); this.s.jobs.st[j.id] = 'held'; for (const b of j.quiets || []) this.hush(b); this.banner(`${j.name}: done. Go to ${j.giver ? this.npcName(j.giver) : 'the notice board'} for your pay.`); },
-  jobPay(id) { const j = this.jobOf(id); if (this.s.jobs.st[id] !== 'held') return false; this.s.jobs.st[id] = 'done'; if (this.s.track === 'job:' + id) delete this.s.track; this.say(this.linesOf(`job_${id}_done`), {}, () => this.reward(j.name, { coins: j.pay, xp: {} }, 'job')); this.autosave(); return true; },
-  jobTalk(npc) { const j = this.jobsIn('held').find(j => j.giver === npc); return !!j && this.jobPay(j.id); },
+  jobPay(id) { const j = this.jobOf(id); if (this.s.jobs.st[id] !== 'held') return false; this.s.jobs.st[id] = 'done'; if (j.basket) this.s.basket[id] ??= this.s.day + j.basket.days; if (this.s.track === 'job:' + id) delete this.s.track; this.say(this.linesOf(`job_${id}_done`), {}, () => this.reward(j.name, { coins: j.pay, xp: {} }, 'job')); this.autosave(); return true; },
+  /** What a giver promised for later, and the day it is ready: a job with a basket has one waiting some days after the pay. */
+  basketFor(npc) { return this.D.roads.jobs.find(j => j.giver === npc && this.s.basket[j.id] <= this.s.day); },
+  basketText(j) { const d = this.s.basket[j.id]; return d <= this.s.day ? `${j.basket.name} is ready. Go to ${this.npcName(j.giver)}.` : `${j.basket.name} will be ready on Day ${d}.`; },
+  basketDay() { for (const j of this.D.roads.jobs) if (this.s.basket[j.id] === this.s.day) this.note(this.basketText(j)); },
+  basketTake(j) { const items = { [j.basket.item]: 1 }; delete this.s.basket[j.id]; this.give(items); this.emit('event', { name: j.basket.name, coins: 0, xp: {}, items }); this.emit('change'); this.autosave(); return true; },
+  jobTalk(npc) { const b = this.basketFor(npc); if (b) return this.basketTake(b); const j = this.jobsIn('held').find(j => j.giver === npc); return !!j && this.jobPay(j.id); },
 
   // ---------------------------------------------------------------- beasts at the work
   /** Every place an animal comes to: the pen, the wheat, and the guarded ground in the Deep Forest. */

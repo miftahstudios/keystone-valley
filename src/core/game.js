@@ -31,7 +31,7 @@ export class Game {
       xp: Object.fromEntries([...D.skills, D.steward.skill].map(k => [k, 0])), inv: Array(INV).fill(null), bank: {}, bankTab: {}, coins: 0, qp: 0, worn: {},
       quests: Object.fromEntries([...D.questOrder, ...D.miniOrder].map(q => [q, { state: 'not_started', stage: 0, n: 0 }])), choices: {}, flags: {}, gates: {}, seen: {}, works: {}, surveys: [],
       stage: 0, upgrades: [], board: {}, masters: {}, commissions: {}, home: [], kitchen: false, plots: {}, caravan: null, claimed: [], bestWave: 0, ammo: 0, snares: {}, surge: null, roll: {}, presets: {}, daily: {}, marks: [], found: {}, tally: {}, record: {}, tasks: {}, tiers: {}, letters: { now: '', step: 0, done: {} }, ladder: {}, fits: {}, wardrobe: { sets: {}, pieces: {} }, awards: {}, events: {}, annex: {}, guests: {}, posts: {}, pals: {}, pal: '', bond: {}, delve: { open: 0, oil: 0, works: {}, marks: {}, finds: {}, back: {}, lit: {}, silt: { week: -1, done: [] } },
-      bg: '', calling: {}, gifts: {}, favours: {}, known: {}, scenes: {}, hungry: false, alloc: null, road: { met: {}, cleared: {}, passed: {} }, spar: { day: 0, nerve: 0, guard: 0, met: false, taught: false }, jobs: { week: -1, up: [], st: {} }, quiet: {}, walk: null, walks: {}, steward: { open: 0, parts: 0, built: {}, care: {}, tools: [], marks: {} }, mode: 'standard', one: false,
+      bg: '', calling: {}, gifts: {}, favours: {}, known: {}, scenes: {}, hungry: false, alloc: null, road: { met: {}, cleared: {}, passed: {} }, spar: { day: 0, nerve: 0, guard: 0, met: false, taught: false }, jobs: { week: -1, up: [], st: {} }, basket: {}, quiet: {}, walk: null, walks: {}, steward: { open: 0, parts: 0, built: {}, care: {}, tools: [], marks: {} }, mode: 'standard', one: false,
       pos: [3, 10], rng: 20261222, played: 0,
     };
     this.p = { x: 3, z: 10, dir: Math.PI / 2, path: [], target: null, verb: null, moving: false };
@@ -43,7 +43,7 @@ export class Game {
   start({ name, cls, look, bg = '', mode = 'standard', one = false }) { this.reset(); Object.assign(this.s, { name: (name || 'Traveller').slice(0, 18), cls, look, bg, mode, one }); this.emit('change'); this.say(this.D.lines['_play_intro#0']); }
   save() { const at = this.cave ? PLACE : this.p; this.s.pos = [Math.round(at.x * 100) / 100, Math.round(at.z * 100) / 100]; const s = JSON.parse(JSON.stringify(this.s)); if (this.fight?.context === 'spar') s.resolve = this.fight.keep; return s; }
   load(save) {
-    const s = migrate(save, this.D); this.reset(); this.s = Object.assign(this.s, s); const D = this.D;
+    const s = migrate(save, this.D); this.reset(); this.s = Object.assign(this.s, s); const D = this.D; if (!save.basket) for (const j of D.roads.jobs) if (j.basket && this.s.jobs.st[j.id] === 'done') this.s.basket[j.id] = this.s.day + j.basket.days; // paid before baskets came in
     for (const k of [...D.skills, D.steward.skill]) this.s.xp[k] ??= 0;
     for (const q of [...D.questOrder, ...D.miniOrder]) this.s.quests[q] ??= { state: 'not_started', stage: 0, n: 0 };
     [this.p.x, this.p.z] = this.s.pos; this.walk();
@@ -231,8 +231,8 @@ export class Game {
   }
 
   // ---------------------------------------------------------------- walking and doing
-  /** Walking by keyboard: a direction to hold, or nothing. It takes over from whatever was under way. */
-  steer(x = 0, z = 0) { const d = Math.hypot(x, z); if (!d || this.busy()) { this.p.steer = null; return; } if (!this.p.steer) this.stop(); this.p.steer = [x / d, z / d]; }
+  /** Walking by keyboard or thumb: a direction to hold and how much of the walking pace, or nothing. It takes over from whatever was under way. */
+  steer(x = 0, z = 0, k = 1) { const d = Math.hypot(x, z); if (!d || !(k > 0) || this.busy()) { this.p.steer = null; return; } if (!this.p.steer) this.stop(); const s = this.p.steer ||= [0, 0, 1]; s[0] = x / d; s[1] = z / d; s[2] = Math.min(1, k); }
   /** One frame of that walk, in small steps, sliding along whatever stands in the way. */
   tickSteer(left) {
     const p = this.p, G = this.here.grid, [ux, uz] = p.steer, body = (x, z) => [[-1, -1], [-1, 1], [1, -1], [1, 1]].filter(([a, b]) => G.blocked(x + a * .15, z + b * .15)).length; p.dir = Math.atan2(uz, ux);
@@ -313,7 +313,7 @@ export class Game {
   /** Idris counts six posts, and the walking speed comes from those. The far posts in the Oasis and Forest are counted apart. */
   surveyed() { const six = Object.keys(this.D.surveys), has = l => l.filter(id => this.s.surveys.includes(id)).length, n = has(six); return { n, of: six.length, all: n >= six.length, far: has(this.D.farSurveys), farOf: this.D.farSurveys.length }; }
   tickWalk(dt) {
-    const p = this.p; let left = this.speed * dt; p.moving = false; if (this.fight || this.talk) { p.steer = null; return; } if (p.steer) this.tickSteer(left);
+    const p = this.p; let left = this.speed * dt; p.moving = false; if (this.fight || this.talk) { p.steer = null; return; } if (p.steer) this.tickSteer(left * p.steer[2]);
     while (left > 0 && p.path.length) {
       const [x, z] = p.path[0], dx = x - p.x, dz = z - p.z, d = Math.hypot(dx, dz); if (d > 1e-4) p.dir = Math.atan2(dz, dx); p.moving = true;
       if (d <= left) { p.x = x; p.z = z; left -= d; p.path.shift(); } else { p.x += dx / d * left; p.z += dz / d * left; left = 0; }

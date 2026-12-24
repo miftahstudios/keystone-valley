@@ -21,7 +21,7 @@ export const dayRules = {
   wanted() {
     const D = this.D, n = new Set(); for (const q of this.offers()) n.add(D.quests[q].giver); for (const q of D.miniOrder) if (this.open(q)) n.add(D.quests[q].giver);
     for (const q of this.active()) { const st = this.stageOf(q); n.add(st.npc); n.add(st.refill?.npc); n.add(st.target); n.add(D.quests[q].giver); if (st.flag === 'zabiha') n.add('abdullah'); }
-    const l = this.letterStep(); if (l?.npc) n.add(l.npc); for (const [k, f] of Object.entries(D.cistern.finds)) if (this.s.delve.finds[k] && !this.s.delve.back[k]) n.add(f.owner); for (const j of this.jobsIn('held')) if (j.giver) n.add(j.giver); return n;
+    const l = this.letterStep(); if (l?.npc) n.add(l.npc); for (const [k, f] of Object.entries(D.cistern.finds)) if (this.s.delve.finds[k] && !this.s.delve.back[k]) n.add(f.owner); for (const j of this.jobsIn('held')) if (j.giver) n.add(j.giver); for (const j of D.roads.jobs) if (j.giver && this.basketFor(j.giver)) n.add(j.giver); return n;
   },
 
   // ---------------------------------------------------------------- the written day

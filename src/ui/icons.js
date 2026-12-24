@@ -67,6 +67,7 @@ function draw(c, id, it, col, her) {
     case 'cist_drawknife': B(8, 14, 20, 6); L(css(C.wood), 3.6, 7, 15, 7, 25); return L(css(C.wood), 3.6, 29, 15, 29, 25);
     case 'lime_plaster': P(6, 28, 12, 14, 18, 10, 25, 15, 31, 28); f(col); return s(C.stoneD);
     case 'shells': for (const [x, y, r] of [[12, 20, 7], [24, 22, 5.5]]) { c.beginPath(); c.arc(x, y + 4, r, Math.PI, 0); c.lineTo(x, y + 7); c.closePath(); f(col); s(); for (const k of [-.6, 0, .6]) L(lo, .8, x, y + 6, x + k * r, y - r * .5 + 4); } return;
+    case 'garden_basket': for (const [x, y, r, k] of [[12, 14, 4.6, '#b8472f'], [18, 11.5, 5, '#6f9a3e'], [24.5, 14, 4.6, '#d79a35']]) { O(x, y, r); f(k); s('#3a2a1c'); } P(6, 16, 30, 16, 26.5, 29, 9.5, 29); f(col); s(); for (const y of [20, 24.5]) L(lo, 1.4, 7.5, y, 28.5, y); for (const x of [13, 18, 23]) L(lo, 1.2, x, 17, x, 28.5); return;
     case 'road_meal': B(8, 13, 20, 15, C.rope); L(C.dark, 1.6, 8, 20, 28, 20); return L(C.dark, 1.6, 18, 13, 18, 28);
     case 'wood_bed': B(6, 12, 24, 14, C.wood); B(8, 14, 20, 9, hex('#4f7a55')); return B(8, 13, 6, 10, C.white);
     case 'wood_table': case 'wood_stool': B(6, 13, 24, 5); L(C.dark, 3, 10, 19, 10, 28); return L(C.dark, 3, 26, 19, 26, 28);

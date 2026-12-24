@@ -13,7 +13,7 @@ export const kitRules = {
   presetWants(which) {
     const mine = this.s.presets[which]; if (mine) return mine; const D = this.D, has = id => this.have(id);
     if (which === 'forge') return Object.fromEntries(['copper_ore', 'iron_ore', 'copper_bar', 'iron_bar', 'steel_bar', 'planks'].filter(has).map(k => [k, 28]));
-    const food = Object.keys(D.items).filter(k => D.items[k].food && has(k)).sort((a, b) => D.items[b].food - D.items[a].food)[0]; return { ...(food ? { [food]: 12 } : {}), ...(has('herb_tea') ? { herb_tea: 2 } : {}) };
+    const food = Object.keys(D.items).filter(k => D.items[k].food && !D.items[k].gift && has(k)).sort((a, b) => D.items[b].food - D.items[a].food)[0]; return { ...(food ? { [food]: 12 } : {}), ...(has('herb_tea') ? { herb_tea: 2 } : {}) };
   },
   keepPreset(which) { const o = {}; for (const s of this.s.inv) if (s && !this.D.items[s[0]].kept) o[s[0]] = (o[s[0]] || 0) + s[1]; if (!Object.keys(o).length) return this.banner('Your pack is empty. Fill it the way you want it first.'); this.s.presets[which] = o; this.banner(`Kept. "${PRESETS[which]}" now packs ${this.text(o)}.`); this.emit('change'); },
   usePreset(which) {
