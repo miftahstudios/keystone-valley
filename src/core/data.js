@@ -121,9 +121,12 @@ export function buildData(raw) {
   return D;
 }
 
+/** One file. A host can refuse or cut short a file for a moment, so it is asked for again after each of these waits, in milliseconds, past any copy the browser kept. */
+export async function fetchJson(url, waits = [400, 1200, 3000]) {
+  for (let n = 0; ; n++) try { const r = await fetch(url, n ? { cache: 'reload' } : undefined); if (!r.ok) throw new Error(`${r.status}`); return await r.json(); }
+  catch (e) { if (n >= waits.length) throw new Error(`${url}: ${e.message}`); await new Promise(done => setTimeout(done, waits[n])); }
+}
 /** Browser loader; Node tests read the same files from disk (tests/load.mjs). */
-export async function fetchData(base = 'data/') {
-  const raw = {};
-  await Promise.all(FILES.map(async f => { const r = await fetch(`${base}${f}.json`); if (!r.ok) throw new Error(`${f}.json: ${r.status}`); raw[f] = await r.json(); }));
-  return buildData(raw);
+export async function fetchData(base = 'data/', waits) {
+  const raw = {}; await Promise.all(FILES.map(async f => { raw[f] = await fetchJson(`${base}${f}.json`, waits); })); return buildData(raw);
 }

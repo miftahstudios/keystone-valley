@@ -7,7 +7,24 @@
 <meta name="description" content="A gentle game of gathering, craft and trade, and of restoring a valley's masjid.">
 <title>Keystone Valley</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/game.css">
+<script>
+  // A script or the style sheet that will not load: the page opens itself again, twice at most, and then says so. src/main.js handles the data files, and says so here too.
+  var opening = {
+    key: 'keystone-valley:again',
+    clear: function () { if (this.on) return; try { sessionStorage.removeItem(this.key); } catch (e) { } },
+    again: function (say) {
+      if (this.on) return; var n = 2; try { var k = +(sessionStorage.getItem(this.key) || 0); if (location.protocol !== 'file:') { sessionStorage.setItem(this.key, k + 1); n = k; } } catch (e) { }
+      if (n < 2) { this.on = true; setTimeout(function () { location.reload(); }, 1000 * (n + 1)); } else if (say) this.fail('');
+    },
+    fail: function (why) {
+      this.clear(); var f = document.getElementById('front'), p = document.createElement('p'), folder = location.protocol === 'file:'; p.className = 'wait'; p.style.cssText = 'max-width:46ch;padding:1rem'; p.setAttribute('role', 'alert'); f.hidden = false; f.textContent = '';
+      p.append(folder ? 'The valley would not open. You opened index.html straight from a folder: start it with Play.cmd instead, because browsers only run the game from a web address.' : 'The valley would not open. Reload the page to try again. Your saved games are not affected.');
+      if (!folder) { var b = document.createElement('button'); b.className = 'btn'; b.textContent = 'Reload'; b.onclick = function () { location.reload(); }; p.append(document.createElement('br'), document.createElement('br'), b); }
+      if (why) p.append(document.createElement('br'), document.createElement('br'), why); f.append(p);
+    }
+  };
+</script>
+<link rel="stylesheet" href="css/game.css" onerror="opening.again(false)">
 </head>
 <body>
 <canvas id="world" aria-label="The valley. Click or tap the ground to walk, or a thing to use it."></canvas>
@@ -33,6 +50,6 @@
 <div id="night" aria-hidden="true"><p></p></div>
 <div id="front"><p class="wait">Opening the valley…</p></div>
 <noscript><p class="wait">Keystone Valley needs JavaScript to run.</p></noscript>
-<script type="module" src="src/main.js"></script>
+<script type="module" src="src/main.js" onerror="opening.again(true)"></script>
 </body>
 </html>

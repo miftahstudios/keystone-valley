@@ -8,4 +8,5 @@ try {
       if (ui.playing) { scene.titled = false; if (!ui.sleeping && !ui.photo.on && !(ui.win && ['settings', 'map'].includes(ui.win.panel))) g.tick(dt); ui.frame(dt); sound.tick(dt, g); } else { wander += dt; g.tickPeople(dt); g.p.x = (innerWidth > 760 ? -6 : 0) + Math.sin(wander * .05) * 1.5; g.p.z = -9.5 + Math.sin(wander * .037); scene.titled = true; }
       const dressed = scene.stage?.tick(dt, scene.reduced); if (ui.playing || !dressed) scene.draw(ui.photo.on ? 0 : dt); } catch (e) { if (!frame.said) { frame.said = 1; console.error(e); } } requestAnimationFrame(frame); }; requestAnimationFrame(frame);
   if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) window.kv = { g, scene, ui, sound, D }; // for testing on this computer only
-} catch (e) { console.error(e); front.innerHTML = '<p class="wait" style="max-width:46ch;padding:1rem">The valley would not open. If you opened index.html straight from a folder, start it with Play.cmd instead: browsers only run the game from a web address. <br><br></p>'; front.querySelector('p').append(String(e.message || e)); }
+  opening.clear();
+} catch (e) { console.error(e); opening.fail(String(e.message || e)); } // opening is in index.html, so that it is there when this file is not
