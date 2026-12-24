@@ -4,8 +4,8 @@ export function paceTable(xp, P) { const at = l => P.hours * ((l - 1) / 98) ** P
 export const paceRules = {
   /** How many times its written XP one piece of work in this skill is worth now. */
   rate(skill) { const P = this.D.pace, B = P?.base[skill]; if (!B) return 1; const l = Math.min(99, this.level(skill)), b = B.length ? B[0] + (B[1] - B[0]) * (l - 1) / 98 : B; return P.table[l] / (b * 1000) * P.dial * (P.modes[this.s.mode] ?? 1); },
-  /** What a piece of work pays now, trade and background counted: for the panels to print. */
-  pays(skill, xp) { const v = xp * this.rate(skill) * this.aptitude(skill); return v < 10 ? Math.round(v * 10) / 10 : Math.round(v); },
+  /** What a piece of work pays now, trade, background and work clothes counted: for the panels to print. */
+  pays(skill, xp) { const v = xp * this.rate(skill) * this.aptitude(skill) * this.dressed(skill); return v < 10 ? Math.round(v * 10) / 10 : Math.round(v); },
   /** XP for work. A part of a point is kept, so that small jobs lose nothing to rounding. */
-  learn(skill, xp) { this.bondWork(skill); if (!this.D.pace?.base[skill]) return this.gain(skill, xp); const p = this.s.part ||= {}, v = xp * this.rate(skill) * this.aptitude(skill) + (p[skill] || 0), n = Math.floor(v + 1e-9); p[skill] = v - n; if (n > 0) this.gain(skill, n, true); },
+  learn(skill, xp) { this.bondWork(skill); if (!this.D.pace?.base[skill]) return this.gain(skill, xp); const p = this.s.part ||= {}, v = xp * this.rate(skill) * this.aptitude(skill) * this.dressed(skill) + (p[skill] || 0), n = Math.floor(v + 1e-9); p[skill] = v - n; if (n > 0) this.gain(skill, n, true); },
 };

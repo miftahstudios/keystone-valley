@@ -33,7 +33,7 @@ export const kitRules = {
     const m = this.D.marks[e.id]; if (this.s.marks.includes(e.id)) return this.emit('examine', m.text); if (this.level('Scholarship') < m.level) return this.banner(`The mark is worn. Reading it needs Scholarship ${m.level}.`);
     this.s.marks.push(e.id); this.emit('examine', m.text); this.gain('Scholarship', m.xp); this.note(`Builders' marks read: ${this.s.marks.length} of ${Object.keys(this.D.marks).length}.`); this.event('mark'); this.emit('change'); this.autosave();
   },
-  orderBlock(o) { if (this.level('Trading') < o.level) return `Needs Trading ${o.level}.`; if (this.today('order:' + o.id)) return 'Filled today. It is open again tomorrow.'; const m = this.missing({ [o.item]: o.n }); return m.length ? `Still needed: ${m.join(', ')}.` : ''; },
+  orderBlock(o) { const k = o.skill || 'Trading'; if (this.level(k) < o.level) return `Needs ${k} ${o.level}.`; if (this.today('order:' + o.id)) return 'Filled today. It is open again tomorrow.'; const m = this.missing({ [o.item]: o.n }); return m.length ? `Still needed: ${m.join(', ')}.` : ''; },
   orderPay(o) { return Math.round(o.coins * (this.power('port', 3) ? 1.1 : 1)); },
   fillOrder(id) { const o = this.D.orders.find(x => x.id === id), why = this.orderBlock(o); if (why) { this.banner(why); return false; } this.remove(o.item, o.n); this.s.daily['order:' + id] = this.s.day; const pay = this.orderPay(o); this.s.coins += pay; this.learn('Trading', o.xp); this.banner(`Order filled: ${o.n} ${this.lower(o.item)} for ${pay} coins.`); this.emit('coins', pay); this.event('standing:' + id); this.emit('change'); this.autosave(); return true; },
 };

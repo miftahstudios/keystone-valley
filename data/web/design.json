@@ -1,5 +1,6 @@
 {
  "_note": "New design numbers for the browser build. Everything here is PROPOSED [P] by the builder where the design data has no answer: how the five regional building materials are made, the work spots, and the caravan-defence quest step. Numbers that are Godot's say so.",
+ "equip": {"_note": "The owner's equipment brief, 23 Dec 2026: an eleventh slot for arrows, and the weapons that take both hands.", "ammo_after": "weapon", "two_handed": ["wooden_staff", "shod_staff", "folded_staff", "hunting_bow"]},
  "items": {
   "shells": {"name": "Shells", "short": "Shells", "color": [0.93, 0.87, 0.78], "examine": "Broken shells from the Port's shore. Burnt in the kiln, they make lime."},
   "oak_timber": {"name": "Old-oak timber", "short": "Oak log", "color": [0.32, 0.24, 0.16], "examine": "The heart of a felled old oak, too big to saw at a bench. It is hewn on the forest trestle."}

@@ -1,11 +1,11 @@
 // Item pictures, drawn in code and kept as small images.
 import { C, css, hex, lift, mul } from '../render/pen.js';
 const cache = new Map();
-export function icon(D, id) {
-  if (cache.has(id)) return cache.get(id); const n = 72, cv = document.createElement('canvas'); cv.width = cv.height = n; const c = cv.getContext('2d', { willReadFrequently: true }); c.scale(n / 36, n / 36); c.lineCap = c.lineJoin = 'round'; const it = D.items[id], col = it.color || [.6, .6, .6];
-  c.fillStyle = 'rgba(8,12,18,.28)'; c.beginPath(); c.ellipse(18, 30, 11, 2.6, 0, 0, 7); c.fill(); draw(c, id, it, col); const u = cv.toDataURL(); cache.set(id, u); return u;
+export function icon(D, id, her = false) { const key = her && D.items[id]?.nameHer ? id + ':her' : id;
+  if (cache.has(key)) return cache.get(key); const n = 72, cv = document.createElement('canvas'); cv.width = cv.height = n; const c = cv.getContext('2d', { willReadFrequently: true }); c.scale(n / 36, n / 36); c.lineCap = c.lineJoin = 'round'; const it = D.items[id], col = it.color || [.6, .6, .6];
+  c.fillStyle = 'rgba(8,12,18,.28)'; c.beginPath(); c.ellipse(18, 30, 11, 2.6, 0, 0, 7); c.fill(); draw(c, id, it, col, key !== id); const u = cv.toDataURL(); cache.set(key, u); return u;
 }
-function draw(c, id, it, col) {
+function draw(c, id, it, col, her) {
   const f = (k, a) => { c.fillStyle = typeof k === 'string' ? k : css(k, a); c.fill(); }, s = (k = mul(col, .45), w = 1.1) => { c.strokeStyle = typeof k === 'string' ? k : css(k); c.lineWidth = w; c.stroke(); }, P = (...p) => { c.beginPath(); for (let i = 0; i < p.length; i += 2) i ? c.lineTo(p[i], p[i + 1]) : c.moveTo(p[i], p[i + 1]); c.closePath(); }, O = (x, y, a, b = a, r = 0) => { c.beginPath(); c.ellipse(x, y, a, b, r, 0, 7); }, L = (k, w, ...p) => { c.beginPath(); for (let i = 0; i < p.length; i += 2) i ? c.lineTo(p[i], p[i + 1]) : c.moveTo(p[i], p[i + 1]); s(k, w); }, B = (x, y, w, h, k = col) => { c.beginPath(); c.roundRect(x, y, w, h, 1.6); f(k); s(mul(k, .5)); };
   const hi = lift(col, .35), lo = mul(col, .7);
   if (/_axe$/.test(id)) { L(C.wood, 3, 12, 30, 21, 8); P(17, 7, 27, 5, 30, 14, 20, 15); f(col); s(); return L(hi, 1.2, 27, 6, 29.4, 13); }
@@ -15,6 +15,8 @@ function draw(c, id, it, col) {
   if (/_ore$/.test(id) || ['stone', 'cut_stone', 'clay'].includes(id)) { if (id === 'cut_stone') { B(7, 13, 22, 14); P(7, 14, 11, 9, 32, 9, 29, 14); f(hi); return s(); } const k = /_ore/.test(id) ? hex('#8c8478') : col; P(6, 26, 9, 14, 17, 9, 26, 12, 31, 25, 20, 29); f(k); s(mul(k, .5)); P(9, 14, 17, 9, 18, 17, 11, 20); f(lift(k, .3)); if (/_ore/.test(id)) for (const [x, y] of [[14, 22], [21, 16], [24, 23], [17, 13]]) { O(x, y, 2.1, 1.6); f(col); } return; }
   switch (id) {
     case 'logs': case 'hardwood': case 'oak_timber': case 'old_oak_beam': case 'beam': for (const [x, y] of id === 'beam' || id === 'old_oak_beam' ? [[7, 13]] : [[5, 19], [9, 10]]) { B(x, y, 22, 8.5); O(x + 22, y + 4.2, 3, 4.2); f(lift(col, .45)); s(); O(x + 22, y + 4.2, 1.2, 1.9); s(lo, .8); } return;
+    case 'hunting_bow': c.beginPath(); c.moveTo(11, 5); c.quadraticCurveTo(31, 9, 24, 18); c.quadraticCurveTo(31, 27, 11, 31); s(C.dark, 4.4); s(col, 2.8); return L(C.white, 1, 11, 5, 11, 31);
+    case 'arrow': for (const x of [-6, 0, 6]) { L(col, 1.8, 10 + x, 29, 24 + x * .6, 8); L(C.white, 3.2, 10 + x, 29, 12.4 + x * .93, 25.4); P(24 + x * .6 + 2, 4.6, 24 + x * .6 + 2.2, 9.6, 24 + x * .6 - 2.4, 8); f(C.iron); } return;
     case 'planks': for (const [x, y] of [[5, 21], [7, 15], [5, 9]]) { B(x, y, 25, 5); L(lo, .8, x + 4, y + 2.5, x + 20, y + 2.5); } return;
     case 'frame': c.beginPath(); c.rect(8, 7, 20, 21); s(C.dark, 5); s(col, 3.2); return L(col, 2.6, 8, 28, 28, 7);
     case 'bread': O(18, 19, 12, 7.5); f(col); s(); for (const x of [12, 17, 22]) L(lift(col, .6), 1.6, x, 15, x + 2.5, 21); return;
@@ -69,9 +71,12 @@ function draw(c, id, it, col) {
     case 'wood_table': case 'wood_stool': B(6, 13, 24, 5); L(C.dark, 3, 10, 19, 10, 28); return L(C.dark, 3, 26, 19, 26, 28);
     case 'wardrobe': case 'wood_shelves': case 'kitchen_dresser': B(8, 6, 20, 24); for (const y of [13, 21]) L(C.dark, 1.6, 9, y, 27, y); for (const x of [12, 16, 21]) L(css(C.brass), 2.4, x, 8.5, x, 12); return;
   }
-  if (it.slot === 'cape') { P(12, 6, 24, 6, 30, 30, 6, 30); f(col); s(); return L(C.brass, 1.8, 12, 7, 24, 7); }
+  if (it.slot === 'cape') { P(12, 6, 24, 6, 30, 30, 6, 30); f(col); s(); return L(it.trim || C.brass, it.trim ? 3 : 1.8, ...(it.trim ? [7, 28, 29, 28] : [12, 7, 24, 7])); }
+  if (it.fit) { const t = it.top, over = it.cut; if (it.slot === 'head') { if (over.hat === 'band') { c.beginPath(); c.ellipse(18, 18, 13, 6, 0, 0, 7); s(col, 5); return L(col, 4, 29, 20, 32, 29); } if (over.hat === 'brim') { c.beginPath(); c.ellipse(18, 24, 15, 4.5, 0, 0, 7); f(col); s(); } c.beginPath(); c.arc(18, 22, 9.5, Math.PI, 0); c.closePath(); f(col); s(); if (over.hat === 'wrap') { for (const y of [22, 17.5, 14]) L(y === 17.5 ? lo : col, 4, y / 2 - 2, y, 38 - y / 2, y - 1.5); return; } return L(t, 3, 9, 21, 27, 21); }
+    if (it.slot === 'body') { P(11, 7, 15, 9, 21, 9, 25, 7, 33, 17, 29, 21, 26, 17, 26, 32, 10, 32, 10, 17, 7, 21, 3, 17); f(col); s(); if (over.over === 'vest') { P(11, 8, 16, 9, 15, 26, 10, 26); f(t); P(25, 8, 20, 9, 21, 26, 26, 26); return f(t); } if (over.over === 'apron') { P(14, 12, 22, 12, 24, 30, 12, 30); return f(t); } return L(t, 4, 10, 21, 26, 21); } }
   if (it.slot === 'head') { c.beginPath(); c.arc(18, 19, 10, Math.PI, 0); c.lineTo(28, 25); c.lineTo(8, 25); c.closePath(); f(col); s(); return L(hi, 1.6, 9, 21, 27, 21); }
   if (it.slot === 'body') { P(11, 7, 15, 9, 21, 9, 25, 7, 32, 13, 28, 18, 26, 16, 26, 30, 10, 30, 10, 16, 8, 18, 4, 13); f(col); s(); return L(hi, 1.2, 18, 10, 18, 29); }
+  if (it.slot === 'legs' && her) { P(12, 6, 24, 6, 31, 30, 5, 30); f(col); s(); L(lo, 1, 15, 8, 12, 29); L(lo, 1, 21, 8, 24, 29); return L(hi, 1.6, 7, 28, 29, 28); }
   if (it.slot === 'legs') { P(10, 6, 26, 6, 28, 30, 20, 30, 18, 15, 16, 30, 8, 30); f(col); return s(); }
   if (it.slot === 'hands') { for (const x of [11, 24]) { B(x - 5, 10, 10, 13); B(x - 6, 21, 12, 6, lo); } return; }
   if (it.slot === 'feet') { for (const x of [6, 18]) { P(x, 9, x + 7, 9, x + 7, 20, x + 13, 24, x + 13, 28, x, 28); f(col); s(); } return; }

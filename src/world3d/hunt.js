@@ -1,0 +1,29 @@
+// What a hunt puts in the world: the animal, the signs on the ground, an arrow in the air, and the marks drawn over them.
+import * as T from '../../vendor/three/three.module.js'; import { Beast } from './people.js'; import { Kit, HUE, hex } from './kit.js'; import { U } from './material.js';
+const SIGNS = [
+  k => { for (let i = 0; i < 5; i++) { const x = i * .38 - .75, z = i % 2 ? .13 : -.13; k.use('plaster', hex('#d9c08e')).at(x, 0, z, 0, () => k.ball(0, 0, 0, 1, { seg: 10, rings: 4 }), 0, 0, [.17, .018, .13]); k.use('plain', hex('#2b2018')); for (const q of [-1, 1]) k.at(x + .01, .016, z + q * .042, Math.PI / 2, () => k.ball(0, 0, 0, 1, { seg: 8, rings: 3 }), 0, 0, [.034, .014, .1]); } },
+  k => { for (let i = 0; i < 7; i++) { const z = (i - 3) * .07, l = .75 + (i % 3) * .13; k.use('straw', i % 2 ? hex('#a9c45a') : hex('#cfdc86')).tube([[-.35, 0, z], [-.28, .3, z], [-.02, .42, z * 1.3], [l - .3, .3, z * 1.8]], [.024, .022, .018, .007], { seg: 5 }); } },
+  k => { k.use('bark', HUE.dark).tube([[-.25, 0, 0], [-.22, .4, .02], [-.1, .75, 0]], [.045, .03, .012], { seg: 6 }); for (let i = 0; i < 9; i++) k.use('cloth', i % 2 ? hex('#c08a58') : hex('#e2c9a0')).tube([[-.22, .4 + i * .02, (i - 4) * .012], [.1, .46 + i * .015, (i - 4) * .03], [.5 + (i % 3) * .1, .36 + i * .012, (i - 4) * .05]], [.022, .018, .005], { seg: 4 }); },
+];
+export class Hunt {
+  constructor(scene) { this.s = scene; this.beasts = {}; this.fly = null; scene.g.on('loose', o => { this.fly = { ...o, t: 0 }; }); }
+  sign(i) { this.signs ||= []; if (!this.signs[i]) { const k = new Kit(21 + i); SIGNS[i](k); const m = this.signs[i] = k.mesh(this.s.mat, false); this.s.scene.add(m); } return this.signs[i]; }
+  draw(dt, sh) {
+    const { g, land: L } = this.s, h = this.s.titled ? null : g.hunt; for (const b of Object.values(this.beasts)) b.root.visible = false; for (const m of this.signs || []) if (m) m.visible = false;
+    if (h && (h.beast.on || h.phase === 'walk')) { const q = h.beast, b = this.beasts[q.kind] ||= new Beast(q.kind, this.s.body, 5); if (!b.root.parent) { b.toolMat = this.s.mat; this.s.scene.add(b.root); } if (this.on !== h.beast) { this.on = h.beast; this.grow = 0; } this.grow = Math.min(1, (this.grow || 0) + dt * 3); const y = L.y(q.x, q.z); b.root.visible = true; b.root.scale.setScalar(.3 + .7 * this.grow); b.pose(dt, { x: q.x, y, z: q.z, dir: q.dir, speed: q.v }); sh.push([q.x, y, q.z, .5]); } else this.grow = 0;
+    if (h?.phase === 'sign') { const s = g.huntSign(), m = this.sign(h.step), x = s.x + Math.cos(s.dir) * .95, z = s.z + Math.sin(s.dir) * .95; m.visible = true; m.position.set(x, L.y(x, z) + .02, z); m.rotation.y = -s.dir; }
+    const f = this.fly; if (f) { if (!this.arrow) { const k = new Kit(4); k.use('wood', HUE.pale).rod([-.35, 0, 0], [.35, 0, 0], .009, .009); k.use('cloth', HUE.white).box(-.3, -.03, 0, .1, .06, .006); this.arrow = k.mesh(this.s.mat, false); this.s.scene.add(this.arrow); } f.t += dt / .28; const t = Math.min(1, f.t), [a, b] = [f.from, f.hit ? f.to : [f.to[0] + 1.6, f.to[1] + .9]], x = a[0] + (b[0] - a[0]) * t, z = a[1] + (b[1] - a[1]) * t; this.arrow.visible = f.t < 1; this.arrow.position.set(x, L.y(x, z) + 1.25 - (f.low ? 1.1 : .5) * t, z); this.arrow.rotation.set(0, -Math.atan2(b[1] - a[1], b[0] - a[0]), f.low ? -.5 : 0); if (f.t >= 1) this.fly = null; }
+  }
+  /** Rings, scent and the aiming mark, on the flat canvas over the world: no cost to the 3D picture. */
+  marks() {
+    const S = this.s, { g, c, dpr: d } = S, h = g.hunt; if (!h || g.talk) return; const p = g.p, still = S.reduced, t = still ? .5 : U.time.value, round = (x, z, r, col, w) => { c.beginPath(); let on = false; for (let i = 0; i <= 48; i++) { const a = i / 48 * 6.2832, [X, Y, ok] = S.at(x + Math.cos(a) * r, z + Math.sin(a) * r, .06); if (!ok) { on = false; continue; } on ? c.lineTo(X * d, Y * d) : c.moveTo(X * d, Y * d); on = true; } c.strokeStyle = 'rgba(16,24,28,.55)'; c.lineWidth = (w + 2) * d; c.stroke(); c.strokeStyle = col; c.lineWidth = w * d; c.stroke(); };
+    const ring = (X, Y, r, col, w = 3) => { c.beginPath(); c.arc(X * d, Y * d, r * d, 0, 7); c.strokeStyle = 'rgba(16,24,28,.7)'; c.lineWidth = (w + 2.5) * d; c.stroke(); c.strokeStyle = col; c.lineWidth = w * d; c.stroke(); };
+    if (h.phase === 'stand') {
+      const W = g.D.hunt.wait, bad = g.huntPlace(), col = bad ? '#f0bf4f' : '#7fd0a0'; round(h.e.x, h.e.z, W.near, col, 1.6); round(h.e.x, h.e.z, W.far, col, 1.6);
+      for (let i = 0; i < 8; i++) { const q = still ? (i + 1) / 8 : (t * .22 + i / 8) % 1, s = Math.sin(q * 9 + i) * .16, [X, Y, ok] = S.at(p.x + h.wind[0] * q * 5 - h.wind[1] * s, p.z + h.wind[1] * q * 5 + h.wind[0] * s, .9); if (!ok) continue; c.beginPath(); c.arc(X * d, Y * d, (2.2 + q * 3.5) * d, 0, 7); c.fillStyle = bad === 'wind' ? `rgba(255,170,110,${.8 * (1 - q)})` : `rgba(225,244,250,${.75 * (1 - q)})`; c.fill(); }
+      if (g.huntNear()) { const [X, Y, ok] = S.at(h.beast.x, h.beast.z, .7); if (ok) { ring(X, Y, 24, '#7fd0a0', 3.5); S.label('Take', X, Y - 32, 14, '#c9f5da', true); } }
+    } else if (h.phase === 'sign') {
+      const T2 = h.track; for (const [q, off] of [[T2.signs[h.step], false], [T2.false[h.step], h.tried]].sort((a, b) => a[0][0] - b[0][0])) { round(...q, .55, off ? '#8a8f90' : '#f0bf4f', 2.2); const [X, Y, ok] = S.at(...q, .5); if (ok) S.label(off ? '✕' : '?', X, Y, 19, off ? '#b9bdbd' : '#ffe2a0', true); }
+    } else if (h.phase === 'aim' && h.beast.on && !h.out) { const [X, Y, ok] = S.at(h.beast.x, h.beast.z, .75), w = h.draw < 0 ? 1 : g.huntSway(), good = h.draw >= 0 && !w; if (ok) { ring(X, Y, still ? 20 : 11 + 26 * w, good ? '#7fd0a0' : '#ffe2a0', good ? 4 : 2.5); c.beginPath(); c.arc(X * d, Y * d, 2.5 * d, 0, 7); c.fillStyle = good ? '#7fd0a0' : '#ffe2a0'; c.fill(); if (good) S.label('Steady', X, Y - 24, 14, '#c9f5da', true); } }
+  }
+}

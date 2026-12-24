@@ -38,9 +38,9 @@ export class World {
     const add = o => { const f = FOOT[o.kind] || [.5, .5, 0]; const e = { hx: f[0], hz: f[1], solid: !!f[2], ...o }; e.home = [e.x, e.z]; this.ents.push(e); this.byId[e.id] = e; return e; };
     let auto = 0;
     const take = (e, zone) => {
-      if (R.move[e.id]) e = { ...e, pos: R.move[e.id] };
+      if (R.move[e.id]) e = { ...e, pos: R.move[e.id] }; const stood = e.pos, spot = R.layout[e.id || PROP[e.fn]?.[0]]; if (spot) e = { ...e, pos: spot };
       const o = { id: e.id || `${e.kind}_${auto++}`, kind: e.kind, name: e.name || '', x: e.pos[0], z: e.pos[2], zone: zone || e.zone, yaw: e.yaw || 0 };
-      for (const k of ['look', 'color', 'room', 'stage', 'upgrade', 'shop', 'dresses', 'late', 'hall', 'yields', 'cloth', 'base', 'pal', 'quest', 'item', 'work']) if (e[k] !== undefined) o[k] = e[k];
+      for (const k of ['look', 'color', 'room', 'stage', 'upgrade', 'shop', 'dresses', 'late', 'hall', 'yields', 'cloth', 'base', 'pal', 'quest', 'item', 'work', 'stands', 'gender']) if (e[k] !== undefined) o[k] = e[k];
       if (e.kind === 'prop') { if (e.fn === '_build_board_prop') return; [o.kind, o.name] = PROP[e.fn]; o.id = o.kind; }
       if (e.kind === 'scenery') { if (/dock$/.test(o.id)) return; o.kind = o.id; }
       if (e.kind === 'house') { if (o.id === 'rest_house') return; o.kind = 'house_block'; o.library = true; }
@@ -53,24 +53,25 @@ export class World {
       if (e.kind === 'kitchen') o.kind = 'home_kitchen';
       if (e.kind === 'survey') o.name = e.name || 'Survey post';
       if (e.kind === 'gate') { const g = R.gates[o.id]; o.gate = g.gate; o.rect = g.rect; o.x = (g.rect[0] + g.rect[2]) / 2; o.z = (g.rect[1] + g.rect[3]) / 2; o.hx = (g.rect[2] - g.rect[0]) / 2; o.hz = (g.rect[3] - g.rect[1]) / 2; o.solid = true; }
-      if (!o.name) o.name = { tree: 'Tree', deep_fish: 'Deep-water fishing spot', rock: 'Rock', iron_rock: 'Iron rock', bank: 'Bank chest', rest_house: 'Rest House', sheep: 'Sheep', goat: 'Goat', road_well: 'Road well', great_well: 'The great well', stall: 'Market stall' }[o.kind] || '';
-      if (e.foot) [o.hx, o.hz] = e.foot; if (e.foot) o.solid = !!e.foot[2]; add(o);
+      if (!o.name) o.name = { tree: 'Tree', deep_fish: 'Deep-water fishing spot', rock: 'Rock', iron_rock: 'Iron rock', bank: 'Bank chest', rest_house: 'Rest House', house_block: 'House', sheep: 'Sheep', goat: 'Goat', road_well: 'Road well', great_well: 'The great well', stall: 'Market stall' }[o.kind] || '';
+      if (e.pos !== stood) o.stood = [stood[0], stood[2]]; if (e.foot) [o.hx, o.hz] = e.foot; if (e.foot) o.solid = !!e.foot[2]; add(o);
     };
     const V = D.raw.valley_layout.entries, zone = { mosque: 'masjid' };
     for (const e of V) take(e, zone[e.zone] || e.zone);
     for (const e of D.raw['web/godot_regions'].entries) take(e, e.zone === 'survey' ? 'survey' : e.zone);
     for (const e of R.place) take(e);
-    for (const [id, p] of Object.entries(D.farm.plots)) add({ id, kind: 'plot', name: 'Farm plot', x: p[0], z: p[2], zone: 'fields' });
+    for (const [id, q] of Object.entries(D.farm.plots)) { const p = R.layout[id] || q; add({ id, kind: 'plot', name: 'Farm plot', x: p[0], z: p[2], zone: 'fields' }); }
     add({ id: 'scarecrow', kind: 'scarecrow', name: 'Scarecrow', x: D.farm.scarecrow[0], z: D.farm.scarecrow[2], zone: 'fields' });
     for (const e of D.late) take({ ...e, late: true });   // whatever came after the approved valley: last, so that nothing already standing moves
     this.byId.workbench.kind = 'workbench'; Object.assign(this.byId.workbench, { hx: .9, hz: .45, solid: true, name: "Bilal's workbench" });
     for (const id of ['silt_1', 'silt_2', 'silt_3', 'silt_4', 'silt_5']) this.byId[id].work = 'silt';
     for (const id of ['fence', 'garden_fence', 'well_oasis_1', 'well_oasis_2', 'great_well', 'boat_frame']) this.byId[id].work = id;
-    this.byId.omar.shop = 'omar'; for (const [id, s] of [['fadi', 'port'], ['huda', 'oasis']]) this.byId[id].shop = s;
+    this.byId.omar.shop = 'omar'; for (const [id, s] of [['fadi', 'port'], ['huda', 'oasis'], ['stall_21', 'port'], ['stall_37', 'oasis']]) this.byId[id].shop = s;
+    this.homeAt = {}; for (const h of Object.values(D.homes.homes)) { const e = this.byId[h.house]; if (h.name) e.name = h.name; if (h.at) e.home = [e.x, e.z] = h.at; e.solid = false; this.homeAt[h.house] = h; } // its walls are a room's walls now
     this.byId.deep_3.name = 'Deep-water fishing spot';
 
     this.streams = R.streams.map(s => smooth(s)); this.roads = R.roads.map(r => ({ w: r.w, p: smooth(r.p) }));
-    this.bridges = this.findBridges(); this.scatter = this.makeScatter();
+    this.scenery = R.scenery; this.bridges = this.findBridges(); this.scatter = this.makeScatter();
     this.grid = new Grid(R.bounds); this.base = null;
     this.roomOf = new Uint8Array(this.grid.solid.length); this.roomIds = [null, ...Object.keys(R.rooms)];
     this.roomIds.forEach((id, k) => { if (id) { const r = R.rooms[id].rect; this.grid.each(...r, (c, x, z) => { if (inRect(x, z, r)) this.roomOf[c] = k; }); } });
@@ -95,8 +96,13 @@ export class World {
     if (Math.hypot(x - R.pond.pos[0], z - R.pond.pos[1]) < R.pond.r + keep) return true;
     return this.streams.some(s => atLeast(x, z, s) < R.stream_width / 2 + keep && pathDist(x, z, s) < R.stream_width / 2 + keep);
   }
-  /** Decorative trees, placed once from a fixed seed, never on a road, a place or water. */
+  /** Decorative trees. They were placed round what stood there before the layout pass; what has moved since moves none of them, it only clears the ground it now stands on. */
   makeScatter() {
+    const moved = this.ents.filter(e => e.stood), now = moved.map(e => [e.x, e.z]); for (const e of moved) [e.x, e.z] = e.stood; const out = this.growScatter(); moved.forEach((e, i) => [e.x, e.z] = now[i]);
+    const S = [...moved.filter(e => e.solid), ...this.scenery.filter(o => o.solid).map(o => ({ x: o.at[0], z: o.at[1], hx: o.half[0], hz: o.half[1] }))]; return out.filter(o => !S.some(e => Math.abs(e.x - o.x) < e.hx + 1.1 && Math.abs(e.z - o.z) < e.hz + 1.1));
+  }
+  /** Placed once from a fixed seed, never on a road, a place or water. */
+  growScatter() {
     let s = this.R.scatter.seed * 7919; const rnd = () => (s = (s * 1103515245 + 12345) % 2147483648) / 2147483648; const out = [];
     for (const d of this.D.raw['web/godot_regions'].entries) if (d.kind === 'dressing') out.push({ kind: d.what === 'tree' ? 'dtree' : d.what, x: d.pos[0], z: d.pos[2], s: 1.1 + rnd() * .4, solid: d.what !== 'shrub', r: d.what === 'cliff' ? 2.6 : d.what === 'boulder' ? .8 : .35 });
     for (const [zone, n] of Object.entries(this.R.scatter.trees)) {
@@ -120,6 +126,7 @@ export class World {
       for (const w of R.walls) { const t = w.kind === 'stone' || w.kind === 'town' || w.kind === 'trees' ? .6 : .3; g.fillRect(Math.min(w.a[0], w.b[0]) - t, Math.min(w.a[1], w.b[1]) - t, Math.max(w.a[0], w.b[0]) + t, Math.max(w.a[1], w.b[1]) + t); }
       for (const o of this.scatter) if (o.solid) g.fillCircle(o.x, o.z, o.r + .3);
       for (const e of this.ents) if (e.solid && !e.gate && !e.work && !e.room && !e.stage) g.fillRect(e.x - e.hx - .22, e.z - e.hz - .22, e.x + e.hx + .22, e.z + e.hz + .22);
+      for (const o of this.scenery) if (o.solid) g.fillRect(o.at[0] - o.half[0] - .22, o.at[1] - o.half[1] - .22, o.at[0] + o.half[0] + .22, o.at[1] + o.half[1] + .22);
       for (const x of [-7.4, 7.4]) g.fillCircle(x, -17.6, 1.1);
       g.fillRect(-20.4 + .001, 49.7, -20.1, 60.4);
       this.base = g.solid.slice();
@@ -139,6 +146,7 @@ export class World {
       if (r.door === 's') { g.fillRect(x1 - .1, z0 - t, x1 + t, z1 + t); g.fillRect(x0 - t, z1 - .1, r.at - q, z1 + t); g.fillRect(r.at + q, z1 - .1, x1 + t, z1 + t); }
       else { g.fillRect(x0 - t, z1 - .1, x1 + t, z1 + t); g.fillRect(x1 - .1, z0 - t, x1 + t, r.at - q); g.fillRect(x1 - .1, r.at + q, x1 + t, z1 + t); }
     }
+    for (const e of this.ents) if (e.solid && e.room?.startsWith('in_')) g.fillRect(e.x - e.hx - .08, e.z - e.hz - .08, e.x + e.hx + .08, e.z + e.hz + .08);
     for (const r of open('solids') || []) g.fillRect(...r);
   }
 }

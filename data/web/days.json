@@ -1,0 +1,792 @@
+{
+ "_note": "The daily routines (approved by the owner on 23 Dec 2026), the prayer times, the rain and the caravan days. Times are minutes of the day; one is one real second. 'day' is the ordinary day: [from, place, doing]. 'rain', 'jumuah', 'whole' (Jumu'ah once the masjid is whole) and 'caravan' are [from, until, place, doing]. 'later' is what the story changes: the last one that fits wins. Days of the week count from Jumu'ah, which is 0. The words under 'texts' are working ones, for the owner to replace.",
+ "pace": 1.8,
+ "prayers": {
+  "fajr": 300,
+  "midday": 780,
+  "asr": 990,
+  "maghrib": 1200,
+  "night": 1290
+ },
+ "rain": {
+  "every": 5,
+  "from": 840,
+  "until": 1080,
+  "fade": 25,
+  "dry": [
+   "oasis"
+  ]
+ },
+ "caravan": 3,
+ "closed": [
+  735,
+  855
+ ],
+ "needed": [
+  360,
+  1260
+ ],
+ "home": [
+  1320,
+  330
+ ],
+ "front": {
+  "gap": 1.05,
+  "screen": {"x": -3.05, "at": [-3.65, -4.7], "rows": [-12.2, -11.1, -10.1, -13.25]},
+  "court": {
+   "lead": [
+    0,
+    -8.6
+   ],
+   "brothers": [-7.5, -6.45, -5.4],
+   "sisters": [-3.9, -2.85]
+  },
+  "hall": {
+   "lead": [
+    0,
+    -15.4
+   ],
+   "brothers": [-14.3, -13.25, -12.2],
+   "sisters": [-11.1, -10.1]
+  }
+ },
+ "texts": {
+  "closed": "The stalls are closed for Jumu'ah. They open again in the afternoon.",
+  "knock": "{name} comes to the door.",
+  "rain": "Rain is coming down over the valley. People are moving under cover.",
+  "caravan": "Yasir is out on the road with the caravan today. He is back by sunset.",
+  "out": "{name} has gone in for the night."
+ },
+ "places": {
+  "court": {"at":[0,-6.2],"name":"Masjid courtyard"},
+  "hall": {"at":[-3.4,-11.2],"name":"Masjid hall","room":"hall","else":"step"},
+  "study": {"at":[-13.2,-14.6],"name":"Masjid study room","room":"study"},
+  "mdoor": {"at":[2.2,-5.2],"name":"Beside the masjid"},
+  "cbench": {"at":[-5.4,-4.2],"name":"Courtyard bench"},
+  "pond": {"at":[10.6,5.6],"name":"Pond bank"},
+  "dock": {"at":[10.4,8],"name":"Pond dock"},
+  "herbs": {"at":[-11,-9.8],"name":"Herb beds by the masjid"},
+  "kettle": {"at":[-9.8,-4.6],"name":"Her kettle, west of the masjid"},
+  "cistern": {"at":[-13,10.7],"name":"Old cistern"},
+  "shaykh": {"at":[7.5,-8],"name":"East side of the masjid"},
+  "A": {"at":[39,-6.3],"name":"House A, west Town","house":"house_block_5"},
+  "B": {"at":[57.5,-7.3],"name":"House B, by the tailor","house":"house_block_6"},
+  "C": {"at":[37,8.7],"name":"House C, by the loom","house":"house_block_7"},
+  "bench": {"at":[45,2.2],"name":"His workbench"},
+  "logs": {"at":[43.4,5.4],"name":"Log pile"},
+  "oven": {"at":[53.6,1.8],"name":"Bakery oven"},
+  "market": {"at":[49.8,-2.6],"name":"Market"},
+  "omar": {"at":[46.5,-3.2],"name":"His stall"},
+  "captain": {"at":[38,-20.5],"name":"The north gate of Town"},
+  "yard": {"at":[35,-17],"name":"Sparring ground, by the north gate"},
+  "square": {"at":[47.5,0.4],"name":"Town square"},
+  "aisha": {"at":[46.2,-12.4],"name":"Beside the library"},
+  "library": {"at":[49,-12.3],"name":"Library","house":"library","public":true},
+  "idris": {"at":[52.5,-13],"name":"Library yard, map table"},
+  "maryam": {"at":[52.8,-13.8],"name":"Library yard, study desk"},
+  "sakina": {"at":[55.3,5.8],"name":"Her wheel, by the bakery"},
+  "layla": {"at":[36.8,9],"name":"Her loom"},
+  "zaynab": {"at":[44.5,-8.8],"name":"North side of the square"},
+  "hamza": {"at":[60.5,1],"name":"East end of Town"},
+  "anvil": {"at":[40.9,7.2],"name":"Town anvil"},
+  "well": {"at":[50.5,3.4],"name":"Town well"},
+  "barber": {"at":[51.4,6.8],"name":"Barber's chair"},
+  "tailor": {"at":[58.8,-4.6],"name":"Tailor's stand"},
+  "eroad": {"at":[68,7],"name":"East road"},
+  "npost": {"at":[65,-15],"name":"North survey post"},
+  "awning": {"at":[43.5,-2.9],"name":"Under the red market awning"},
+  "E": {"at":[-5.5,40.2],"name":"House E, Fields","house":"house_block_16"},
+  "F": {"at":[60,62.7],"name":"House F, south Fields","house":"house_block_17"},
+  "plots": {"at":[6.5,39],"name":"Farm plots"},
+  "rows": {"at":[3.2,48.8],"name":"The far rows"},
+  "trees": {"at":[-13,37.5],"name":"His trees, west Fields"},
+  "sheep": {"at":[-14.5,54],"name":"Sheep pasture"},
+  "garden": {"at":[57,51.5],"name":"His garden"},
+  "gfence": {"at":[52.8,57],"name":"The shared garden fence"},
+  "fadi": {"at":[93.5,-1.4],"name":"Port counter"},
+  "karim": {"at":[88,-9.5],"name":"Outside the guild hall"},
+  "G": {"at":[90,-10.3],"name":"Guild hall","house":"guild_hall","public":true},
+  "nura": {"at":[85.2,7.6],"name":"Sail loft"},
+  "quay": {"at":[101.4,-2],"name":"North dock"},
+  "squay": {"at":[101.4,10],"name":"South dock"},
+  "H": {"at":[82,-13.8],"name":"House H, Port","house":"house_block_18"},
+  "I": {"at":[101,-12.3],"name":"House I, Port","house":"house_block_19"},
+  "J": {"at":[83,15.7],"name":"House J, by the sail loft","house":"house_block_20"},
+  "O": {"at":[79.5,-3.3],"name":"Rest House, Port","house":"rest_house_port","public":true},
+  "S2": {"at":[92.6,-20.55],"name":"Shore Circle","room":"hall_shore"},
+  "ledger": {"at":[85.7,-9.8],"name":"Ledger desk, Port"},
+  "uthman": {"at":[57.3,-53.2],"name":"Pass forge"},
+  "furnace": {"at":[56,-48],"name":"Great furnace"},
+  "K": {"at":[54,-55.3],"name":"House K, Pass","house":"house_block_23"},
+  "L": {"at":[63,-50.3],"name":"Forge workroom","house":"house_block_24","public":true},
+  "fire": {"at":[54,-42.8],"name":"Pass cook fire"},
+  "smiths": {"at":[50.6,-37.15],"name":"Smiths' Circle","room":"hall_smiths"},
+  "huda": {"at":[93.5,44.2],"name":"Her stall"},
+  "yasir": {"at":[95.5,43],"name":"By the trade cart, Oasis"},
+  "S": {"at":[90.6,52.4],"name":"Caravanserai","house":"caravanserai","public":true},
+  "Q": {"at":[84,40.7],"name":"Rest House, Oasis","house":"rest_house_oasis","public":true},
+  "owell": {"at":[87.3,34.6],"name":"North road well"},
+  "road1": {"at":[92.5,33.5],"name":"Oasis road, north"},
+  "road2": {"at":[88,55],"name":"Oasis road, south"},
+  "away": {"at":[98,70],"name":"Out of the valley, by the south road"},
+  "marwan": {"at":[110,58],"name":"His stall, closed town"},
+  "N": {"at":[115.5,65.25],"name":"House N, closed town","house":"house_block_36"},
+  "gwell": {"at":[104.5,52.3],"name":"The great well"},
+  "doors": {"at":[111.6,63],"name":"The doorsteps of the closed town"},
+  "oak": {"at":[-7.5,-49.8],"name":"The old oaks, Deep Forest"},
+  "timber": {"at":[-8.2,-47.15],"name":"Timber Circle","room":"hall_timber"},
+  "letters": {"at":[59.8,-20.95],"name":"Circle of Letters","room":"hall_letters"},
+  "souq": {"at":[32.6,14.85],"name":"Market Circle","room":"hall_market"},
+  "step": {"at":[1.4,-8.7],"name":"The hall doorway"},
+  "circle": {"at":[2.6,-13],"name":"Masjid hall","room":"hall"}
+ },
+ "people": {
+  "yusuf": {
+   "group": "The masjid",
+   "role": "Imam",
+   "day": [
+    [285,"court","Fajr with those who come"],
+    [345,"court","Sweeps the court; Maroosh supervises"],
+    [480,"mdoor","At his usual place, for anyone who needs him"],
+    [765,"court","Midday prayer"],
+    [810,"cbench","Eats"],
+    [855,"mdoor","At his usual place"],
+    [975,"court","^Asr"],
+    [1020,"pond","Walks down to Salim"],
+    [1080,"mdoor","At his usual place"],
+    [1185,"court","Maghrib"],
+    [1230,"mdoor","Talks with whoever has stayed"],
+    [1280,"court","The night prayer"],
+    [1320,"hall","In for the night"]
+   ],
+   "rain": [840,1080,"hall","In the doorway of the hall; inside once New Keys is done"],
+   "jumuah": [720,855,"court","Makes ready, then leads Jumu'ah"],
+   "later": [
+    {"when":["stage:3"],"say":"Masjid stage 3","at":[1020,1080],"place":"study","what":"In the study room, in place of the walk to the pond"},
+    {"when":["done:own_yusuf"],"say":"The Lending Shelf done","at":[855,975],"place":"study","what":"At the shelf anybody may borrow from"},
+    {"when":["stage:5"],"say":"Masjid stage 5","at":[1230,1280],"place":"circle","what":"The evening study circle"}
+   ]
+  },
+  "abdullah": {
+   "group": "The masjid",
+   "role": "Teacher",
+   "why": "Salim says he is at the masjid at any hour, so he hardly leaves it.",
+   "day": [
+    [285,"court","Fajr"],
+    [345,"shaykh","Reads in the early light"],
+    [480,"shaykh","Receives anyone who comes to learn"],
+    [765,"court","Midday prayer"],
+    [810,"cbench","Eats with Imam Yusuf"],
+    [855,"shaykh","Receives anyone who comes to learn"],
+    [975,"court","^Asr"],
+    [1020,"shaykh","Receives anyone who comes to learn"],
+    [1185,"court","Maghrib"],
+    [1230,"shaykh","Sits with those who stay"],
+    [1280,"court","The night prayer"],
+    [1320,"hall","In for the night"]
+   ],
+   "rain": [840,1080,"hall","In the hall doorway; inside once New Keys is done"],
+   "jumuah": [735,855,"court","Jumu'ah"],
+   "later": [
+    {"when":["hall:letters"],"say":"Story told and the Circle of Letters open to you","at":[540,690],"place":"letters","what":"Teaches in the Circle. Today he would stay there for good"},
+    {"when":["stage:5"],"say":"Masjid stage 5","at":[1230,1280],"place":"circle","what":"Leads the evening study circle"}
+   ]
+  },
+  "fatimah": {
+   "group": "The masjid",
+   "role": "Herbalist",
+   "day": [
+    [360,"herbs","Picks while the leaves are wet"],
+    [480,"kettle","Brews and gives out tea"],
+    [770,"court","Midday prayer, at the sisters' side"],
+    [810,"kettle","Brews"],
+    [990,"herbs","Waters the young plants"],
+    [1050,"kettle","Brews"],
+    [1185,"court","Maghrib, at the sisters' side"],
+    [1230,"B","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"hall","Dries herbs in the hall doorway; inside once New Keys is done"],
+   "jumuah": [735,855,"court","Jumu'ah, at the sisters' side"],
+   "later": [
+    {"when":["stage:5"],"say":"Masjid stage 5 (cistern restored)","at":[360,480],"place":"cistern","what":"Cistern round: draws the morning's water there"},
+    {"when":["done:own_fatimah"],"say":"The Winter Shelf done","at":[570,660],"days":[1,3,5],"place":"square","what":"Every other day: carries remedies to the square with Zaynab"}
+   ]
+  },
+  "salim": {
+   "group": "The masjid",
+   "role": "Fisher",
+   "day": [
+    [285,"court","Fajr"],
+    [340,"dock","Fishes at first light"],
+    [480,"pond","Mends lines, and teaches"],
+    [765,"court","Midday prayer"],
+    [810,"pond","Eats on the bank"],
+    [855,"pond","Mends lines, and teaches"],
+    [975,"court","^Asr"],
+    [1020,"dock","Fishes the evening rise"],
+    [1185,"court","Maghrib"],
+    [1230,"A","Home, and in for the night"]
+   ],
+   "dry": "Stays out. Rain does not trouble a fisher, and the fish like it.",
+   "jumuah": [735,855,"court","Jumu'ah"],
+   "later": [
+    {"when":["gate:port","done:first_boat"],"say":"Port open and First Boat done","at":[540,930],"days":[2,4],"place":"squay","what":"Two days a week: at the Port with the boat"},
+    {"when":["hall:shore"],"say":"Story told and the Shore Circle open to you","at":[330,480],"place":"quay","what":"Dawn on the Port dock"},
+    {"when":["hall:shore"],"say":"Story told and the Shore Circle open to you","at":[480,1110],"place":"S2","what":"Works in the Shore Circle"},
+    {"when":["hall:shore"],"say":"Story told and the Shore Circle open to you","at":[1110,1230],"place":"quay","what":"The evening rise, from the Port dock"},
+    {"when":["hall:shore"],"say":"Story told and the Shore Circle open to you","at":[1230,1770],"place":"I","what":"House I, his own now, for the night"}
+   ]
+  },
+  "bilal": {
+   "group": "Town",
+   "role": "Carpenter",
+   "day": [
+    [375,"logs","Sorts the day's timber"],
+    [450,"bench","Works"],
+    [770,"bench","Stops for the midday prayer"],
+    [795,"market","Eats at Hassan's table"],
+    [840,"bench","Works"],
+    [990,"bench","Stops for ^Asr"],
+    [1010,"bench","Works"],
+    [1125,"square","Puts tools away, and talks"],
+    [1160,"court","Maghrib"],
+    [1230,"A","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"awning","Under the awning with the small work"],
+   "jumuah": [735,855,"court","Jumu'ah"],
+   "later": [
+    {"when":["stage:4"],"say":"Masjid stage 4","at":[960,1015],"place":"court","what":"^Asr at the masjid"},
+    {"when":["newstage"],"say":"Every masjid stage, the day it is finished","at":[540,720],"place":"court","what":"Looks the new work over"},
+    {"when":["done:own_bilal"],"say":"Three Good Beams done","at":[1110,1160],"place":"court","what":"Goes early, to look up at the roof"},
+    {"when":["stage:5"],"say":"Masjid stage 5","at":[1230,1280],"place":"circle","what":"Stays for the study circle"}
+   ]
+  },
+  "khadijah": {
+   "group": "Town",
+   "role": "Baker",
+   "day": [
+    [315,"oven","Lights the oven; first loaves"],
+    [480,"oven","Bakes and sells"],
+    [770,"oven","Stops for the midday prayer"],
+    [790,"oven","Bakes and sells"],
+    [900,"well","Fetches water, and talks"],
+    [945,"oven","Second baking"],
+    [1110,"square","Takes the last bread round"],
+    [1190,"B","Home, and in for the night"]
+   ],
+   "rain": [900,1080,"oven","Stays at the oven, under its hood, and leaves out the well"],
+   "jumuah": [735,855,"court","Oven banked. Jumu'ah, at the sisters' side"],
+   "later": [
+    {"when":["done:settling_in"],"say":"Settling In done","at":[900,945],"days":[1,4],"place":"hamza","what":"Some days she walks as far as your gate, not the well"},
+    {"when":["done:own_khadijah"],"say":"Her Grandmother's Box done","at":[1155,1190],"place":"layla","what":"Sits a while with Umm Layla"}
+   ]
+  },
+  "captain": {
+   "group": "Town",
+   "role": "Captain of the guard",
+   "day": [
+    [360,"captain","Opens the watch at the north gate"],
+    [540,"yard","On the sparring ground, for whoever comes"],
+    [770,"yard","Stops for the midday prayer"],
+    [790,"market","Eats at Hassan's table"],
+    [830,"captain","On watch at the north gate"],
+    [990,"captain","Stops for ^Asr"],
+    [1010,"yard","On the sparring ground, for whoever comes"],
+    [1140,"court","Maghrib"],
+    [1210,"captain","Evening watch at the north gate"],
+    [1290,"A","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"awning","Keeps his watch from under the red awning"],
+   "jumuah": [730,855,"court","Jumu'ah"],
+   "later": [
+    {"when":["stage:4"],"say":"Masjid stage 4","at":[960,1015],"place":"court","what":"^Asr at the masjid"},
+    {"when":["stage:5"],"say":"Masjid stage 5","at":[1235,1280],"place":"circle","what":"Stays for the study circle"}
+   ]
+  },
+  "hassan": {
+   "group": "Town",
+   "role": "Cook",
+   "day": [
+    [390,"pond","Buys the morning's catch from Salim"],
+    [450,"market","Cooks"],
+    [770,"market","Stops for the midday prayer"],
+    [790,"market","Serves the midday table"],
+    [900,"oven","At the oven with Khadijah's bread"],
+    [960,"market","Cooks for the evening"],
+    [1080,"market","Serves the evening table"],
+    [1160,"court","Maghrib"],
+    [1230,"market","Clears up"],
+    [1290,"A","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"market","Keeps the table going under the market awning"],
+   "jumuah": [735,855,"court","Jumu'ah; the midday table is late"],
+   "later": [
+    {"when":["stage:4"],"say":"Masjid stage 4","at":[960,1015],"place":"court","what":"^Asr at the masjid"},
+    {"when":["gate:port"],"say":"Port open","at":[390,570],"days":[2,5],"place":"quay","what":"Two mornings a week he buys at the Port dock, not the pond"}
+   ],
+   "notes": [["Hunter's Lesson done","18:00-19:20","market","Cooks game once a week"]]
+  },
+  "omar": {
+   "group": "Town",
+   "role": "Merchant",
+   "day": [
+    [405,"omar","Sets out the stall"],
+    [480,"omar","Trades"],
+    [770,"omar","Stops for the midday prayer"],
+    [790,"omar","Trades"],
+    [990,"omar","Stops for ^Asr"],
+    [1010,"omar","Trades"],
+    [1110,"market","Counts up, and eats at Hassan's table"],
+    [1160,"court","Maghrib"],
+    [1230,"A","Home, and in for the night"]
+   ],
+   "dry": "Stays under his own awning.",
+   "jumuah": [735,855,"court","Stall closed. Jumu'ah"],
+   "later": [
+    {"when":["stage:4"],"say":"Masjid stage 4","at":[960,1015],"place":"court","what":"^Asr at the masjid"},
+    {"when":["gate:port"],"say":"Port open","at":[600,900],"days":[2],"place":"fadi","what":"One Port day a week, at Fadi's counter"},
+    {"when":["done:own_omar"],"say":"The Honest Bushel done","at":[480,540],"days":[4],"place":"square","what":"Once a week he fills the measure in the open"},
+    {"when":["hall:market"],"say":"Story told and the Market Circle open to you","at":[840,990],"place":"souq","what":"Afternoons in the Circle. Today he would stay there for good"}
+   ]
+  },
+  "hamza": {
+   "group": "Town",
+   "role": "Builder",
+   "day": [
+    [360,"anvil","At the town anvil"],
+    [480,"hamza","At his usual place, with the road plans"],
+    [770,"hamza","Stops for the midday prayer"],
+    [790,"market","Eats at Hassan's table"],
+    [840,"hamza","At his usual place"],
+    [990,"hamza","Stops for ^Asr"],
+    [1010,"hamza","At his usual place"],
+    [1150,"court","Maghrib"],
+    [1240,"A","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"tailor","Under the tailor's awning, watching where the water runs"],
+   "jumuah": [730,855,"court","Jumu'ah"],
+   "later": [
+    {"when":["stage:4"],"say":"Masjid stage 4","at":[960,1015],"place":"court","what":"^Asr at the masjid"},
+    {"when":["done:silted_road"],"say":"The Silted Road done","at":[1050,1130],"days":[1,3,6],"place":"eroad","what":"Walks the east road. He says himself that he does this some evenings"},
+    {"when":["stage:5"],"say":"Masjid stage 5 (cistern restored)","at":[540,660],"days":[1],"place":"cistern","what":"Once a week: cistern round, checks the stonework"},
+    {"when":["done:own_hamza","gate:pass"],"say":"The Cold Forge done","at":[540,900],"days":[5],"place":"uthman","what":"One day a week with Uthman at the Pass"}
+   ]
+  },
+  "umm_layla": {
+   "group": "Town",
+   "role": "Weaver",
+   "day": [
+    [390,"layla","Sets the loom"],
+    [480,"layla","Weaves"],
+    [770,"layla","Stops for the midday prayer"],
+    [790,"layla","Weaves"],
+    [930,"oven","Fetches bread, and talks"],
+    [975,"layla","Sews"],
+    [1190,"C","In for the night"]
+   ],
+   "rain": [840,1080,"C","In her doorway with the sewing; inside once her house is open to you"],
+   "jumuah": [735,855,"court","Jumu'ah, at the sisters' side"],
+   "later": [
+    {"when":["done:garden_argument"],"say":"The Garden Argument done","at":[975,1140],"days":[1,5],"place":"gfence","what":"Two evenings a week she waters the shared garden with her father. Both of them mention it"},
+    {"when":["done:own_umm_layla"],"say":"A Cloth for the Long Table done","at":[930,975],"place":"market","what":"Looks in on the long table"}
+   ]
+  },
+  "sakina": {
+   "group": "Town",
+   "role": "Potter",
+   "why": "She lives in the Fields with Tariq and works in Town.",
+   "day": [
+    [390,"E","Leaves the house"],
+    [405,"sakina","Walks to Town and wets the clay"],
+    [510,"sakina","At the wheel"],
+    [770,"sakina","Stops for the midday prayer"],
+    [790,"sakina","At the wheel"],
+    [960,"oven","Fires pots beside the bakery"],
+    [1050,"sakina","Finishes the day's pots"],
+    [1125,"E","Walks home, and in for the night"]
+   ],
+   "rain": [840,1080,"B","Under the eaves of House B with her pots"],
+   "jumuah": [730,855,"court","Jumu'ah, at the sisters' side"],
+   "later": [
+    {"when":["done:own_sakina"],"say":"The Even Dozen done","at":[960,1050],"days":[4],"place":"omar","what":"Once a week she sets her pots out at Omar's stall"}
+   ]
+  },
+  "zaynab": {
+   "group": "Town",
+   "role": "Healer",
+   "why": "She says she walks the town every day.",
+   "day": [
+    [390,"zaynab","Packs her basket"],
+    [450,"well","First round: the well and the bakery"],
+    [570,"layla","The loom and the west houses"],
+    [660,"zaynab","At her usual place"],
+    [770,"zaynab","Stops for the midday prayer"],
+    [790,"zaynab","At her usual place"],
+    [900,"kettle","Walks to Fatimah for remedies"],
+    [1020,"hamza","Last round: the east end"],
+    [1095,"zaynab","At her usual place"],
+    [1155,"court","Maghrib, at the sisters' side"],
+    [1230,"B","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"library","Sees people in the library"],
+   "jumuah": [735,855,"court","Jumu'ah, at the sisters' side"],
+   "later": [
+    {"when":["gate:port"],"say":"Port open","at":[570,870],"days":[4],"place":"O","what":"One Port day a week, at the Rest House"},
+    {"when":["stage:5"],"say":"Masjid stage 5","at":[1230,1280],"place":"circle","what":"Stays for the study circle"}
+   ]
+  },
+  "aisha": {
+   "group": "Town",
+   "role": "Bookbinder",
+   "day": [
+    [420,"library","Opens the shutters"],
+    [480,"aisha","Binds and mends"],
+    [770,"aisha","Stops for the midday prayer"],
+    [790,"aisha","Binds and mends"],
+    [930,"layla","Fetches cloth from Umm Layla"],
+    [980,"aisha","Binds and mends"],
+    [1110,"library","Puts the books away"],
+    [1190,"C","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"library","Works inside the library"],
+   "jumuah": [735,855,"court","Jumu'ah, at the sisters' side"],
+   "later": [
+    {"when":["done:own_aisha"],"say":"The Missing Quire done","at":[540,660],"place":"library","what":"Reads aloud from the mended book"},
+    {"when":["stage:5"],"say":"Masjid stage 5","at":[1190,1280],"place":"circle","what":"Comes to the study circle, then home"}
+   ]
+  },
+  "umm_maryam": {
+   "group": "Town",
+   "role": "Librarian",
+   "day": [
+    [450,"library","Opens the library"],
+    [510,"maryam","At the study desk"],
+    [770,"maryam","Stops for the midday prayer"],
+    [790,"maryam","At the study desk"],
+    [960,"library","Shelves the day's returns"],
+    [1020,"maryam","At the study desk"],
+    [1140,"library","Closes up"],
+    [1190,"C","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"library","Inside, at the reading table"],
+   "jumuah": [735,855,"court","Jumu'ah, at the sisters' side"],
+   "later": [
+    {"when":["letters:3"],"say":"Three Sealed Letters finished","at":[1140,1180],"days":[1,4],"place":"square","what":"Some evenings she passes the letter box"}
+   ]
+  },
+  "idris": {
+   "group": "Town",
+   "role": "Surveyor",
+   "day": [
+    [420,"idris","At the map table"],
+    [540,"npost","Takes the morning bearing"],
+    [615,"idris","Draws"],
+    [770,"idris","Stops for the midday prayer"],
+    [790,"idris","Draws"],
+    [990,"idris","Stops for ^Asr"],
+    [1010,"square","Paces the square with his cord"],
+    [1060,"idris","Draws"],
+    [1150,"court","Maghrib"],
+    [1240,"A","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"library","Charts inside the library"],
+   "jumuah": [735,855,"court","Jumu'ah"],
+   "later": [
+    {"when":["stage:4"],"say":"Masjid stage 4","at":[960,1015],"place":"court","what":"^Asr at the masjid"},
+    {"when":["surveyed"],"say":"All six posts surveyed","at":[540,615],"place":"idris","what":"Stays at the table to draw the finished map"},
+    {"when":["stage:5"],"say":"Masjid stage 5","at":[1240,1280],"place":"circle","what":"Stays for the study circle"}
+   ]
+  },
+  "barber": {
+   "group": "Town",
+   "role": "Barber",
+   "day": [
+    [480,"barber","At the chair"],
+    [770,"barber","Stops for the midday prayer"],
+    [790,"barber","At the chair"],
+    [1110,"market","Eats at Hassan's table"],
+    [1200,"A","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"market","Under the market awning. The chair still works"],
+   "jumuah": [735,855,"court","Jumu'ah"]
+  },
+  "tailor": {
+   "group": "Town",
+   "role": "Tailor",
+   "day": [
+    [480,"tailor","At her stand"],
+    [770,"tailor","Stops for the midday prayer"],
+    [790,"tailor","At her stand"],
+    [1125,"B","Home, and in for the night"]
+   ],
+   "dry": "Stays under her own awning.",
+   "jumuah": [735,855,"court","Jumu'ah, at the sisters' side"]
+  },
+  "abu_khalid": {
+   "group": "The Fields",
+   "role": "Farmer",
+   "day": [
+    [345,"rows","Waters the far rows before the heat"],
+    [480,"plots","At the plots"],
+    [770,"plots","Stops for the midday prayer"],
+    [790,"plots","Rests in the shade of the scarecrow"],
+    [870,"plots","At the plots"],
+    [990,"plots","Stops for ^Asr"],
+    [1010,"rows","The far rows again"],
+    [1110,"plots","Looks over the day's work"],
+    [1170,"F","Walks home, and in for the night"]
+   ],
+   "rain": [840,1080,"E","Under the eaves of House E, pleased about the rain"],
+   "jumuah": [720,870,"court","Jumu'ah"],
+   "later": [
+    {"when":["gate:port","gate:oasis"],"say":"Oasis Road open","at":[540,900],"days":[6],"place":"owell","what":"One day a week he looks to the road wells and palms"},
+    {"when":["done:own_abu_khalid"],"say":"The Far Row done","at":[1010,1110],"place":"sheep","what":"The far rows are in hand, so he goes to the sheep"}
+   ]
+  },
+  "tariq": {
+   "group": "The Fields",
+   "role": "Woodcutter",
+   "day": [
+    [360,"trees","Among his trees"],
+    [770,"trees","Stops for the midday prayer"],
+    [790,"E","Eats on the step"],
+    [840,"trees","Among his trees"],
+    [990,"trees","Stops for ^Asr"],
+    [1010,"sheep","Sees to the pasture fence and the animals"],
+    [1125,"E","Meets Sakina on the step, and in for the night"]
+   ],
+   "rain": [840,1080,"E","In his doorway, sharpening; inside once the house is open to you"],
+   "jumuah": [720,870,"court","Jumu'ah"],
+   "later": [
+    {"when":["gate:forest"],"say":"Deep Forest open","at":[480,900],"days":[2,5],"place":"oak","what":"Two days a week in the Deep Forest"},
+    {"when":["hall:timber","gate:forest"],"say":"Story told and the Timber Circle open to you","at":[540,900],"days":[2,5],"place":"timber","what":"Those forest days are spent in the Circle. Today he would stay there for good"}
+   ]
+  },
+  "abu_omar": {
+   "group": "The Fields",
+   "role": "Gardener",
+   "day": [
+    [375,"garden","Weeds"],
+    [480,"garden","In his garden"],
+    [770,"garden","Stops for the midday prayer"],
+    [790,"F","Rests out of the heat, on his step"],
+    [870,"garden","In his garden"],
+    [1080,"gfence","Leans on the fence"],
+    [1155,"F","In for the night"]
+   ],
+   "rain": [840,1080,"F","In his doorway; inside once the house is open to you"],
+   "jumuah": [705,885,"court","Jumu'ah. It is a long walk, so he sets off early"],
+   "later": [
+    {"when":["done:garden_argument"],"say":"The Garden Argument done","at":[975,1155],"days":[1,5],"place":"gfence","what":"Two evenings a week he waters with his daughter"}
+   ]
+  },
+  "fadi": {
+   "group": "The Port",
+   "role": "Port trader",
+   "day": [
+    [390,"quay","Sees the boats in"],
+    [480,"fadi","At the counter"],
+    [770,"fadi","Stops for the midday prayer"],
+    [790,"fadi","At the counter"],
+    [990,"fadi","Stops for ^Asr"],
+    [1010,"fadi","At the counter"],
+    [1110,"G","Takes the day-book to the guild hall"],
+    [1170,"O","The Rest House, for the night"]
+   ],
+   "dry": "Stays under his own awning.",
+   "jumuah": [765,825,"O","Counter closed. The Port gathers at the Rest House, until the masjid is whole"],
+   "later": [
+    {"when":["done:short_weights"],"say":"Short Weights done","at":[1110,1170],"place":"fadi","what":"Leaves the day-book open on the counter for anyone to read"},
+    {"when":["done:own_salim"],"say":"A Net for Two done","at":[1050,1110],"place":"quay","what":"At the nets with Salim"}
+   ],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "karim": {
+   "group": "The Port",
+   "role": "Guild man",
+   "day": [
+    [450,"karim","Outside the guild hall"],
+    [770,"karim","Stops for the midday prayer"],
+    [790,"G","Eats inside, alone"],
+    [840,"karim","Outside the guild hall"],
+    [990,"karim","Stops for ^Asr"],
+    [1010,"karim","Outside the guild hall"],
+    [1110,"quay","Stands at the end of the dock"],
+    [1180,"H","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"G","Inside the guild hall"],
+   "jumuah": [765,825,"O","Gathers with the Port"],
+   "later": [
+    {"when":["done:own_karim"],"say":"The Hollow Weight done","at":[480,1110],"place":"G","what":"Takes a post in the guild hall, at the scales, where everyone can see them"},
+    {"when":["done:own_karim"],"say":"The Hollow Weight done","at":[1110,1180],"place":"fadi","what":"Eats with Fadi. He no longer stands on the dock alone"},
+    {"when":["karim:redeemed","gate:port"],"say":"Karim made his peace, and Port open","at":[600,900],"days":[6],"place":"omar","what":"One day a week with his nephew Omar in Town"}
+   ],
+   "notes": [["Karim leaves the valley","all day","karim","No routine: Factor Hisham takes his place, as now"]],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "factor": {
+   "group": "The Port",
+   "role": "Guild factor",
+   "why": "Only if Karim has left.",
+   "day": [
+    [480,"karim","Outside the guild hall"],
+    [770,"karim","Stops for the midday prayer"],
+    [790,"G","At the ledgers"],
+    [870,"karim","Outside the guild hall"],
+    [1080,"G","In for the night"]
+   ],
+   "rain": [840,1080,"G","Inside the guild hall"],
+   "jumuah": [765,825,"O","Gathers with the Port"],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "ledger_keeper": {
+   "group": "The Port",
+   "role": "Ledger-keeper",
+   "day": [
+    [480,"ledger","At the desk"],
+    [770,"ledger","Stops for the midday prayer"],
+    [790,"ledger","At the desk"],
+    [1110,"G","Files the day's pages, and in for the night"]
+   ],
+   "rain": [840,1080,"G","Inside the guild hall. The desk outside can still be used"],
+   "jumuah": [765,825,"O","Gathers with the Port"],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "nura": {
+   "group": "The Port",
+   "role": "Sailmaker",
+   "day": [
+    [390,"squay","Looks over last night's sails"],
+    [480,"nura","At the loft"],
+    [770,"nura","Stops for the midday prayer"],
+    [790,"nura","At the loft"],
+    [930,"fadi","Buys thread"],
+    [975,"nura","At the loft"],
+    [1110,"squay","Watches the boats"],
+    [1180,"J","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"J","Splices in her doorway; inside once her house is open to you"],
+   "jumuah": [765,825,"O","Gathers with the Port, at the sisters' side"],
+   "later": [
+    {"when":["done:nets_sails"],"say":"Nets and Sails done","at":[390,480],"place":"quay","what":"Fits the new sails on the north dock"},
+    {"when":["done:own_nura"],"say":"The Plane She Learned With done","at":[930,975],"place":"squay","what":"Works on the boat frame"}
+   ],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "uthman": {
+   "group": "The Pass",
+   "role": "Forge-master",
+   "day": [
+    [420,"uthman","Sweeps a forge that has no work"],
+    [770,"uthman","Stops for the midday prayer"],
+    [790,"fire","Eats at the cook fire"],
+    [840,"uthman","At the forge"],
+    [990,"uthman","Stops for ^Asr"],
+    [1010,"uthman","At the forge"],
+    [1140,"fire","Sits by the fire"],
+    [1215,"K","Home, and in for the night"]
+   ],
+   "rain": [840,1080,"L","In the forge workroom"],
+   "jumuah": [765,825,"uthman","Prays at the forge, until the masjid is whole"],
+   "later": [
+    {"when":["done:forge_town"],"say":"The Forge Town done","at":[420,770],"place":"furnace","what":"Mornings at the great furnace, now that it burns"},
+    {"when":["done:second_fire"],"say":"The Second Fire done","at":[1140,1290],"place":"uthman","what":"Works on into the dark: \"bright iron by night\""},
+    {"when":["hall:smiths"],"say":"Story told and the Smiths' Circle open to you","at":[840,990],"place":"smiths","what":"Afternoons in the Circle. Today he would stay there for good"}
+   ],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "yasir": {
+   "group": "The Oasis",
+   "role": "Caravan master",
+   "day": [
+    [330,"S","Sees to the pack animals"],
+    [480,"yasir","By the trade cart"],
+    [770,"yasir","Stops for the midday prayer"],
+    [790,"S","Eats in the court"],
+    [855,"yasir","By the trade cart"],
+    [990,"yasir","Stops for ^Asr"],
+    [1010,"owell","Walks the road to the well and back"],
+    [1095,"yasir","By the trade cart"],
+    [1200,"S","In for the night"]
+   ],
+   "dry": "It does not rain on the Oasis Road.",
+   "jumuah": [765,825,"S","The Oasis gathers in the caravanserai court, until the masjid is whole"],
+   "caravan": [360,1200,"away","Leaves the valley with the caravan at dawn, and is back by sunset. Every seventh day, three days after Jumu'ah",["done:caravan_through"]],
+   "notes": [["The Caravan Must Get Through done","caravan day","away","The caravan days begin. Before this he has no caravan to take"]],
+   "later": [
+    {"when":["done:own_yasir"],"say":"The Lead Bell done","at":[330,480],"place":"S","what":"The bell is on the first camel, and it is heard before he is seen"}
+   ],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "huda": {
+   "group": "The Oasis",
+   "role": "Stallkeeper",
+   "day": [
+    [390,"S","Does the caravanserai's accounts"],
+    [480,"huda","At the stall"],
+    [770,"huda","Stops for the midday prayer"],
+    [790,"huda","At the stall"],
+    [990,"huda","Stops for ^Asr"],
+    [1010,"huda","At the stall"],
+    [1140,"S","Closes the accounts"],
+    [1200,"Q","The Rest House, sisters' side, for the night"]
+   ],
+   "dry": "It does not rain on the Oasis Road.",
+   "jumuah": [765,825,"S","Stall closed. Gathers in the caravanserai court, at the sisters' side"],
+   "later": [
+    {"when":["done:wells_again"],"say":"The Wells Again done","at":[1050,1140],"days":[5],"place":"owell","what":"Once a week she writes up the wells"}
+   ],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "marwan": {
+   "group": "The Oasis",
+   "role": "Town elder",
+   "day": [
+    [420,"marwan","At his stall"],
+    [770,"marwan","Stops for the midday prayer"],
+    [790,"marwan","At his stall"],
+    [990,"marwan","Stops for ^Asr"],
+    [1010,"marwan","At his stall"],
+    [1200,"N","Home, and in for the night"]
+   ],
+   "dry": "It does not rain on the Oasis Road.",
+   "jumuah": [765,825,"marwan","Prays in the closed town. Once its gate is open he joins the caravanserai"],
+   "later": [
+    {"when":["town_open"],"say":"The closed town opens","at":[1080,1200],"place":"gwell","what":"Evenings at the great well"},
+    {"when":["done:four_doors"],"say":"Three Doors done","at":[540,630],"place":"doors","what":"Goes from door to door each morning"},
+    {"when":["done:own_marwan"],"say":"Thirty Years of Dust done","at":[1020,1080],"place":"N","what":"Shows people the white room"}
+   ],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "crew_1": {
+   "group": "The Oasis",
+   "role": "Road hand",
+   "why": "The two road hands appear once the closed town opens.",
+   "day": [
+    [450,"road1","Mends the north stretch"],
+    [770,"road1","Stops for the midday prayer"],
+    [790,"owell","Eats at the well"],
+    [840,"road1","Mends the north stretch"],
+    [1110,"N","Walks home to the town, for the night"]
+   ],
+   "dry": "It does not rain on the Oasis Road.",
+   "jumuah": [750,840,"S","Joins the caravanserai"],
+   "caravan": [360,1200,"away","Goes with Yasir as his hand",["done:caravan_through"]],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "crew_2": {
+   "group": "The Oasis",
+   "role": "Road hand",
+   "day": [
+    [450,"road2","Mends the south stretch"],
+    [770,"road2","Stops for the midday prayer"],
+    [790,"S","Eats at the caravanserai"],
+    [840,"road2","Mends the south stretch"],
+    [1110,"N","Walks home to the town, for the night"]
+   ],
+   "dry": "It does not rain on the Oasis Road.",
+   "jumuah": [750,840,"S","Joins the caravanserai"],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  }
+ }
+}

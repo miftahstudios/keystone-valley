@@ -14,7 +14,7 @@
 <div id="hud" hidden>
   <section id="me" class="slab" aria-label="Your traveller"></section>
   <section id="track" aria-live="polite"></section>
-  <div id="corner"><div id="north" aria-hidden="true"><b>N</b></div><canvas id="mini" width="300" height="300" role="button" tabindex="0" aria-label="Open the map"></canvas><div id="clock"></div></div>
+  <div id="corner"><canvas id="mini" width="300" height="300" role="button" tabindex="0" aria-label="Open the map"></canvas><button id="north" class="knob" aria-label="Turn the view to face north" title="Face north"><svg id="needle" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500l3.600 9.500H8.400z" fill="#e0523a"/><path d="M12 21.500l3.600-9.500H8.400z" fill="#f3e6c4"/></svg></button><button id="globe" class="knob" aria-label="Open the full map" title="Map (M)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.500 6l6-2.500 7 2.500 6-2.500V18l-6 2.500-7-2.500-6 2.500z" fill="#e8d3a0"/><path d="M8.500 3.500V18M15.500 6v14.500" stroke="#7a5a30" stroke-width="1.300"/><path d="M4.500 14c3-4 6 1 8-3s4-2 6.500-4" fill="none" stroke="#b5482f" stroke-width="1.600" stroke-dasharray="2.200 1.600"/></svg></button><div id="clock"></div></div>
   <div id="log" aria-live="polite"></div>
   <div id="banner" role="status"></div>
   <div id="doing"></div>
@@ -24,6 +24,7 @@
 <div id="hint" hidden></div>
 <div id="menu" class="slab" role="menu" hidden></div>
 <div id="fight" class="slab" hidden></div>
+<div id="hunt" class="slab" role="group" aria-label="The hunt" hidden></div>
 <div id="talk" class="slab" role="dialog" aria-live="polite" hidden></div>
 <div id="veil" hidden></div>
 <div id="window" class="slab" role="dialog" aria-modal="true" hidden></div>

@@ -27,13 +27,8 @@ export const letterRules = {
   hallOpen(id) { const H = this.D.halls.halls[id]; return H.skills.some(k => this.level(k) >= this.D.halls.entry); },
   hallShut(room) { const id = room.slice(5), H = this.D.halls.halls[id], n = this.D.halls.entry; return this.hallOpen(id) ? '' : `${H.name} opens its door to anyone with level ${n} in ${H.skills.slice(0, -1).join(', ')} or ${H.skills.at(-1)}.`; },
   masterIn(npc) { const id = Object.keys(this.D.halls.halls).find(k => this.D.halls.halls[k].master === npc); return id && this.s.flags.story && this.hallOpen(id) ? id : ''; },
-  /** Masters move into their halls once the story is told and this player may walk in after them. */
-  settle() {
-    const key = Object.keys(this.D.halls.halls).map(k => +this.hallOpen(k)).join('') + !!this.s.flags.story + this.guestId; if (key === this.hallKey) return; this.hallKey = key;
-    const G = this.D.life.guest, names = new Set([...Object.values(this.D.halls.halls).map(h => h.master), ...Object.keys(this.D.lines).filter(l => l.startsWith('guest_')).map(l => l.slice(6))]);
-    for (const n of names) { const e = this.world.byId[n]; if (!e) continue; e.home0 ||= e.home; const guest = n === this.guestId, room = guest ? 'guest' : this.masterIn(n) ? 'hall_' + this.masterIn(n) : undefined, inside = !!room, r = inside && this.world.R.rooms[room].rect, h = guest ? [(r[0] + r[2]) / 2 + G.at[0], (r[1] + r[3]) / 2 + G.at[1]] : inside ? [r[0] + 1.35, r[1] + 1.1] : e.home0; if (e.home === h || e.home[0] === h[0] && e.home[1] === h[1]) continue; e.home = h; [e.x, e.z] = h; e.goal = null; e.still = inside; e.room = room; }
-    this.walk();
-  },
+  /** Something has changed that may move people: a level, a story step, a guest. Everyone looks at their day again. */
+  settle() { this.replan = true; this.walk(); },
   /** The circle's work orders: six rungs, each asking for more, and then round again. What a rung pays is written on it. */
   rung(id) { const L = this.D.ladders[id], i = this.s.ladder[id] || 0; return { ...L[i], i, of: L.length, skills: this.D.halls.halls[id].skills, rounds: this.s.tally['ladder:' + id] || 0 }; },
   rungBlock(id) { const r = this.rung(id); if (!r.skills.some(k => this.level(k) >= r.level)) return `This one asks for level ${r.level} in ${r.skills.slice(0, -1).join(', ')} or ${r.skills.at(-1)}.`; const m = this.missing(r.items); return m.length ? `Still needed: ${m.join(', ')}.` : ''; },

@@ -2,7 +2,9 @@
 // how rough and metallic it is, how high it stands above its own base (for the dark of a wall's foot) and whether it glows.
 import * as T from '../../vendor/three/three.module.js'; import { surfaceLayers, foliage, noiseTex } from './textures.js';
 /** Shared by every shader, set once a frame. */
-export const U = { time: { value: 0 }, night: { value: 0 }, sunDir: { value: new T.Vector3(0, 1, 0) }, sunCol: { value: new T.Color() }, player: { value: new T.Vector3(0, 0, -10) }, cut: { value: new T.Vector4(0, 0, 0, 0) }, cutY: { value: 99 }, wind: { value: 1 }, noise: { value: null }, see: { value: 1 }, focus: { value: new T.Vector3() } };
+export const U = { time: { value: 0 }, night: { value: 0 }, sunDir: { value: new T.Vector3(0, 1, 0) }, sunCol: { value: new T.Color() }, player: { value: new T.Vector3(0, 0, -10) }, cut: { value: new T.Vector4(0, 0, 0, 0) }, cutY: { value: 99 }, wind: { value: 1 }, noise: { value: null }, see: { value: 1 }, focus: { value: new T.Vector3() }, stir: { value: 1 }, cloud: { value: new T.Vector3() } };
+/** The soft shade of a passing cloud, 0 to 1. U.cloud: how far the clouds have drifted, and how dark their shade is. */
+export const CLOUD = 'uniform vec3 uCloud; float cloudShade( sampler2D tx, vec2 w ) { return uCloud.z * smoothstep( .50, .68, texture2D( tx, w * .0062 - uCloud.xy ).r * .8 + texture2D( tx, w * .021 - uCloud.xy * 2. ).g * .2 ); }';
 // A warm grade after the filmic curve: a little more colour, a little lift in the darks.
 T.ShaderChunk.tonemapping_pars_fragment = T.ShaderChunk.tonemapping_pars_fragment.replace(/vec3 CustomToneMapping\( vec3 color \) \{[^}]*\}/, `vec3 CustomToneMapping( vec3 color ) { vec3 c = ACESFilmicToneMapping( color ); float l = dot( c, vec3( .2126, .7152, .0722 ) ); c = mix( vec3( l ), c, 1.16 ); c = mix( c, c * vec3( 1.035, 1.005, .95 ), smoothstep( .15, .8, l ) ); return clamp( c + vec3( .004, .005, .010 ) * ( 1. - l ), 0., 1. ); }`);
 // A lamp that is out of reach or unlit costs nothing: most of the day that is all of them.
@@ -25,8 +27,9 @@ let arrays; const surf = () => arrays ||= surfaceLayers();
 export function surface({ fade = true, skinned = false } = {}) {
   U.noise.value ||= noiseTex(); const [col, nor] = surf(), m = new T.MeshStandardMaterial({ vertexColors: true, side: T.DoubleSide, envMapIntensity: 1 });
   m.onBeforeCompile = s => {
-    SEE.uni(s); Object.assign(s.uniforms, { uCol: { value: col }, uNor: { value: nor }, uNight: U.night, uNoise: U.noise });
-    s.vertexShader = s.vertexShader.replace('#include <common>', `#include <common>\nattribute vec4 aM; attribute vec2 aT; varying vec4 vM; varying vec2 vT; varying vec2 vSt; varying vec3 vWP;`).replace('#include <begin_vertex>', `#include <begin_vertex>\nvM = aM; vT = aT; vSt = uv;`).replace('#include <project_vertex>', SEE.world);
+    SEE.uni(s); Object.assign(s.uniforms, { uCol: { value: col }, uNor: { value: nor }, uNight: U.night, uNoise: U.noise, uTime: U.time, uStir: U.stir });
+    s.vertexShader = s.vertexShader.replace('#include <common>', `#include <common>\nattribute vec4 aM; attribute vec2 aT; uniform float uTime, uStir; varying vec4 vM; varying vec2 vT; varying vec2 vSt; varying vec3 vWP;`).replace('#include <begin_vertex>', `#include <begin_vertex>\nvM = aM; vT = aT; vSt = uv;${skinned ? '' : `
+        if ( aT.x > 99. ) { float q = uTime * 1.6 - transformed.x * .8 - transformed.z * .6 - transformed.y * .9; transformed += uStir * ( aT.x - 100. ) * ( sin( q ) * .6 + sin( q * 2.3 + 1. ) * .3 + .25 ) * vec3( .055, .03, .065 ); } // cloth that stirs`}`).replace('#include <project_vertex>', SEE.world);
     s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>\nprecision highp sampler2DArray; uniform sampler2DArray uCol; uniform sampler2DArray uNor; uniform float uNight; uniform sampler2D uNoise; varying vec4 vM; varying vec2 vT; varying vec2 vSt; ${SEE.pars}`)
       .replace('#include <map_fragment>', `${fade ? 'seeThrough();' : ''}
         vec3 st = vec3( vSt, floor( vM.x + .5 ) ); vec4 tx = texture( uCol, st ); vec4 nx = texture( uNor, st ); diffuseColor.rgb *= pow( tx.rgb, vec3( 2.2 ) ) * 1.85;

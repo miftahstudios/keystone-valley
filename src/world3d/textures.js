@@ -29,7 +29,7 @@ export function groundLayers() {
   ]);
 }
 /** The surfaces things are built of. Pale, so that each object's own colour tints them. The number is repeats per metre. */
-export const SURF = { plain: [0, .5, .8], plaster: [1, .33, .92], ashlar: [2, .42, .88], wood: [3, .55, .78], roof: [4, .5, .82], cloth: [5, 1.4, .95], bark: [6, .7, .95], rock: [7, .4, .9], zellige: [8, .9, .3], lead: [9, .5, .42], straw: [10, .9, .95], rubble: [11, .5, .92] };
+export const SURF = { plain: [0, .5, .8], plaster: [1, .33, .92], ashlar: [2, .42, .88], wood: [3, .55, .78], roof: [4, .5, .82], cloth: [5, 1.4, .95], bark: [6, .7, .95], rock: [7, .4, .9], zellige: [8, .9, .3], lead: [9, .5, .42], straw: [10, .9, .95], rubble: [11, .5, .92], knit: [12, 1, .95] };
 export function surfaceLayers() {
   const { a, b, c, d, e } = fields(), rub = cells(N, 6, 8, 21, .7), chip = cells(N, 5, 5, 22, 1), R = rng(5), hue = Array.from({ length: 64 }, R), grey = (p, v) => { p[0] = p[1] = p[2] = v; };
   const bricks = (x, y, rows, cols, m) => { const v = y / N * rows, r = v | 0, u = (x / N * cols + (r % 2) * .5) % cols, q = u | 0, fu = u - q, fv = v - r, w = cols / rows; return [step(0, m, Math.min(fu / w, (1 - fu) / w, fv, 1 - fv)), hue[(r * 7 + q * 3) % 64], fu, fv]; };
@@ -47,6 +47,7 @@ export function surfaceLayers() {
     [6, (p, i, x, y) => { const f = y / N * 3 % 1, seam = step(0, .04, Math.min(f, 1 - f)); grey(p, (.62 + a[i] * .16 + b[i] * .08) * (.7 + seam * .3)); p[2] += .02; p[3] = .4 + seam * .3 + b[i] * .14; }],
     [8, (p, i, x, y) => { const w = c[wrap(y >> 3) * N + x] * .6 + d[wrap(y >> 4) * N + x] * .4; grey(p, .5 + w * .36); p[2] -= .06; p[3] = w; }],
     [11, (p, i) => { const g = step(.02, .16, rub.edge[i]); grey(p, lerp(.4, .56 + rub.id[i] * .22 + c[i] * .12, g)); p[2] -= rub.id[i] * .04; p[3] = g * (.55 + rub.id[i] * .15) + c[i] * .16; }],
+    [7, (p, i, x, y) => { const n = 8, u = (x / N * n + (a[i] - .5) * .35) % 1, rib = Math.pow(Math.abs(Math.sin((u < 0 ? u + 1 : u) * Math.PI)), .8), st = Math.sin(y / N * Math.PI * 2 * 22 + (x / N * n | 0) * 2.1) * .5 + .5; grey(p, .55 + rib * .14 + st * .05 * rib + b[i] * .12 + (a[i] - .5) * .2); p[3] = rib * .6 + st * .18 * rib + c[i] * .14; }],
   ]);
 }
 const canvas = (w, h, fn) => { const c = document.createElement('canvas'); c.width = w; c.height = h; fn(c.getContext('2d'), w, h); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 4; return t; };

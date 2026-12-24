@@ -1,0 +1,38 @@
+{
+ "_note": "Clothing sets (the owner's Clothing Sets Brief v1, approved with every proposal of docs/CLOTHING-AUDIT.md on 23 Dec 2026). Sixteen skill outfits, the Traveller's Set and six class garbs, four pieces each. Clothing, never armour: no combat stats. Colours are worked out here so that nothing a man can wear is gold, and every piece is cotton, wool, linen or leather, never silk. over: what is worn on top of the tunic (vest, apron or sash). hat: cap, brim, wrap or band; it goes over the hijab and never in its place.",
+ "slots": ["head", "body", "legs", "feet"],
+ "xp": {"piece": 0.01, "whole": 0.01},
+ "road": {"speed": 1.1, "clear": 6},
+ "prices": {
+  "work": {"head": 600, "body": 1100, "legs": 800, "feet": 500, "set": 2700},
+  "road": {"head": 800, "body": 1400, "legs": 1000, "feet": 800, "set": 3600},
+  "garb": {"head": 200, "body": 400, "legs": 250, "feet": 150, "set": 900}
+ },
+ "nouns": {"head": {"cap": "cap", "brim": "hat", "wrap": "head wrap", "band": "headband"}, "body": "tunic", "legs": {"boy": "trousers", "girl": "skirt"}, "feet": "boots"},
+ "materials": {"head": "cotton", "body": "cotton", "legs": "wool", "feet": "leather"},
+ "sets": {
+  "woodcutting": {"kind": "work", "skill": "Woodcutting", "who": "Woodcutter's", "hat": "cap", "head": "#5b3a26", "body": "#3f5f3a", "over": "vest", "top": "#6b4a30", "legs": "#4a3a2c", "feet": "#3a281a"},
+  "carpentry": {"kind": "work", "skill": "Carpentry", "who": "Carpenter's", "hat": "band", "head": "#7a3b2a", "body": "#c9bda6", "over": "apron", "top": "#7d5535", "legs": "#5a4a3c", "feet": "#4a3020"},
+  "construction": {"kind": "work", "skill": "Construction", "who": "Builder's", "hat": "wrap", "head": "#d8cfbd", "body": "#8a8478", "over": "vest", "top": "#8e4a34", "legs": "#4e4a46", "feet": "#3c2c20"},
+  "mining": {"kind": "work", "skill": "Mining", "who": "Miner's", "hat": "wrap", "head": "#93452f", "body": "#5c6670", "over": "apron", "top": "#4a3324", "legs": "#33363c", "feet": "#241c16"},
+  "smithing": {"kind": "work", "skill": "Smithing", "who": "Smith's", "hat": "band", "head": "#2c2c30", "body": "#6e3228", "over": "apron", "top": "#2e241e", "legs": "#2f2f34", "feet": "#1c1814"},
+  "fishing": {"kind": "work", "skill": "Fishing", "who": "Fisher's", "hat": "brim", "head": "#cdbfa2", "body": "#3f6f8c", "over": "vest", "top": "#d5cbb6", "legs": "#2f4656", "feet": "#4a3626"},
+  "cooking": {"kind": "work", "skill": "Cooking", "who": "Cook's", "hat": "cap", "head": "#f0ebe0", "body": "#a65a42", "over": "apron", "top": "#efe9dc", "legs": "#5b5048", "feet": "#3a2a20"},
+  "farming": {"kind": "work", "skill": "Farming", "who": "Farmer's", "hat": "brim", "head": "#c8b48e", "body": "#6d7a45", "over": "sash", "top": "#8a4a32", "legs": "#6a5642", "feet": "#4a3422"},
+  "herbalism": {"kind": "work", "skill": "Herbalism", "who": "Herbalist's", "hat": "brim", "head": "#8d8a72", "body": "#8fa58a", "over": "apron", "top": "#e2dcca", "legs": "#4c5c4a", "feet": "#4a3a2a"},
+  "animals": {"kind": "work", "skill": "Animal Care", "who": "Herder's", "hat": "wrap", "head": "#a8a093", "body": "#d9d1c0", "over": "vest", "top": "#7b6a58", "legs": "#5e5044", "feet": "#44301f"},
+  "hunting": {"kind": "work", "skill": "Hunting", "who": "Hunter's", "hat": "cap", "head": "#4a4a34", "body": "#59603f", "over": "vest", "top": "#4b3524", "legs": "#3e3a2c", "feet": "#2e2016"},
+  "scholarship": {"kind": "work", "skill": "Scholarship", "who": "Scholar's", "hat": "cap", "head": "#2b3a5c", "body": "#e6e1d5", "over": "vest", "top": "#2f4068", "legs": "#3a4256", "feet": "#241a14"},
+  "cartography": {"kind": "work", "skill": "Cartography", "who": "Surveyor's", "hat": "brim", "head": "#5f5344", "body": "#b8ac94", "over": "vest", "top": "#2f6a66", "legs": "#54503f", "feet": "#4a3020"},
+  "trading": {"kind": "work", "skill": "Trading", "who": "Trader's", "hat": "wrap", "head": "#6a3558", "body": "#38577c", "over": "sash", "top": "#7a3a60", "legs": "#33384a", "feet": "#52201a"},
+  "crafting": {"kind": "work", "skill": "Crafting", "who": "Crafter's", "hat": "band", "head": "#2f6f70", "body": "#cbb9a0", "over": "apron", "top": "#33605e", "legs": "#5a4b40", "feet": "#3e2c20"},
+  "weaving": {"kind": "work", "skill": "Weaving", "who": "Weaver's", "hat": "wrap", "head": "#8c3038", "body": "#ddd3c2", "over": "sash", "top": "#8c3038", "legs": "#5c3a44", "feet": "#4a2e24"},
+  "traveller": {"kind": "road", "who": "Traveller's", "hat": "wrap", "head": "#5f7d80", "body": "#a59a88", "over": "vest", "top": "#3f5560", "legs": "#5a5248", "feet": "#4b3626"},
+  "craftsman": {"kind": "garb", "cls": "craftsman", "who": "Craftsman's garb", "hat": "cap", "head": "#35505f", "body": "#a9b0b0", "over": "vest", "top": "#35505f", "legs": "#5b3b30", "feet": "#2a1e18"},
+  "provider": {"kind": "garb", "cls": "provider", "who": "Provider's garb", "hat": "wrap", "head": "#b56a4a", "body": "#e4dccb", "over": "sash", "top": "#b05a3c", "legs": "#6e3f30", "feet": "#4a2c20"},
+  "ranger": {"kind": "garb", "cls": "ranger", "who": "Ranger's garb", "hat": "brim", "head": "#3b4a4a", "body": "#6f8486", "over": "vest", "top": "#2f3f3c", "legs": "#2f3a38", "feet": "#1f1a16"},
+  "merchant": {"kind": "garb", "cls": "merchant", "who": "Merchant's garb", "hat": "wrap", "head": "#e6dfd2", "body": "#7c2f38", "over": "vest", "top": "#3a2a3c", "legs": "#3a2a3c", "feet": "#2a1816"},
+  "student": {"kind": "garb", "cls": "student", "who": "Student's garb", "hat": "cap", "head": "#54718c", "body": "#8fa9bf", "over": "sash", "top": "#33506e", "legs": "#3c4a5c", "feet": "#3a2a20"},
+  "sailor": {"kind": "garb", "cls": "sailor", "who": "Sailor's garb", "hat": "band", "head": "#a03c34", "body": "#f0ece2", "over": "sash", "top": "#a03c34", "legs": "#26364c", "feet": "#2c211a"}
+ }
+}

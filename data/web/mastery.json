@@ -3,23 +3,28 @@
  "cloaks": {
   "Woodcutting": {
    "item": "cloak_woodcutting",
-   "perk": "You chop a tenth faster."
+   "perk": "Old oaks give one extra log with every cut.",
+   "gives": {"nodes": ["old_oak"], "on": "each"}
   },
   "Carpentry": {
    "item": "cloak_carpentry",
-   "perk": "You work wood a seventh faster."
+   "perk": "A beam takes two planks, not three.",
+   "gives": {"less": {"beam": {"planks": 1}}}
   },
   "Mining": {
    "item": "cloak_mining",
-   "perk": "You mine a tenth faster."
+   "perk": "The last strike on a silver or gold rock gives one extra ore.",
+   "gives": {"nodes": ["silver_rock", "gold_rock"], "on": "last"}
   },
   "Smithing": {
    "item": "cloak_smithing",
-   "perk": "You forge and smelt a seventh faster."
+   "perk": "Each batch of nails or iron fittings has one more in it.",
+   "gives": {"more": {"nails": 1, "iron_fittings": 1}}
   },
   "Fishing": {
    "item": "cloak_fishing",
-   "perk": "You fish a tenth faster."
+   "perk": "The first catch from a full shoal gives one extra fish.",
+   "gives": {"nodes": ["fish_spot", "deep_fish", "net_float"], "on": "first"}
   },
   "Cooking": {
    "item": "cloak_cooking",
@@ -27,31 +32,37 @@
   },
   "Farming": {
    "item": "cloak_farming",
-   "perk": "Your wheat grows a quarter sooner."
+   "perk": "The last picking from a date palm or olive tree gives one extra.",
+   "gives": {"nodes": ["palm", "olive_tree"], "on": "last"}
   },
   "Animal Care": {
    "item": "cloak_animal_care",
-   "perk": "Animals are ready again a quarter sooner."
+   "perk": "Each visit to a beehive gives one extra honeycomb.",
+   "gives": {"animals": ["beehive"]}
   },
   "Herbalism": {
    "item": "cloak_herbalism",
-   "perk": "Picking herbs costs no Resolve."
+   "perk": "The last cutting from a herb bed gives one extra.",
+   "gives": {"nodes": ["herb", "desert_herb", "rare_herb"], "on": "last"}
   },
   "Crafting": {
    "item": "cloak_crafting",
-   "perk": "You craft a seventh faster."
+   "perk": "Each pressing of lamp oil fills three flasks, not two.",
+   "gives": {"more": {"lamp_oil": 1}}
   },
   "Weaving": {
    "item": "cloak_weaving",
-   "perk": "You weave a seventh faster."
+   "perk": "A woven rug takes three cloths, not four.",
+   "gives": {"less": {"woven_rug": {"cloth": 1}}}
   },
   "Construction": {
    "item": "cloak_construction",
-   "perk": "Work orders teach a twentieth more."
+   "perk": "Work orders can be filled straight from the bank."
   },
   "Hunting": {
    "item": "cloak_hunting",
-   "perk": "Trails and nets are fresh again a quarter sooner."
+   "perk": "Every finished trail gives one extra pelt.",
+   "gives": {"nodes": ["game_trail", "desert_trail"], "on": "last", "item": "pelt"}
   },
   "Trading": {
    "item": "cloak_trading",
@@ -78,6 +89,13 @@
    "perk": "A press is softened by 3% more."
   }
  },
+ "_experts": "The four expert capes (owner's brief of 23 Dec 2026): trophies between the Mastery Cloaks and the Valley's Cloak, with no perk. Stewardship is in no group. They are kept out of the ledger, and their Record entries out of the Key's count, so that the Key asks what it always asked.",
+ "experts": {
+  "cape_gatherer": {"skills": ["Woodcutting", "Mining", "Fishing", "Farming", "Hunting"], "small": "Every gatherer's skill at 99", "text": "Woodcutting, Mining, Fishing, Farming and Hunting, all at 99."},
+  "cape_artisan": {"skills": ["Carpentry", "Smithing", "Cooking", "Crafting", "Weaving", "Herbalism", "Construction"], "small": "Every artisan's skill at 99", "text": "Carpentry, Smithing, Cooking, Crafting, Weaving, Herbalism and Construction, all at 99."},
+  "cape_citizen": {"skills": ["Trading", "Cartography", "Scholarship", "Animal Care"], "small": "Every citizen's skill at 99", "text": "Trading, Cartography, Scholarship and Animal Care, all at 99."},
+  "cape_combatant": {"skills": ["Attack", "Strength", "Defence"], "small": "Every combatant's skill at 99", "text": "Attack, Strength and Defence, all at 99."}
+ },
  "items": {
   "cloak_woodcutting": {
    "name": "Mastery Cloak of Woodcutting",
@@ -87,7 +105,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Woodcutting. While you wear it: you chop a tenth faster."
+   "examine": "For reaching level 99 in Woodcutting. While you wear it: old oaks give one extra log with every cut."
   },
   "cloak_carpentry": {
    "name": "Mastery Cloak of Carpentry",
@@ -97,7 +115,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Carpentry. While you wear it: you work wood a seventh faster."
+   "examine": "For reaching level 99 in Carpentry. While you wear it: a beam takes two planks, not three."
   },
   "cloak_mining": {
    "name": "Mastery Cloak of Mining",
@@ -107,7 +125,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Mining. While you wear it: you mine a tenth faster."
+   "examine": "For reaching level 99 in Mining. While you wear it: the last strike on a silver or gold rock gives one extra ore."
   },
   "cloak_smithing": {
    "name": "Mastery Cloak of Smithing",
@@ -117,7 +135,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Smithing. While you wear it: you forge and smelt a seventh faster."
+   "examine": "For reaching level 99 in Smithing. While you wear it: each batch of nails or iron fittings has one more in it."
   },
   "cloak_fishing": {
    "name": "Mastery Cloak of Fishing",
@@ -127,7 +145,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Fishing. While you wear it: you fish a tenth faster."
+   "examine": "For reaching level 99 in Fishing. While you wear it: the first catch from a full shoal gives one extra fish."
   },
   "cloak_cooking": {
    "name": "Mastery Cloak of Cooking",
@@ -147,7 +165,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Farming. While you wear it: your wheat grows a quarter sooner."
+   "examine": "For reaching level 99 in Farming. While you wear it: the last picking from a date palm or olive tree gives one extra."
   },
   "cloak_animal_care": {
    "name": "Mastery Cloak of Animal Care",
@@ -157,7 +175,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Animal Care. While you wear it: animals are ready again a quarter sooner."
+   "examine": "For reaching level 99 in Animal Care. While you wear it: each visit to a beehive gives one extra honeycomb."
   },
   "cloak_herbalism": {
    "name": "Mastery Cloak of Herbalism",
@@ -167,7 +185,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Herbalism. While you wear it: picking herbs costs no Resolve."
+   "examine": "For reaching level 99 in Herbalism. While you wear it: the last cutting from a herb bed gives one extra."
   },
   "cloak_crafting": {
    "name": "Mastery Cloak of Crafting",
@@ -177,7 +195,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Crafting. While you wear it: you craft a seventh faster."
+   "examine": "For reaching level 99 in Crafting. While you wear it: each pressing of lamp oil fills three flasks, not two."
   },
   "cloak_weaving": {
    "name": "Mastery Cloak of Weaving",
@@ -187,7 +205,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Weaving. While you wear it: you weave a seventh faster."
+   "examine": "For reaching level 99 in Weaving. While you wear it: a woven rug takes three cloths, not four."
   },
   "cloak_construction": {
    "name": "Mastery Cloak of Construction",
@@ -197,7 +215,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Construction. While you wear it: work orders teach a twentieth more."
+   "examine": "For reaching level 99 in Construction. While you wear it: work orders can be filled straight from the bank."
   },
   "cloak_hunting": {
    "name": "Mastery Cloak of Hunting",
@@ -207,7 +225,7 @@
    "kept": true,
    "slot": "cape",
    "material": "wool",
-   "examine": "For reaching level 99 in Hunting. While you wear it: trails and nets are fresh again a quarter sooner."
+   "examine": "For reaching level 99 in Hunting. While you wear it: every finished trail gives one extra pelt."
   },
   "cloak_trading": {
    "name": "Mastery Cloak of Trading",
@@ -278,6 +296,54 @@
    "slot": "cape",
    "material": "wool",
    "examine": "For level 99 in every skill. While you wear it, every Mastery Cloak's perk is with you."
+  },
+  "cape_gatherer": {
+   "name": "Gatherer's Cape",
+   "short": "Cape",
+   "color": [0.62, 0.5, 0.3],
+   "trim": "#0b6b3a",
+   "single": true,
+   "kept": true,
+   "noLedger": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Woodcutting, Mining, Fishing, Farming and Hunting. It does nothing but say so."
+  },
+  "cape_artisan": {
+   "name": "Artisan's Cape",
+   "short": "Cape",
+   "color": [0.58, 0.27, 0.18],
+   "trim": "#0b6b3a",
+   "single": true,
+   "kept": true,
+   "noLedger": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Carpentry, Smithing, Cooking, Crafting, Weaving, Herbalism and Construction. It does nothing but say so."
+  },
+  "cape_citizen": {
+   "name": "Citizen's Cape",
+   "short": "Cape",
+   "color": [0.2, 0.32, 0.5],
+   "trim": "#0b6b3a",
+   "single": true,
+   "kept": true,
+   "noLedger": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Trading, Cartography, Scholarship and Animal Care. It does nothing but say so."
+  },
+  "cape_combatant": {
+   "name": "Combatant's Cape",
+   "short": "Cape",
+   "color": [0.36, 0.35, 0.38],
+   "trim": "#0b6b3a",
+   "single": true,
+   "kept": true,
+   "noLedger": true,
+   "slot": "cape",
+   "material": "wool",
+   "examine": "For reaching level 99 in Attack, Strength and Defence. It does nothing but say so."
   },
   "keepers_cloak": {
    "name": "The Keeper's Cloak",

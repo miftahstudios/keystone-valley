@@ -46,20 +46,21 @@ export const questRules = {
   // ---------------------------------------------------------------- talking
   talkTo(npc) {
     this.talkNpc = npc; const D = this.D;
+    const who = this.world.byId[npc]; if (npc === 'captain') return this.sparTalk(); if (who?.stands) return this.walkAsk(who);
     // 1. a stage that waits for this person
     const mine = this.active().sort((a, b) => (b === this.tracked()) - (a === this.tracked()));
     for (const id of mine) { const st = this.stageOf(id); if ((st.type === 'talk' || st.type === 'choice') && st.npc === npc && this.holds(st.needs)) return this.finishTalk(id, st); }
     for (const id of mine) { const r = this.stageOf(id).refill; if (r && r.npc === npc) { const want = this.stageOf(id).needs[r.item], n = want - this.have(r.item); if (n > 0) { this.give({ [r.item]: want }); return this.say(this.linesOf(r.lines)); } } }
-    if (this.bringBack(npc) || this.guestTalk(npc) || this.letterErrand(npc)) return;
+    if (this.bringBack(npc) || this.jobTalk(npc) || this.guestTalk(npc) || this.letterErrand(npc)) return;
     // 2. work this person offers
     const offer = this.offeredBy(npc);
     if (offer) { const q = D.quests[offer], alt = q.offer_if && this.flag(q.offer_if.flag); return this.say(this.linesOf(alt ? q.offer_if.lines : q.offer), {}, () => { this.talk = { offer, npc }; this.emit('dialogue', this.talk); }); }
-    if (this.friendTalk(npc)) return;
+    if (this.friendTalk(npc) || this.huntTalk(npc, true)) return;
     // 3. work in hand that this person knows about
     if (npc === 'yusuf' && !mine.includes('feast_masjid') && !mine.includes('own_yusuf') && !this.miniBy(npc)) return this.yusuf();
     for (const id of mine) { const st = this.stageOf(id), k = (st.active || {})[npc] || D.quests[id].active[npc]; if (k) { const o = this.objective(id); return this.say(this.fill(k, o)); } }
     const mini = this.miniBy(npc); if (mini) return this.say(this.linesOf(D.quests[mini].offer), {}, () => { this.talk = { offer: mini, npc }; this.emit('dialogue', this.talk); });
-    if (npc === 'abdullah') return this.lesson();
+    if (this.huntTalk(npc)) return; if (npc === 'abdullah') return this.lesson();
     if (npc === 'idris') return this.idris();
     // 4. what they say otherwise
     const wait = this.waiting().find(id => D.quests[id].giver === npc); if (wait) this.note(`${D.quests[wait].name} asks for ${this.questAsks(wait)}.`);
@@ -74,7 +75,7 @@ export const questRules = {
   words(id) { const d = this.D.quests[id]; return { quest: d.name, giver: this.npcName(d.giver), place: d.place }; },
   lesson() {
     if (this.s.flags.zabiha) return this.say(this.linesOf('_talk_abdullah#1'));
-    this.say(this.linesOf('_talk_abdullah#0'), {}, () => { this.s.flags.zabiha = true; this.gain('Scholarship', 40); this.banner("You have taken the shaykh's zabiha lesson. Hunting is open to you, and the Forest gate will weigh it."); this.checkQuests(); this.autosave(); });
+    this.say(this.linesOf('_talk_abdullah#0'), {}, () => { this.s.flags.zabiha = true; this.gain('Scholarship', 40); this.banner("You have taken the shaykh's zabiha lesson. The Forest gate will weigh it."); this.checkQuests(); this.autosave(); });
   },
   idris() {
     const { n, of: all } = this.surveyed();
@@ -148,11 +149,12 @@ export const questRules = {
   },
   /** The thing itself, nearest first; or the gate in the way. */
   targetOf(t) {
-    if (!t) return null; let list = this.world.byId[t] ? [this.world.byId[t]] : this.world.ents.filter(e => e.kind === t); list = list.filter(e => this.present(e) && !(e.work && (this.s.works[e.id] || e.kind === 'doorstep' && !this.atStage(this.D.works[e.work].quest, 'doors')))); if (!list.length) return null;
+    if (!t) return null; const who = this.world.byId[t]; if (who?.in && this.livesHere(t)) return this.world.byId[who.in] || null; let list = this.world.byId[t] ? [this.world.byId[t]] : this.world.ents.filter(e => e.kind === t); list = list.filter(e => this.present(e) && !(e.work && (this.s.works[e.id] || e.kind === 'doorstep' && !this.atStage(this.D.works[e.work].quest, 'doors')))); if (!list.length) return null;
     const live = list.filter(e => !this.nodes[e.id]?.left); if (live.length) list = live; return list.sort((a, b) => Math.hypot(a.x - this.p.x, a.z - this.p.z) - Math.hypot(b.x - this.p.x, b.z - this.p.z))[0];
   },
   tracker() {
     if (this.cave) return this.caveTracker();
+    const out = this.outTracker(); if (out) return out;
     const id = this.tracked(); if (id) { const o = this.objective(id); return { id, title: this.D.quests[id].name, ...o, ent: this.targetOf(o.target) }; }
     const n = this.offers()[0]; if (n) { const w = this.words(n); return { title: 'No quest in hand', text: `Visit ${w.giver}, ${w.place}.`, then: `There is work waiting there: ${w.quest}.`, count: '', ent: this.targetOf(this.D.quests[n].giver) }; }
     const near = this.waiting()[0]; if (near) { const w = this.words(near), k = this.questShort(near)[0][0]; return { title: w.quest, text: `${w.giver} will ask for ${this.questAsks(near)}.`, then: this.D.pace.where?.[k] || '', count: '', ent: this.targetOf(this.D.pace.at?.[k]) }; }
@@ -160,10 +162,10 @@ export const questRules = {
     const st = this.D.stages[this.s.stage]; if (st) { const m = this.stageMissing(); return { title: "The masjid's restoration", text: `${st.name}: ${m.length ? 'still needed, ' + m.join(', ') : 'you have all it takes'}.`, then: 'The restoration board stands by the courtyard gate.', count: '', ent: this.world.byId.courtyard_board }; }
     return { title: 'The valley is yours', text: 'Nobody is waiting on you just now. Rest, practise your trades, or look to the notice board.', count: '', ent: null };
   },
-  hasIcon(npc) { if (this.offeredBy(npc)) return 'offer'; for (const id of this.active()) { const st = this.stageOf(id); if ((st.type === 'talk' || st.type === 'choice') && st.npc === npc && this.holds(st.needs)) return 'ready'; } return this.miniBy(npc) ? 'offer' : ''; },
+  hasIcon(npc) { if (this.world.byId[npc]?.stands) return 'offer'; if (this.offeredBy(npc)) return 'offer'; if (this.jobsIn('held').some(j => j.giver === npc)) return 'ready'; for (const id of this.active()) { const st = this.stageOf(id); if ((st.type === 'talk' || st.type === 'choice') && st.npc === npc && this.holds(st.needs)) return 'ready'; } return this.miniBy(npc) ? 'offer' : ''; },
   neededCount(item) { let n = 0; for (const id of this.active()) { const st = this.stageOf(id); if (st.type === 'talk') n += st.needs?.[item] || 0; } return n; },
   steps(id) { const d = this.D.quests[id], q = this.q(id); return d.stages.slice(0, q.state === 'done' ? 99 : q.stage + 1).map((s, i) => { const done = q.state === 'done' || i < q.stage; const o = done ? { text: s.text } : this.objective(id); return { text: o.text + (o.count ? ` (${o.count})` : ''), done }; }); },
 
   /** The feast: everyone Godot seats is brought to the courtyard, and goes home after. */
-  gather(home) { for (const [id, p] of Object.entries(this.D.feastSpots)) { const e = this.world.byId[id]; [e.x, e.z] = home ? e.home : [p[0], p[2]]; e.goal = null; } const c = this.world.byId.maroosh; [c.x, c.z] = home ? c.home : [1.3, .6]; this.emit('change'); },
+  gather(home) { for (const [id, p] of Object.entries(this.D.feastSpots)) { const e = this.world.byId[id]; [e.x, e.z] = [p[0], p[2]]; Object.assign(e, { goal: null, way: null, in: '', room: undefined, to: '', at: '', pray: false }); } if (home) this.placeAll(); const c = this.world.byId.maroosh; [c.x, c.z] = home ? c.home : [1.3, .6]; this.emit('change'); },
 };

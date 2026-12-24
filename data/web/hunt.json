@@ -1,0 +1,68 @@
+{
+  "_note": "Hunting, phase 1: the wait and the bow (approved by the owner, 23 Dec 2026, from docs/HUNTING-BRIEF.md). One hunt takes the whole visit, and every method pays the same. Nothing here rolls: winds, walks and signs are all read from these tables.",
+  "nodes": {
+    "game_trail": {"skill": "Hunting", "item": "raw_meat", "xp": 45, "charges": 2, "respawn": 40, "verb": "Track", "gives": "pelt"}
+  },
+  "items": {
+    "hunting_bow": {"name": "Hunting bow", "short": "Bow", "color": [0.55, 0.36, 0.18], "slot": "weapon", "material": "wood", "bow": true, "accuracy": 4, "strength": 1, "weight": 1.2, "req": ["Attack", 1], "single": true},
+    "arrow": {"name": "Arrows", "short": "Arrows", "color": [0.78, 0.62, 0.4], "slot": "ammo"}
+  },
+  "_arms": "The bow is a weapon and arrows are its ammunition (the owner's equipment brief, 23 Dec 2026). PROPOSED [P], for the owner to approve: the bow's accuracy, strength and Attack level (the shod staff's numbers, at level 1), and the arrows' recipe and price.",
+  "recipes": [{"station": "workbench", "in": [["planks", 2], ["cloth", 1]], "out": "hunting_bow", "skill": "Carpentry", "level": 5, "xp": 40},
+    {"station": "workbench", "in": [["planks", 1]], "out": "arrow", "out_n": 10, "skill": "Carpentry", "level": 5, "xp": 10}],
+  "shop_buy": {"omar": {"hunting_bow": 120, "arrow": 2}},
+  "wait": {"near": 4, "far": 9, "leave": 18, "_scent": "the trail is downwind when it lies within this many degrees of the way the wind blows", "scent": 55, "calm": 0.5, "rise": 0.9, "fall": 0.3, "input": 0.2, "turn": 0.15, "pace": 0.95, "window": 1.0},
+  "bow": {"reach": 0.9, "draw": 0.9, "round": 2.0, "steady": [0.5, 1.2], "tire": 7, "back": 1.4},
+  "beasts": {"game_trail": "deer", "desert_trail": "gazelle"},
+  "_wind": "which way the wind blows, for seven days and the eight three-hour parts of each",
+  "wind": [["E","NE","N","NE","E","SE","S","SW"], ["N","NW","W","SW","S","SE","E","NE"], ["W","W","NW","N","NE","N","NW","W"], ["S","SE","E","E","NE","N","NW","N"], ["NE","E","SE","S","SW","W","SW","S"], ["NW","N","NE","E","E","SE","S","SE"], ["SW","S","SE","E","NE","N","N","NW"]],
+  "_trails": "routes: two closed walks for the animal, each starting far off and passing the trail at its eighth point; the one farther from the player is used. tracks: the signs to follow, the false ones beside them, and where the animal then stands; the two take turns by the day.",
+  "trails": {
+    "trail_1": {"routes": [
+      [[4.07,-39.91],[5.09,-39.39],[6.7,-39.57],[8.57,-40.42],[10.34,-41.78],[11.65,-43.37],[12.24,-44.87],[12,-46],[10.97,-46.52],[9.36,-46.34],[7.49,-45.49],[5.73,-44.14],[4.42,-42.55],[3.83,-41.04]],
+      [[21.66,-48.59],[20.91,-49.47],[19.36,-49.91],[17.3,-49.84],[15.15,-49.27],[13.33,-48.3],[12.21,-47.13],[12,-46],[12.75,-45.12],[14.3,-44.67],[16.36,-44.75],[18.51,-45.32],[20.33,-46.29],[21.45,-47.45]]],
+      "tracks": [
+      {"signs":[[11.29,-48.98],[11.4,-52.11],[12.67,-55.75]],"false":[[8.95,-45.71],[8.19,-48.6],[15.21,-51.51]],"at":[13.1,-62.73]},
+      {"signs":[[8.64,-47.01],[5.44,-45.88],[3.17,-43.29]],"false":[[12.76,-49.42],[7.83,-50.31],[8.53,-44.37]],"at":[1.45,-36.5]}]},
+    "trail_2": {"routes": [
+      [[-3.34,-37],[-3.25,-38.15],[-4.03,-39.57],[-5.54,-40.97],[-7.46,-42.08],[-9.43,-42.68],[-11.05,-42.65],[-12,-42],[-12.09,-40.85],[-11.31,-39.43],[-9.8,-38.03],[-7.88,-36.92],[-5.91,-36.32],[-4.29,-36.35]],
+      [[-15.83,-51.24],[-16.2,-50.55],[-16.12,-49.08],[-15.6,-47.12],[-14.75,-45.07],[-13.73,-43.32],[-12.75,-42.22],[-12,-42],[-11.63,-42.69],[-11.71,-44.16],[-12.23,-46.11],[-13.08,-48.17],[-14.1,-49.92],[-15.08,-51.01]]],
+      "tracks": [
+      {"signs":[[-9.32,-40.48],[-7.16,-37.33],[-5.82,-34.3]],"false":[[-11.26,-45],[-12.38,-38.21],[-4.67,-39.52]],"at":[-5.28,-27.32]},
+      {"signs":[[-12.06,-38.37],[-10.72,-34.88],[-7.62,-33.88]],"false":[[-15.61,-42.35],[-15.8,-38.16],[-8.93,-37.6]],"at":[-1.85,-29.93]}]},
+    "trail_3": {"routes": [
+      [[-4.66,-55],[-3.71,-54.35],[-2.09,-54.32],[-0.12,-54.92],[1.8,-56.03],[3.31,-57.43],[4.09,-58.85],[4,-60],[3.05,-60.65],[1.43,-60.68],[-0.54,-60.08],[-2.46,-58.97],[-3.97,-57.57],[-4.75,-56.15]],
+      [[11.93,-66.09],[10.91,-66.61],[9.3,-66.43],[7.43,-65.58],[5.66,-64.22],[4.35,-62.63],[3.76,-61.13],[4,-60],[5.03,-59.48],[6.64,-59.66],[8.51,-60.51],[10.27,-61.86],[11.58,-63.45],[12.17,-64.96]]],
+      "tracks": [
+      {"signs":[[4.22,-63.12],[6.97,-64.88],[9.74,-66.05]],"false":[[7.04,-59.26],[1.95,-65.45],[7.97,-62.04]],"at":[16.71,-66.61]},
+      {"signs":[[7.35,-61.29],[9.58,-63.68],[12.76,-64.76]],"false":[[5.71,-56.84],[8.96,-58.45],[9.18,-67.02]],"at":[17.61,-69.82]}]},
+    "desert_trail_1": {"routes": [
+      [[75.34,46.6],[76.29,47.25],[77.91,47.28],[79.88,46.68],[81.8,45.57],[83.31,44.17],[84.09,42.75],[84,41.6],[83.05,40.95],[81.43,40.92],[79.46,41.52],[77.54,42.63],[76.03,44.03],[75.25,45.45]],
+      [[85.31,51.51],[86.06,50.92],[86.53,49.45],[86.63,47.42],[86.34,45.21],[85.72,43.27],[84.88,41.98],[84,41.6],[83.25,42.2],[82.77,43.66],[82.67,45.7],[82.96,47.9],[83.59,49.84],[84.42,51.13]]],
+      "tracks": [
+      {"signs":[[80.31,40.28],[77.5,37.9],[75.9,35.05]],"false":[[81.95,44.94],[77.69,42.86],[74.74,39.64]],"at":[75.44,28.07]},
+      {"signs":[[83.25,45.47],[82.4,49.05],[81.7,52.68]],"false":[[80.06,41.36],[86.91,45.1],[78.96,47.69]],"at":[80.71,59.61]}]},
+    "desert_trail_2": {"routes": [
+      [[102.09,44.69],[102.44,45.79],[103.71,46.8],[105.63,47.52],[107.84,47.81],[109.89,47.61],[111.37,46.97],[112,46],[111.64,44.9],[110.38,43.89],[108.45,43.17],[106.25,42.88],[104.2,43.08],[102.71,43.73]],
+      [[119.07,38.93],[118.29,38.85],[116.97,39.49],[115.36,40.71],[113.78,42.29],[112.56,43.89],[111.92,45.22],[112,46],[112.78,46.08],[114.11,45.44],[115.71,44.22],[117.29,42.64],[118.51,41.03],[119.15,39.71]]],
+      "tracks": [
+      {"signs":[[114.42,43.94],[114.95,40.57],[115.14,37.35]],"false":[[112.92,49.04],[111.04,43.48],[118.13,41.11]],"at":[112.48,30.88]},
+      {"signs":[[109.35,43.57],[106.32,42.85],[103.21,44.14]],"false":[[110.47,49.26],[110.14,40.56],[108.08,45.72]],"at":[96.37,45.62]}]}
+  },
+  "lines": {
+    "hunters_lesson_accept": [["Salim", "[PLACEHOLDER — Salim explains the wait: taking a stand, minding the wind, keeping still.]"]],
+    "hunt_startled": [["Salim", "[PLACEHOLDER — Salim, during the lesson, when the player has startled an animal.]"]],
+    "hunt_salim_bow": [["Salim", "[PLACEHOLDER — Salim, after the lesson: a bow is another way, and where to find one.]"]],
+    "hunt_omar": [["Omar", "[PLACEHOLDER — Omar shows the bow for the first time.]"]],
+    "hunt_bilal": [["Bilal", "[PLACEHOLDER — Bilal, the first time the bow can be made at his bench.]"]],
+    "hunt_bow_item": [["", "[PLACEHOLDER — Examining the bow.]"]],
+    "hunt_arrow_item": [["", "[PLACEHOLDER — Examining the arrows.]"]],
+    "hunt_wind": [["", "[PLACEHOLDER — The wind is carrying your scent to the trail.]"]],
+    "hunt_gone": [["", "[PLACEHOLDER — Too much disturbance: the animal has gone.]"]],
+    "hunt_passed": [["", "[PLACEHOLDER — The closest pass went by. It will come round again.]"]],
+    "hunt_wrong": [["", "[PLACEHOLDER — That sign leads nowhere.]"]],
+    "hunt_missed": [["", "[PLACEHOLDER — The shot missed.]"]],
+    "hunt_took_wait": [["", "[PLACEHOLDER — The take is made after a wait.]"]],
+    "hunt_took_bow": [["", "[PLACEHOLDER — The take is made with the bow.]"]]
+  }
+}

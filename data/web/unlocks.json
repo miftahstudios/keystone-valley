@@ -1,0 +1,15 @@
+{
+ "_note": "What a skill's page lists beside the tables the game already has. 'places' are things with no table of their own, 'makes' says whose goods a work order asks for when no recipe does. 'aims' open nothing and are marked so: they name a job, a spar or a caravan wave as a goal for a level (the skills audit of 23 Dec 2026, section 7).",
+ "places": [
+  [1, "Farming", "The wheat plots"], [1, "Trading", "Shops and caravans"], [1, "Cartography", "The survey posts"], [1, "Scholarship", "The study desk"], [1, "Construction", "Work orders at the notice board"], [10, "Cartography", "Every highwayman shown on the map"]
+ ],
+ "makes": {"cut_stone": "Mining", "raw_deep_fish": "Fishing", "cooked_deep_fish": "Cooking", "olives": "Farming", "honey": "Animal Care", "raw_meat": "Hunting"},
+ "aims": [
+  [10, "Woodcutting", "The Fallen Palm, every day"], [38, "Carpentry", "The Repair Call, in the week of the cart bridge"], [30, "Cartography", "The Lost Pilgrims, every week"],
+  [1, "Strength", "A spar with Captain Sulayman: the first lesson"], [10, "Strength", "A spar with Captain Sulayman: Steady"], [20, "Strength", "A spar with Captain Sulayman: Hard"], [30, "Strength", "Trouble job: A boar in the wheat"], [38, "Strength", "Trouble job: Wolves on the forest path"], [45, "Strength", "A spar with Captain Sulayman: Full"],
+  [38, "Attack", "Trouble job: Two enforcers on the Pass"], [38, "Defence", "Trouble job: Wolves in the old oaks"],
+  [55, "Attack", "Caravan wave 15"], [65, "Attack", "Caravan wave 25"], [75, "Attack", "Caravan wave 35"], [85, "Attack", "Caravan wave 45"], [95, "Attack", "Caravan wave 55"],
+  [55, "Strength", "Caravan wave 15"], [65, "Strength", "Caravan wave 25"], [75, "Strength", "Caravan wave 35"], [85, "Strength", "Caravan wave 45"], [95, "Strength", "Caravan wave 55"],
+  [55, "Defence", "Caravan wave 15"], [65, "Defence", "Caravan wave 25"], [75, "Defence", "Caravan wave 35"], [85, "Defence", "Caravan wave 45"], [95, "Defence", "Caravan wave 55"]
+ ]
+}

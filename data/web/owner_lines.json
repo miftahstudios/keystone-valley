@@ -541,6 +541,675 @@
   "karim_waiting": [
    "I am still here. Do not read kindness into it — the weight is still in the harbour, and I am not leaving it, or this, unfinished.",
    "When it is done, I will go with a clear account. Till then, we have the weather."
+  ],
+  "guest_khadijah": [
+   "Every house I have ever slept in, I remember by one story told in it. Tell me one of yours before I sleep, and I will leave you one of mine — that is the rent I pay."
+  ],
+  "guest_fatimah": [
+   "I have slept in houses where I was a burden and houses where I was a blessing, and the difference was never the bed. Yours is the second kind — and I will leave this room better than I found it. That is my thanks."
+  ],
+  "guest_sakina": [
+   "I judge a house by its cups and its quiet, the way I judge a pot by its ring when you tap it. Yours rings true. I will sleep well here."
+  ],
+  "guest_zaynab": [
+   "All day I walk this valley carrying bandages and remedies, and I know every door in it. Yours is the one I am gladdest to end the day behind. Sleep is a remedy too — I prescribe it for us both."
+  ],
+  "guest_huda": [
+   "I keep the caravanserai's accounts, and I can tell you what a good host is worth, because travellers pay for it in coin. You charge nothing, and give the better room. My book has no column for that — so I will simply remember it."
+  ],
+  "guest_umm_maryam": [
+   "A woman my age has slept under many roofs, and she learns to keep her counsel about most of them.",
+   "About yours I will say only this, and you may repeat it: I was treated as a trust, not a task. Now — an old woman keeps early hours. Good night."
+  ],
+  "settling_in_finish": [
+   "Counted, and all of it made by your own hands — twenty planks, six pots, four lengths of cloth. Walls are only walls until work like this goes into them. Tonight this house becomes a home, and that is your doing."
+  ],
+  "settling_in_offer": [
+   "A house in this valley is standing bare — all walls, and no home in it yet.",
+   "It needs boards, pots, and cloth, and I would rather they were made by hands that mean them. Will you? The card has the counts."
+  ],
+  "settling_in_active": [
+   "Still bare walls, for now — no shame in it. A home is made piece by piece. What remains is this."
+  ],
+  "open_door_finish": [
+   "Still warm, and carried in order — Sakina first, then Bilal, then an old woman last, as it should be. They will speak your name kindly over those fish, child. That is how a neighbour stops being new: one warm dish at a time."
+  ],
+  "open_door_offer": [
+   "You have a home now, child, so hear an old woman's custom: a new neighbour does not wait to be visited — they cook, and they carry it round. A warm dish to Sakina's door, and Bilal's, and mine last. The card will tell you what, and how much."
+  ],
+  "open_door_active": [
+   "The rounds are not finished yet, child — a dish half carried is a door half opened. What remains is this."
+  ],
+  "short_weights_finish": [
+   "So. That is what Omar's scale said, and Karim's word agrees with it. Then there is nothing to argue with — a measure is a measure.",
+   "From today this counter trades by the true weight, and whoever was given short at my stall can come back and have it made whole."
+  ],
+  "short_weights_offer": [
+   "You have heard it too, then — the guild's weights and mine do not agree, and a trader cannot sell on a question mark. Work my counter for a day, sell as I sell, and then ask the two men who would know: Karim, and Omar and his scale. Bring me the truth of it."
+  ],
+  "short_weights_active": [
+   "The question is still standing at my counter, friend, and it will not sit down until it is answered. What remains is this."
+  ],
+  "guilds_notice_finish": [
+   "Sixty planks, and not one boat tied up waiting while you worked — the fish went to Fadi's table and the boards came to me. The guild can post its notices; the harbour answers by working. When they think better of it, as they will, this is the fleet they will find."
+  ],
+  "guilds_notice_offer": [
+   "You have seen the notice, then — the guild has called in every plank and net on this harbour, as if boats mend themselves on paper. We keep working anyway: fish for the table, boards for the hulls, until they think better of it. The card has the counts — and Karim should hear of this too."
+  ],
+  "guilds_notice_active": [
+   "The boats are still working, but the notice is not answered yet — not in full. What remains is this."
+  ],
+  "second_fire_finish": [
+   "Thirty-two fittings, and every one true — I know hurried work when I hold it, and this is not it. With these, the second forge can be lit, and one lit forge is a workshop, but two are a town. You have fed the fire like a smith."
+  ],
+  "second_fire_offer": [
+   "One forge built this town's name, and one forge is not enough for what is coming.",
+   "I mean to light the second — but a forge is lit with fittings, not wishes. Ore, bars, fittings: the card has the counts. Bring them to me true."
+  ],
+  "second_fire_active": [
+   "The second fire is not lit yet, and a cold forge forgives no one. What remains is this."
+  ],
+  "winter_tools_finish": [
+   "Good word from the Pass, for once — crucibles, steel, and dressed stone, all in before the snow.",
+   "Uthman works through the winter now, and half the valley works on what he makes. You carried the season up that mountain. Well done."
+  ],
+  "winter_tools_offer": [
+   "Fire we have now — two forges lit and nothing to put in them. A forge town without crucibles, steel, and dressed stone is a kitchen without flour. Before the snow, mind: the card has the counts, and Hamza in Town should hear when it is done."
+  ],
+  "winter_tools_active": [
+   "The snow will not wait for us, and I will not pretend the stores are full. What remains is this."
+  ],
+  "second_caravan_finish": [
+   "Four maps, drawn true, and a caravan brought through with its goods whole — and held, when holding was needed.",
+   "Once is luck, my friend. Twice is a road. The drivers will sing of this one at the wells."
+  ],
+  "second_caravan_offer": [
+   "The first caravan proved the road can be walked. The second has to prove the first was not luck — that is the harder journey, and I will not pretend otherwise.",
+   "Maps for the drivers, a full caravan, and a steady hand if the road objects. The card has it all."
+  ],
+  "second_caravan_active": [
+   "The second caravan is not through yet, and luck is still claiming the first one. What remains is this."
+  ],
+  "wells_again_finish": [
+   "Stone, plaster, dates, and herbs — every item on the list, and every one accounted for. The wells are lined properly now, not patched, and there are beds planted beside them.",
+   "Travellers will drink from your work for years and never know your name. I know it. That is enough."
+  ],
+  "wells_again_offer": [
+   "The two road wells are patched, and a patch is a debt the desert always collects. I want them lined properly this time — stone and plaster — and beds planted beside them, so a traveller finds herbs and shade with his water. The card has the counts, every one of them honest."
+  ],
+  "wells_again_active": [
+   "The wells are still patched, and my list is not yet balanced. What remains is this."
+  ],
+  "four_doors_finish": [
+   "Three doors opened — not forced and not bought, but answered, each with the thing that household lacked. A gate opens by one order; a town opens one door at a time. You have begun the true work."
+  ],
+  "four_doors_offer": [
+   "The gate stands open now — you did that — and yet every door behind it is still shut, which tells you the gate was never the real lock.",
+   "Begin with three households. Find what each of them lacks, and leave it at their door. The card will guide you."
+  ],
+  "four_doors_active": [
+   "Three doors were the beginning, and the beginning is not finished yet. What remains is this."
+  ],
+  "towns_ledger_finish": [
+   "Twelve ledgers, checked and true, and the last three doors open — no door in this town shut, for the first time in thirty years. The books had a hole in them, and so did the town. You have mended both, page by page and door by door."
+  ],
+  "towns_ledger_offer": [
+   "Three doors opened, and now I will show you the deeper wound: thirty years are missing from this town's books — a whole generation unrecorded. Copy what the valley knows into twelve ledgers, and bring the last three households what they ask for. The card has the order of it."
+  ],
+  "towns_ledger_active": [
+   "The books are still missing their thirty years, and three doors still wait. What remains is this."
+  ],
+  "open_door_step1": [
+   "Still warm — Umm Layla's custom, carried properly. A new neighbour who cooks for the old ones will not stay new for long. Bilal next, at the workshop; do not let his share cool."
+  ],
+  "open_door_step2": [
+   "Fish, at my workshop, in the middle of the day — Umm Layla's doing; I would know it anywhere. Cooked properly, too.",
+   "Tell her the new neighbour passes. Umm Layla last — do not keep an old woman's dinner waiting on my account."
+  ],
+  "short_weights_step1": [
+   "You want to know about weights. Ask a man who threw his in the harbour...",
+   "I know this much: a weight that disagrees with a scale is a story with a liar in it, and the liar is never the scale. Take them to Omar. His beam does not flatter anyone."
+  ],
+  "short_weights_step2": [
+   "There. On my beam, in front of your eyes — they read light. Not by much.",
+   "By enough. A little short every time is a fortune over a year, and a shame in every coin of it. Tell Fadi what the scale said — all of it, exactly as it fell."
+  ],
+  "guilds_notice_step1": [
+   "Forty mackerel, counted, and the harbour's table eats tonight because of them. The guild counts paper; we count fish. Karim next — he should hear what the notice is doing to this harbour from someone who works it."
+  ],
+  "guilds_notice_step2": [
+   "The guild's notice. I wondered when it would come to the harbour — paper first, then men.",
+   "Keep the boats working and keep your counts honest, and their paper starves. Nura and her planks next. Paper cannot float, but a boat can."
+  ],
+  "winter_tools_step1": [
+   "Crucibles, steel, and dressed stone — counted, and every piece fit for the fire. The forge town will not idle this winter. Now take the word to Hamza in Town, and let him stop worrying at me by messenger."
+  ],
+  "wells_again_step1": [
+   "Forty stone and twenty-four plaster — counted, and the count is true. The wells can be lined now, properly, from the rim down. Dates next, from the palms by the road — forty, and twenty of them are Abu Khalid's to plant from."
+  ],
+  "wells_again_step2": [
+   "Twenty dates, and good ones — a palm is a promise you make to people you may never meet. I will plant them by the wells, and in some years a traveller will eat in their shade and bless a name he never heard. Huda's herbs are the last of it — sixty, for the beds."
+  ],
+  "towns_ledger_step1": [
+   "Let me see them... Twelve, and the hand is steady — you copied the figures as they stood, even the awkward ones.",
+   "That is the whole of the craft: write what is there, not what you expected. Take them to Marwan. He has waited thirty years for these pages."
+  ],
+  "towns_ledger_step2": [
+   "Twelve ledgers. Thirty years, written back into the town's own hand — and Aisha's checking mark on them, I see, so they will stand.",
+   "Now the last three households, and what each of them asks for. Then no door in this town is shut."
+  ],
+  "own_sakina_twist": [
+   "Twelve pots, and thrown even — rims true, walls one thickness, no wobble in any of them. You have the hand for it.",
+   "Now the real test: one digging, three hundred and ten clay, all of it from the same pit in the same day. Clay changes from layer to layer; a potter's dozen must come from one earth."
+  ],
+  "own_umm_layla_twist": [
+   "The long table measures twelve paces of cloth, and not a finger less — a cloth that comes up short is a story that stops before its end. Gather the flax first: three hundred and sixty-five, one for every day of the year it will serve. Then we weave."
+  ],
+  "own_fatimah_twist": [
+   "Who will need it? The old, the widowed, and the houses that would never ask — which is why the shelf is stocked before anyone must.",
+   "Four hundred more herbs, and it stands ready before the cold does. That is how a valley winters: together."
+  ],
+  "own_khadijah_twist": [
+   "Rusted through — yes, I can see daylight where the pin should be. The box itself is sound; it was lined by someone who meant it to last.",
+   "I can forge a new hinge, but the joint wants wax worked in or it rusts again by spring. Thirty-five combs from the hives. Bring me the wax, and the box opens like it remembers how."
+  ],
+  "own_aisha_twist": [
+   "Damp. Of course they are damp — everything the sea gives back is damp. Lay them flat, weighted at the corners, and let no one \"help\" them dry by a fire; more leaves die of kindness than of water.",
+   "Then sit with the chronicle and learn the hand. Slowly. A hand learned in a hurry is a hand misread."
+  ],
+  "own_nura_twist": [
+   "The wood remembers her hand — see how it is worn, exactly where a thumb rides. The iron is gone to rust, and rust cannot be argued with.",
+   "Smelt sixty-five bars of steel, and we will choose the one without a flaw. A plane she learned with deserves an iron that will outlast us both."
+  ],
+  "own_bilal_twist": [
+   "Wide — wider than any roof I have raised here, and I will not span it on hope. A hundred and five more beams, cut true and seasoned straight. A roof is a promise you make to everyone who will ever stand under it."
+  ],
+  "own_omar_twist": [
+   "The Port's own measure? Take it — here, from under my counter, dust and all. Set it beside Omar's and let the two of them argue; I am done fearing the answer.",
+   "Then sell at the market against both, two hundred and twenty goods, and let every buyer watch the scales agree."
+  ],
+  "own_hamza_twist": [
+   "Smokes, does it? A forge that smokes is a throat half-choked — the draw fails, the fire sulks, and the steel comes out tired.",
+   "We will rebuild the throat properly: a hundred and seventy-five blocks, squared true. Stone first, then fire."
+  ],
+  "own_abu_khalid_twist": [
+   "Why does the far row dry first? Because the water walks a long road to reach it, and the road leaks. By the time the channel has fed every crack and root along the way, the last row gets what is left — which is dust.",
+   "Line the channel with clay: two hundred and forty. Then the water arrives like a guest who was actually expected."
+  ],
+  "own_salim_twist": [
+   "What are the others landing? Thin baskets, mostly — the fish have moved deep, and half the boats come home arguing with empty nets. Watch the water when the caravans come in; six times, and you will learn what the harbour already knows: the season is turning."
+  ],
+  "own_yasir_twist": [
+   "Let me hear it... There — flat, where a bell should ring clean. A crack does not shout; it whispers, and the whisper spreads.",
+   "We mend it with copper, and copper in quantity: two hundred and fifty-five bars. Bring them, and the bell will remember its voice."
+  ],
+  "own_tariq_twist": [
+   "A handle for that axe? Oak-heart hardwood, and nothing softer — a soft handle on an old head is a bruise waiting for a name.",
+   "Three hundred and five hardwood, cut long. Fit the handle to the hand, not the hand to the handle; that is the whole craft of it."
+  ],
+  "own_marwan_twist": [
+   "The old shutters? I took them down myself the year the gate closed — good cedar, too good to leave to the weather.",
+   "They are stacked in the caravanserai loft, warped but sound, and I have kept them oiled against the day someone asked. That day is here, it seems. Sill and step first: a hundred and fifteen blocks, squared."
+  ],
+  "own_yusuf_twist": [
+   "How is a lending shelf kept? By lending what returns improved and refusing what returns diminished — books, tools, and trust alike.",
+   "Nothing goes out without its name written down, and nothing comes back without thanks, spoken or otherwise. Read first, at the study desk, and choose what is worth lending. A shelf is judged by what it can spare."
+  ],
+  "own_karim_twist": [
+   "Set it here... and there it is. Light — hollow as a drum. I have wondered for years how the harbour's finest weigher fell, and now I know it was never his hand that lied.",
+   "Smelt a hundred and ninety copper bars, and we will cast a set of true weights — so the next man is judged by honest iron, not by a shell."
+  ],
+  "recall_v3_1": [
+   "And the valley remembered: when the hard winter came, the grain stayed in the storehouse, and the storehouse stayed shut."
+  ],
+  "recall_v3_2": [
+   "And the valley remembered: when the hard winter came, the storehouse opened — and no one in the valley ate alone that year."
+  ],
+  "recall_o3_1": [
+   "And the valley remembered: the well was dug before the road was mended — and the valley has drunk first, and travelled second, ever since."
+  ],
+  "recall_o3_2": [
+   "And the valley remembered: the road was mended before the well was dug — and the valley has travelled first, and carried its water second, ever since."
+  ],
+  "letter_v1_3": [
+   "Beneath the bearing stone, wrapped in oilcloth gone stiff with years, lies the measure's own lid — bronze, close-fitting, and stamped with the same farmer's mark. The set is whole again, for the first time in a generation."
+  ],
+  "letter_v1_4": [
+   "Aisha turns the measure over once, then goes straight to the old field register, as if she had been waiting years for a reason.",
+   "There — the mark, entered in a surveyor's hand, and in the margin a sketch map of where the measure's keeping-place was paced out. She copies it for you, stroke for stroke. Follow it."
+  ],
+  "letter_v1_5": [
+   "The sketch map ends at the old well-house wall, three stones up from the corner. Behind the loose one sits a surveyor's brass plate, green with age, and on it a bearing, cut deep and still legible: the line the next search must follow."
+  ],
+  "letter_v1_6": [
+   "At the bearing's end, half-buried at the field's edge, stands a boundary stone older than the fence line — and cut into its face, weathered but unmistakable, is the same farmer's mark, with a name beneath it: the name Abu Khalid still signs. The measure was his all along."
+  ],
+  "letter_v2_3": [
+   "Where the bearing ends, the field gives up a collapsed storage pit — and in it, nested in straw long turned to dust, a dozen bowls, each bearing the stamp's pattern pressed into its base. The potter's work, hidden away whole."
+  ],
+  "letter_v2_4": [
+   "Abu Omar turns the bowl over, finds the stamp, and goes quiet in the way of a man meeting an old friend. He ate from this potter's bowls as a boy, he says — and he draws you a sketch map from memory: the old kiln stood where his map says it stood. Follow it, and dig gently."
+  ],
+  "letter_v2_5": [
+   "The sketch map ends at a courtyard wall in Town, where one tile among the plain ones carries the stamp's pattern, fired in for anyone to see and no one to notice. Lifted down, its back is scratched with a bearing — the potter's own hand, pointing onward."
+  ],
+  "letter_v2_6": [
+   "The bearing ends at a mound the field has nearly forgiven — the old kiln, its dome fallen in. In the firebox, untouched by the collapse, sits the last firing: pot after pot, each with the pattern pressed into its base. The stamp has come home to its own work."
+  ],
+  "letter_p1_3": [
+   "At the bearing's end, beneath the harbour steps, a tin box green with salt holds a sailmaker's palm — the leather worn to the shape of a hand long gone — and a spool of waxed twine, still sound. The needles have found their company."
+  ],
+  "letter_p1_4": [
+   "Omar lays the needles out on his counter in their order, the way a man reads a familiar sentence.",
+   "The sailmaker's kit, he says — he sold the twine for it himself, a lifetime ago — and from under the counter he brings out the harbour's old berth-book, its last page a sketch map of the sail loft. He copies it for you. Follow it."
+  ],
+  "letter_p1_5": [
+   "The sketch map ends above Omar's own street, in a loft given over to pigeons and dust. In the bench drawer, wrapped in canvas, lie the sailmaker's bench hook and awls — and along the bench's edge, a bearing, notched by the same hand. The loft kept its tools; the tools keep the trail."
+  ],
+  "letter_p1_6": [
+   "At the bearing's end, in a chest beneath the Port's old hoist, lies a sail folded on itself — half-sewn, the seam stopping mid-stitch where the work was set down and never taken up again. Nine needles are coming home to finish it."
+  ],
+  "letter_p2_3": [
+   "At the bearing's end, in an oilskin wrap beneath the weighbridge planks, lies the tally sticks' other half — the harbour's own bundle, notch for notch the mirror of the first. Two halves of one account, kept apart for a generation."
+  ],
+  "letter_p2_4": [
+   "Nura lays the two bundles side by side and runs her thumb along the notches, reading them the way others read script.",
+   "A whole season of the harbour's work is here, she says — boats mended, loads carried, nothing written and nothing forgotten. Then she draws a sketch map, quick and certain: where the count-keeper's cache was kept. Follow it."
+  ],
+  "letter_p2_5": [
+   "The sketch map ends at a Town cellar stair, behind a door that sticks the way it has stuck for thirty years. The count-keeper's cache is a brass counting board and a bundle of harbour receipts — and on the board's underside, a bearing, filed in a careful hand. The count goes on."
+  ],
+  "letter_p2_6": [
+   "At the bearing's end, under the count-house floor hatch, lies a bundle of tally sticks never notched — blanks, cut and seasoned and waiting for a count that never came. The old account is closed; the new one is ready to begin."
+  ],
+  "letter_m1_3": [
+   "Where the bearing ends, a cairn the Pass wind has not managed to scatter guards a leather roll: smith's tongs, a whetstone, and a punch set, each oiled before it was laid down. Whoever lost the hammer left the mountain meaning to come back for the rest."
+  ],
+  "letter_m1_4": [
+   "Bilal turns the tongs over, finds the punch mark, and laughs once, the way a man does at a ghost he is glad to see.",
+   "His master's master's kit, he says — he learned the trade on drawings of these very tools. He sketches the map from the workshop's own wall-chart: where the smith's Town store stood. Follow it."
+  ],
+  "letter_m1_5": [
+   "The sketch map ends at a narrow Town storefront, its forge long cold and its counter still standing. Set into the counter's end is the smith's mark-stamp itself — and scratched beneath the counter, where only a smith lying on his back to mend it would ever look, a bearing. The trail goes on, in the smith's own humour."
+  ],
+  "letter_m1_6": [
+   "The bearing ends at the smith's bothy, its roof fallen and its hearth full of pine needles. On the bench, wrapped in the smith's own apron, lies the hammer's handle — seasoned hardwood, carved with the forge town's mark, waiting thirty years for its head. The hammer is whole again."
+  ],
+  "letter_m2_3": [
+   "Where the bearing ends, a quarry shelter leans against the Pass rock, and in it, hung on a peg as if the mason had just stepped away: a coil of mason's line on its iron pins, the wax still on it. Bob, line, and pins — the mason's whole geometry, waiting to be picked up."
+  ],
+  "letter_m2_4": [
+   "Umm Layla holds the plumb bob up by its line and watches it settle, the way she has watched it settle a hundred times.",
+   "The mason's, she says — he ran the line for her own house wall, still the straightest in Town. Then she draws a sketch map on the back of a flour sack: the mason's yard, as it was. Follow it, child."
+  ],
+  "letter_m2_5": [
+   "The sketch map ends at the mason's yard, long since grown over behind the Town wall. Under the yard's one standing course of stone lies the mason's line peg, iron, still sharp — and on the flat of the stone above it, a bearing, chalked and re-chalked until it cut the surface. The trail points up the Pass."
+  ],
+  "letter_m2_6": [
+   "At the bearing's end, in a road camp the Pass has half taken back, lies the set's own case — fitted wood, three shaped hollows, two of them empty these thirty years and one still holding its chalk. Line, peg, and plumb bob have a home, and the home has a keeper waiting."
+  ],
+  "letter_o1_4": [
+   "Fadi turns the brass clasp over and his face changes — he knows it. The water ledger's clasp, he says; the book it closed decided who drank and who waited, in the dry years.",
+   "The book itself was never at the caravanserai — and he works out the bearing to where it was kept, the way a man reads a tide. Follow it."
+  ],
+  "letter_o1_5": [
+   "Where the bearing ends, a roadside water-cache stands dry on the Oasis Road, its stone lid undisturbed for a generation. Beneath it, sealed in oilskin and tar, lies the water ledger — dry, whole, and heavier than any book has a right to be. Every well in the valley is in it."
+  ],
+  "letter_o1_6": [
+   "The sketch map ends at the oldest well in the fields, where the grass grows greener in a straight line. Buried along that line lies the keeper's gauge rod, notched well by well in the ledger's own order — the measure that made the book's numbers true. Ledger and rod belong together, and both belong to the caravan master."
+  ],
+  "letter_o2_3": [
+   "Where the bearing ends, a hollow in a roadside palm — the harvesters' old keeping-place — holds a leather sheath, stamped with a mark and dark with years of oil. The knife has been waiting for its other half."
+  ],
+  "letter_o2_4": [
+   "Khadijah slides the knife home into its sheath, and the sound it makes is small and final, like the end of a story she has told a hundred times. The harvester's, she says — the one who could top a palm before breakfast — and she draws a sketch map, first in the dust of the square, then again on paper, properly: where his grove camp stood. Follow it."
+  ],
+  "letter_o2_5": [
+   "The sketch map ends at a grove camp in the fields: a flat stone, a cold hearth, and the harvester's climbing rope and belt, coiled as neatly as the day they were set down. On the grinding stone beside them, a bearing is notched — the trail climbs onward."
+  ],
+  "letter_o2_6": [
+   "The bearing ends at the oldest palm on the Oasis Road, its trunk ringed with the cuts of a hundred harvests. Cut into it at shoulder height is the sheath's own mark, and beneath it a tally of seasons — the last one unfinished. The knife's home is down the road, at a stall that sells its fruit."
+  ],
+  "letter_f1_4": [
+   "Sakina wipes the tally book's cover on her apron and opens it the way potters open kilns: carefully, and ready for either news.",
+   "The forester's hand, she says — half her kiln's wood is in these pages, tree by tree. Then she works out the bearing the tallies point to, counting stands the way she counts pots. Follow it."
+  ],
+  "letter_f1_5": [
+   "Where the bearing ends, the Deep Forest opens into a clearing it has been trying to keep: the forester's nursery, its rows long grown wild and tall. On the gate hangs a weather-board, and burned into it a sketch map of the stands — every planting, in the book's own order. Follow it."
+  ],
+  "letter_f1_6": [
+   "The sketch map ends behind the masjid, in a grove no path seems to visit: young trees in true rows, each with a name-stake at its foot, in the book's own hand. The last pages of the tally are not history. They are growing."
+  ],
+  "letter_f2_4": [
+   "Abu Khalid takes the cover in both hands, the way a man takes back his own name. He borrowed that book, he says, in the year of the late frost, and the cover parted from it under his own trees — he has kept the debt in his ledger of debts ever since.",
+   "Then he works out the bearing: the reading hollow where he finished it. Follow it, and finish what he borrowed."
+  ],
+  "letter_f2_5": [
+   "Where the bearing ends, the Deep Forest makes a room of itself: a hollow, a flat stone, and in a niche of the stone the book itself, wrapped in a reader's cloth. Inside its back board, in the borrower's hand, a sketch map — drawn the day he meant to bring the book home. Follow it."
+  ],
+  "letter_f2_6": [
+   "The sketch map ends at the reading bench by the masjid wall, where generations have waited with a book. Beneath it, weighted by a stone, lie the borrower's bookmark and a note begun and never finished — an apology thirty years in the writing. The book can go home now, with its whole story."
+  ],
+  "letter_v3_1": [
+   "Where the bearing ends, at the foot of the fields' oldest boundary stone, the earth gives up a great iron key, green-black with age, its bow worked in the shape of a sheaf. The storehouse has been locked a long time. Whatever it kept, it kept well."
+  ],
+  "letter_v3_2": [
+   "The sketch map ends at a collapsed field shelter, where one thing was kept out of the weather: the storehouse lock itself, still bolted to a hand's breadth of its door, the keyhole dark and waiting. Key and lock have been apart a long time. Bilal will want to see them meet."
+  ],
+  "letter_v3_3": [
+   "Bilal sets the lock on his bench, oils it, and works the key the way a man persuades an old dog — slowly, and without force.",
+   "On the third try the bolt gives, and in the hollow of the door fragment behind it lies a bearing, scratched in the keeper's hand. The storehouse is beginning to talk. Follow it."
+  ],
+  "letter_v3_4": [
+   "Where the bearing ends, a flat stone in the fields lifts like a lid — and beneath it, the storehouse keeper's slate, chalked in columns the damp has not dared to touch: households down one side, measures down the other.",
+   "The hard winter, kept in numbers. On the slate's frame, a sketch map, cut small and sure. Follow it."
+  ],
+  "letter_v3_5": [
+   "The sketch map ends at the storehouse office in Town, in a room kept locked out of habit. In the desk's last drawer lies the keeper's day-key, small and bright from use — and scratched on the window frame above it, where the keeper stood each morning, a bearing. The trail is nearly home."
+  ],
+  "letter_v3_6": [
+   "The bearing ends at the storehouse's field bin, its lid long grown over with turf. Inside, in a wrapping of sacking, lie the keeper's own measure — and a letter, sealed, addressed, and never delivered.",
+   "Some things wait for the right hands. Take them to Umm Layla; they belong with them."
+  ],
+  "letter_v3_7": [
+   "Umm Layla sets the keeper's measure on her table and breaks the letter's seal with hands that do not hurry, though they have waited thirty years. She reads it through, once, the way a person drinks water.",
+   "Then she folds it along its old folds and looks up. \"He wrote,\" she says. And that, for now, is enough."
+  ],
+  "letter_o3_1": [
+   "The sketch map ends where two field tracks cross, and set into the crossing stone is a surveyor's brass marker, green at the edges, stamped with two arrows: one toward the well, one toward the road. The town argued over this stone once. The argument was never finished."
+  ],
+  "letter_o3_2": [
+   "Where the bearing ends, a roadside survey cache on the Oasis Road, its stones undisturbed: a ranging staff, a coiled survey chain, and a brass tally of links, kept the way surveyors keep things — exactly. Idris will read this like a letter. Take it to him."
+  ],
+  "letter_o3_3": [
+   "Idris lays the chain out link by link, the way other men lay out arguments, and his face does the rest.",
+   "His grandfather's survey, he says — the well line and the road line, both measured, both true, and the town could only pay for one. He copies the sketch map from the survey's margin, in a hand that does not shake. Follow it."
+  ],
+  "letter_o3_4": [
+   "The sketch map ends on the Oasis Road, where the road itself gives out into something older: a hundred paces of laid foundation, true and level, that simply stop — the road the town began and never finished. In the last stone, a bearing is cut, pointing the way the road would have gone."
+  ],
+  "letter_o3_5": [
+   "Where the bearing ends stands the well that won: a deep shaft in a collar of fitted stone, its rope-groove worn smooth by two generations of buckets. Cut into the collar, where only a person drawing water would see it, is a bearing — pointing back toward the road that lost."
+  ],
+  "letter_o3_6": [
+   "The bearing ends where the unfinished road gives up, at a cairn the surveyors raised to mark the stopping.",
+   "In it, in a brass-bound box, lies the surveyor's field book — both surveys, the well and the road, in one careful hand. Take it to Fatimah. It belongs with them."
+  ],
+  "letter_o3_7": [
+   "Fatimah opens the field book the way her family opens everything: from the back, where the truth settles. On the last page, in the surveyor's hand, a single line — that he measured both, and blamed neither.",
+   "She closes the book gently. \"Then it is finished,\" she says, \"the way he left it: unfinished, and no one's fault.\""
+  ],
+  "cmark_6_text": [
+   "Three notches. The line runs level, true to a finger's width, all the way round. This is the west tank, and this is its measure."
+  ],
+  "cmark_7_text": [
+   "Three notches. The line runs level, true to a finger's width, all the way round. This is the east tank, and this is its measure."
+  ],
+  "cmark_8_text": [
+   "Three notches. The line runs level, true to a finger's width, all the way round. These are the filter beds, and this is their measure."
+  ],
+  "cmark_9_text": [
+   "Three notches. The line runs level, true to a finger's width, all the way round. This is the masons' room, and this is its measure."
+  ],
+  "dmark_4_text": [
+   "Three notches. The line runs level, true to a finger's width, all the way round. This is the west channel, and this is its measure."
+  ],
+  "dmark_5_text": [
+   "Three notches. The line runs level, true to a finger's width, all the way round. This is the tool room, and this is its measure."
+  ],
+  "dmark_6_text": [
+   "Three notches. The line runs level, true to a finger's width, all the way round. This is the keepers' room, and this is its measure."
+  ],
+  "dmark_7_text": [
+   "Three notches. The line runs level, true to a finger's width, all the way round. This is the spring, and this is its measure."
+  ],
+  "cist_inkwell_back": [
+   "Aisha turns the inkwell over and finds, scratched underneath, the keeper's own tally of years — every year the cistern was opened, in a hand that never hurried. She sets it on the record shelf beside the valley's books, where the next keeper will reach for it first."
+  ],
+  "cist_shuttle_back": [
+   "Umm Layla runs the shuttle through her fingers and finds the notch worn smooth where a weaver's thumb rested for thirty years. She asks you to keep it by the loom in her house, where young hands will learn its road."
+  ],
+  "cist_ladle_back": [
+   "Khadijah turns the ladle to the light and finds, hammered small around its rim, the names of the keepers who drank from it, one for every generation. She asks you to hang it by the cistern door, where the next keeper's hand will find it without looking."
+  ],
+  "cist_adze_back": [
+   "Nura turns the adze to the light and finds the shipwright's mark struck twice on its poll — once when the tool was new, and once when a hand that loved it hafted it again. She asks you to keep it at the sail loft, where the boats come home to be mended."
+  ],
+  "cist_axe_mark_back": [
+   "Tariq turns the stamp to the light and finds the forester's mark worn at one corner, where it struck ten thousand trunks and never once struck crooked. He asks you to keep it with the tally book, where the planting is written — the mark beside the names it marked."
+  ],
+  "cist_tile_back": [
+   "Marwan turns the tile to the light and finds the glazier's mark fired into its back — the same mark as the tiles above the masjid door. He asks you to keep it at the town hall, in the record room, until the wall it fell from is ready to take it back."
+  ],
+  "hunters_lesson_accept": [
+   "Take your stand near the trail, friend, and mind the wind — if it carries your scent to them, you'll see nothing but tails. Then keep still. The valley feeds the patient."
+  ],
+  "hunt_startled": [
+   "Something gave you away — a movement, or the wind turning. It happens to every hunter I know, friend. Go back to your stand, settle, and let the trail forget you were there."
+  ],
+  "hunt_salim_bow": [
+   "There's another way of it, friend, if the wait doesn't suit you: the bow. Omar sells a good one — or make your own at Bilal's bench, if your Carpentry is up to it. Two planks and a length of cloth, and it's yours."
+  ],
+  "hunt_omar": [
+   "Looking for a bow? This one's mine to sell — good wood, a true string, and it draws the same every time. I don't sell a thing I wouldn't answer for."
+  ],
+  "hunt_bilal": [
+   "A bow? My bench can make you one — two planks, one length of cloth, and ten minutes of not rushing it. That last part's the one most people skip."
+  ],
+  "hunt_bow_item": [
+   "A hunting bow of plain wood, strung tight and true. It draws smooth and lets off clean."
+  ],
+  "hunt_wind": [
+   "The wind has turned, and it carries your scent straight down the trail. Nothing will come while it does. Move to a new stand."
+  ],
+  "hunt_gone": [
+   "A movement — a sound — and the animal is gone, over the rise before you can settle. Stillness is the whole of this craft."
+  ],
+  "hunt_passed": [
+   "Its closest pass goes by, untaken — close enough to count its breaths. No matter. The trail is a circle, and it will come round again."
+  ],
+  "hunt_wrong": [
+   "The sign was false — an old track, a trick of the ground. Nothing is lost but time, and time is the hunter's coin. Look again."
+  ],
+  "hunt_missed": [
+   "Loosed at the wrong moment, and the animal is gone at a run. But the trail is its home, and it will come back to it. Settle, and wait for the next pass."
+  ],
+  "hunt_took_wait": [
+   "Patience pays its wage. The wait is over, and the take is clean — the valley fed the one who kept still."
+  ],
+  "hunt_took_bow": [
+   "A clean shot, truly loosed. The bow has done its work — carry the take home."
+  ],
+  "hunt_arrow_item": [
+   "Arrows, ten to a bundle, straight and evenly fletched. One plank makes the ten at a workbench — or Omar sells them ready-made."
+  ],
+  "hw_murad_demand": [
+   "Easy now. The name's Murad, and this gate's my stretch of road. Twenty coins is the toll — pay it, and you pass like a friend till morning."
+  ],
+  "hw_murad_paid": [
+   "Counted fair. Go on through — and if any man asks, Murad let you pass. The road's yours till morning."
+  ],
+  "hw_murad_yield": [
+   "You've got a spine, I'll say that for you. Fine — keep your coins. This road's not worth what you'd cost me."
+  ],
+  "hw_fawzi_demand": [
+   "Hold there. Fawzi's the name, and the Pass starts where I stand — my ground, my toll.",
+   "Thirty-five coins, and you climb. No coin, no climb."
+  ],
+  "hw_fawzi_paid": [
+   "There's the weight of it. Pass on — Fawzi keeps his word. Till morning, this road won't trouble you."
+  ],
+  "hw_fawzi_yield": [
+   "Huh. You don't move, do you — not a step back in you.",
+   "Fine. The Pass can have you. I've better days to earn."
+  ],
+  "hw_shakir_demand": [
+   "Well met, traveller! Shakir, at your service — or rather, you're at mine.",
+   "The bend's my corner of the mountain, and the toll's fifty. Pay, and pass with my blessing till morning."
+  ],
+  "hw_shakir_paid": [
+   "Fifty, counted with a smile. There — we're friends now, you and I. The bend's yours till morning; walk it like you own it."
+  ],
+  "hw_shakir_yield": [
+   "Ha! Beaten at my own bend, and fairly!",
+   "Go on, go on — a man should know when the mountain's laughing at him. The road's yours."
+  ],
+  "hw_zafir_demand": [
+   "Stop a moment. I am Zafir, and the road north of the gate is watched by me.",
+   "Seventy coins, and you travel it in peace till morning. That is the whole of my offer."
+  ],
+  "hw_zafir_paid": [
+   "Seventy. Counted and kept. Go in peace — no hand of mine will trouble this road for you till morning."
+  ],
+  "hw_zafir_yield": [
+   "Enough. You stand the way the desert stands — without moving, and without end.",
+   "The road is yours. I will watch another stretch of it."
+  ],
+  "hw_ghalib_demand": [
+   "Walk no further. I am Ghalib, and every step of this road past the gate is priced. One hundred coins — and the road stays gentle with you till morning."
+  ],
+  "hw_ghalib_paid": [
+   "A hundred, and fairly counted. You have bought my good will for the night, traveller — spend it well. The road will not trouble you till morning."
+  ],
+  "hw_ghalib_yield": [
+   "Beaten — by a traveller, on my own road. Go, then. And if the gate asks, Ghalib was never here tonight."
+  ],
+  "spar_hello": [
+   "You're the one they've been telling me about. Sulayman's my name — captain of the town guard, and keeper of this yard. If the roads have troubled you, you've come to the right ground."
+  ],
+  "spar_offer": [
+   "Take a staff and stand across from me. I'll teach you what the guard teaches its own — how to hold, how to press, and how to keep your nerve when a man comes at you on the road. It could save your purse one night."
+  ],
+  "spar_beat": [
+   "First: the hold. Plant your feet, set your staff, and hold — a full breath, no less.",
+   "A hold rushed is a hold wasted; the rhythm is the whole of it. Hold steady, and your Resolve climbs with every breath."
+  ],
+  "spar_press": [
+   "Now the press. Press a man, and every push costs him Resolve — press him enough, and his nerve breaks before his arm does. His presses will cost you the same.",
+   "Good armour takes the sting out of them, and a full belly keeps your Resolve standing long after an empty one folds. Never take the road hungry, and never take it bare."
+  ],
+  "spar_end": [
+   "That's the whole of it: hold to stand, press to break, and mind what you wear and what you've eaten. The yard's open to you whenever you want the practice. The roads won't wait for you to be ready — so be ready."
+  ],
+  "spar_again": [
+   "Back again. Good. When you're ready, I'll lay out the four strengths this yard teaches, and you'll pick the one that suits your hand.",
+   "No hurry — a strength chosen in haste is a strength half-learned."
+  ],
+  "spar_won": [
+   "There. You held against me, and your feet never moved.",
+   "That's not luck — that's the lesson standing up in you. Remember how it felt. On the road, do exactly that."
+  ],
+  "spar_stopped": [
+   "Enough — staff down. Nobody's hurt, and nothing's lost but a little pride, which sheds easy. Rest, eat something, and come back when your Resolve does."
+  ],
+  "spar_enough": [
+   "That's the day's teaching spent — the yard gives no more lessons today. Spar all you like, for the practice of it. The learning comes back with the morning."
+  ],
+  "job_pasture_post": [
+   "Wolves at the pasture. Two lambs taken, and the pack grows bolder.",
+   "Drive them off from the livestock pen in the Fields — 80 coins to whoever does it. — Tariq"
+  ],
+  "job_pasture_done": [
+   "Done, then. The pen's quiet tonight. Eighty, as posted — and the flock sleeps easy for it."
+  ],
+  "job_wheat_post": [
+   "A boar in the wheat. He comes at dusk, roots up the rows, and minds no fence I mend.",
+   "Drive him off from the wheat plots — 70 coins, and my thanks with them. A crop is a year of patience; I would rather not lose it in a night. — Abu Khalid"
+  ],
+  "job_wheat_done": [
+   "The wheat stands quiet tonight, and so it may ripen. Seventy, as posted. You have saved more than a crop — you have saved a year of mornings."
+  ],
+  "job_garden_post": [
+   "A boar by the garden fence. He tests it every evening, and last night it gave.",
+   "Drive him off from my side of the Fields — 70 coins, and the garden's first basket when it bears. — Abu Omar"
+  ],
+  "job_garden_done": [
+   "The fence stands, and the garden breathes again. Seventy, as posted — and the first basket is yours when it bears, as promised."
+  ],
+  "job_carter_post": [
+   "An enforcer on the Port road has taken to stopping carts and pricing them as he pleases — and mine is his favourite. Drive him off, and there are 90 coins for it, and every carter on the road will thank you. — A carter"
+  ],
+  "job_carter_done": [
+   "You did it — the road's open and my wheels turn free again. Ninety, as posted, and worth every one. If you're ever stuck for a ride, you ask for my cart."
+  ],
+  "job_pass_post": [
+   "Two enforcers on the Pass. They work the bend together and take from every cart that climbs.",
+   "Drive them off. 150 coins. — Master Uthman"
+  ],
+  "job_pass_done": [
+   "Both gone, then. Good work — clean and quick.",
+   "150, as posted. The Pass breathes easier."
+  ],
+  "job_path_post": [
+   "Wolves on the forest path. The pack has taken the south end of the Deep Forest for its own, and nobody walks it easy now.",
+   "Drive them off, friend — 100 coins to the one who does. — Salim"
+  ],
+  "job_path_done": [
+   "The path's open again, then. A hundred, as posted. You've made the forest a place people can walk, friend — that's no small thing."
+  ],
+  "job_well_post": [
+   "Raiders at the road well. They've settled at the well on the Oasis Road and take from every traveller who stops to drink.",
+   "Drive them off — 140 coins. A road well belongs to everyone who passes. — Yasir"
+  ],
+  "job_well_done": [
+   "The well's free again — travellers drinking without looking over their shoulders. 140, as posted. Huda will want to thank you herself when you're next at the caravanserai."
+  ],
+  "job_stand_post": [
+   "Wolves in the old oaks. The pack dens among the roots now, and the woodcutters keep away.",
+   "Drive them off. 160 coins. — Tariq"
+  ],
+  "job_stand_done": [
+   "The oaks are quiet. 160, as posted. Woodcutters can work again — that is worth more than the coins."
+  ],
+  "beast_pen_warn": [
+   "Wolves circle the pen in the dark, patient as winter, and the flock presses to the far fence. Nothing has charged yet — the next move is yours."
+  ],
+  "beast_boar_warn": [
+   "A boar stands in the middle of the marked field, broadside to you, rooting like it owns the row. It has seen you. It has not charged — yet."
+  ],
+  "beast_oak_warn": [
+   "Something stands over the harvest ground, guarding it the way a dog guards a door. The old wood — and the rare herb — will wait until it moves, or is moved."
+  ],
+  "beast_quiet": [
+   "Driven off. The place settles back into its work, and it will stay quiet for the rest of the day."
+  ],
+  "escort_pilgrim_ask": [
+   "Peace be upon you. I came off the boat at the Port with my bag and my prayers, and the masjid is where I'm bound — but they say the road is not what it was. Walk with me there, and I'll pay you for the company and the safety both."
+  ],
+  "escort_pilgrim_road": [
+   "Behind you — I'll stay behind you. Whatever that is, it wasn't on my boat."
+  ],
+  "escort_pilgrim_ran": [
+   "Forgive me — my nerve went, and my feet went with it. I ran for the town and I'm safe. If you'll still walk with me, I'll hold my courage better this time."
+  ],
+  "escort_pilgrim_there": [
+   "Here — the masjid, and me standing whole beside it. Take this, with my thanks. I came to this valley to pray, and you are part of how I got here."
+  ],
+  "escort_boy_ask": [
+   "Please — I have to get to the caravanserai with my master's strongbox, and the road's got wolves and worse on it. Walk with me? He'll pay you at the other end, he said so himself."
+  ],
+  "escort_boy_road": [
+   "Get behind — I mean, I'm behind you! Don't let it get the box — don't let it get me either!"
+  ],
+  "escort_boy_ran": [
+   "I ran. I know I ran — the box was heavy and it was coming right at us. I'm safe, though, and the box is too.",
+   "Will you walk me again? I won't run this time. Probably."
+  ],
+  "escort_boy_there": [
+   "We made it! The caravanserai — and the box never even got dented.",
+   "Here's your pay, like my master promised. Tell him I didn't run. Well — tell him we made it."
+  ],
+  "escort_elder_ask": [
+   "My legs are not what they were, and the Pass is not what it was either. Walk an old one to the Rest House, and there will be coin and gratitude at the end of it."
+  ],
+  "escort_elder_road": [
+   "Behind you, then. These old eyes have seen enough roads — you watch this one."
+  ],
+  "escort_elder_ran": [
+   "You will forgive an old one's legs — they remembered being young and ran for the town before my heart had a say in it. I am safe. Walk with me again, and I will school them better."
+  ],
+  "escort_elder_there": [
+   "The Rest House, and an old one delivered whole to its door. Take your coin — you carried more than my bag on that road, and we both know it."
   ]
  }
 }

@@ -131,6 +131,10 @@
     {"id":"k_all","cat":"Completionist","name":"Nineteen Mastery Cloaks","text":"Earn all nineteen Mastery Cloaks.","renown":250,"goal":["cloaks","all"]},
     {"id":"s_twenty","cat":"Completionist","name":"All twenty","text":"Reach level 99 in every skill, Stewardship too.","renown":300,"goal":["twenty"]},
     {"id":"a_l10","cat":"Activities","name":"Ten seals broken","text":"Finish ten Sealed Letters.","renown":40,"goal":["letters",10]},
-    {"id":"c_told","cat":"Completionist","name":"Every quest and miniquest","text":"Finish every quest and every miniquest.","renown":120,"goal":["told"]}
+    {"id":"c_told","cat":"Completionist","name":"Every quest and miniquest","text":"Finish every quest and every miniquest.","renown":120,"goal":["told"]},
+    {"id":"e_gatherer","cat":"Skills","name":"The Gatherer's Cape","text":"Reach level 99 in Woodcutting, Mining, Fishing, Farming and Hunting.","renown":150,"key":true,"goal":["awards","cape_gatherer"]},
+    {"id":"e_artisan","cat":"Skills","name":"The Artisan's Cape","text":"Reach level 99 in Carpentry, Smithing, Cooking, Crafting, Weaving, Herbalism and Construction.","renown":150,"key":true,"goal":["awards","cape_artisan"]},
+    {"id":"e_citizen","cat":"Skills","name":"The Citizen's Cape","text":"Reach level 99 in Trading, Cartography, Scholarship and Animal Care.","renown":150,"key":true,"goal":["awards","cape_citizen"]},
+    {"id":"e_combatant","cat":"Skills","name":"The Combatant's Cape","text":"Reach level 99 in Attack, Strength and Defence.","renown":150,"key":true,"goal":["awards","cape_combatant"]}
   ]
 }
