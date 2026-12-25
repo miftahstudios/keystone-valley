@@ -67,7 +67,7 @@ export const huntRules = {
     }
     if (h.phase === 'set') { if (p.moving) { h.phase = 'runs'; return this.emit('change'); } if ((h.at += dt) < H.snare.set) return; if (this.remove('snare')) { this.s.snares[h.id] = { run: h.fresh, at: this.now() }; this.banner(this.huntText('snare_set')); } return this.huntEnd(); }
     if (h.phase === 'stand') {
-      h.stir = Math.max(0, Math.min(1, h.stir + dt * (p.moving ? W.rise : -W.fall))); const bad = this.huntPlace(), full = h.full || h.stir >= 1; h.full = false; if (p.moving || bad !== 'wind') h.told = false; else if (!h.told) { h.told = true; this.banner(this.huntText('wind')); }
+      h.stir = Math.max(0, Math.min(1, h.stir + dt * (p.moving ? W.rise * this.runPace() : -W.fall))); const bad = this.huntPlace(), full = h.full || h.stir >= 1; h.full = false; if (p.moving || bad !== 'wind') h.told = false; else if (!h.told) { h.told = true; this.banner(this.huntText('wind')); }
       if (h.out) return;
       if (b.on && (full || bad)) { if (full) { this.banner(this.huntText('gone')); this.s.flags.startled = true; } return this.huntFlee(); }
       if (!b.on) { if (bad || p.moving || h.stir > W.calm) return; const R = H.trails[h.id].routes.map(P => [Math.min(...P.map((q, i) => i > 4 && i < 10 ? 99 : far(...q, p.x, p.z))), P]).sort((x, y) => y[0] - x[0]); h.walk = this.huntWalk(R[0][1]); h.at = 0; h.missed = false; b.on = true; }

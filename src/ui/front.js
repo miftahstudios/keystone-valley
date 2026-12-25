@@ -23,7 +23,7 @@ export function mountFront(ui) {
       case 'del': ask = +arg; return title(); case 'delyes': ui.slots.clear(+arg); ask = 0; return title(); case 'delno': ask = 0; return title(); case 'back': return title();
       case 'who': if (arg !== m.look.gender) m.look = fresh(arg, m.look.skin, m.cls); return make(); case 'bg': m.bg = arg; return make(); case 'mode': m.mode = arg; return make(); case 'one': m.one = !!arg; return make(); case 'cls': m.cls = arg; m.look = outfit(D, m.look, arg); return make(); case 'skin': m.look = { ...m.look, skin: +arg }; return make();
       case 'lookopt': case 'lookcol': m.look = pick(D, m.look, 'creator', a, arg); return make(); case 'any': m.look = randomLook(D, m.look); return make(); case 'reset': m.look = fresh(m.look.gender, 2, m.cls); return make();
-      case 'go': { const s = m; m = null; ui.doll.hide(); ui.g.start({ name: clean(s.name) || 'Traveller', cls: s.cls, look: s.look, bg: s.bg, mode: s.mode, one: s.one }); ui.begin(s.slot); }
+      case 'go': { const s = m; m = null; ui.doll.hide(); ui.g.start({ name: clean(s.name) || 'Traveller', cls: s.cls, look: s.look, bg: s.bg, mode: s.mode, one: s.one }); ui.arrival.start(s.slot); }
     }
   });
   title(); return { title };

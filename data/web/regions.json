@@ -106,6 +106,12 @@
   "bank_port": [96.2, 0, -4.6], "well_oasis_2": [90.2, 0, 42.4], "bank_oasis": [95.6, 0, 49],
   "forest_stall": [12.9, 0, -35.6], "bank_forest": [5.9, 0, -34.3]
  },
+ "_added": "What the owner approved after the layout audit (24 Dec 2026, docs/LAYOUT-AUDIT.md). Added last of everything, so that nothing that stood before moves or changes its look. The deposit chest takes things in for the bank and gives nothing out; the bank chest of the masjid stays where it is.",
+ "added": [
+  {"zone": "port", "kind": "cookfire", "id": "cookfire_port", "name": "Cooking fire", "pos": [96.2, 0, -7.2], "foot": [0.5, 0.5, 1]},
+  {"zone": "forest", "kind": "cookfire", "id": "cookfire_forest", "name": "Cooking fire", "pos": [6.6, 0, -31.6], "foot": [0.5, 0.5, 1]},
+  {"zone": "fields", "kind": "deposit", "id": "deposit_farm", "name": "Deposit chest", "pos": [8.5, 0, 30.6], "foot": [0.5, 0.35, 1]}
+ ],
  "_scenery": "Things to see, not to use: `at` is the middle, `half` the half-size on the ground, `solid` stops a walker.",
  "_lofts": "A floor above a floor: `rect` stands `h` up, and `stair` climbs to it from the south.",
  "lofts": [{"rect": [87.5, 47.3, 92.6, 48.35], "stair": [87.7, 48.35, 88.8, 49.5], "h": 1.2}],
@@ -120,6 +126,7 @@
   {"kind": "trough", "at": [91, 68.2], "half": [0.85, 0.3]},
   {"kind": "camel", "at": [89.6, 66.2], "half": [0.5, 0.9], "face": 0.5},
   {"kind": "camel", "at": [92.3, 66.8], "half": [0.5, 0.9], "face": 2.4},
+  {"_note": "Approved by the owner after the layout audit (24 Dec 2026). They point north, the way of the qibla here. Nothing to press and nothing to earn.", "kind": "prayer_mats", "at": [90.2, 55], "half": [1.6, 0.6], "n": 4},
   {"kind": "leanto", "at": [13.05, -35.6], "half": [1.6, 1.45]},
   {"_note": "The graveyard, as the owner asked (23 Dec 2026): white square headstones with an Arabic name and the days of birth and death in the Islamic calendar, and nothing else. The qibla of the valley is north, the mihrab's side. Each grave lies across it, side by side in rows, the head to the east, so that whoever is laid on the right side faces it. The people are nobody in the story.",
    "kind": "graves", "at": [-19.1, -15.2], "half": [2.5, 2.05], "solid": true, "stones": [

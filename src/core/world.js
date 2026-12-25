@@ -23,7 +23,7 @@ const inRect = (x, z, r) => x > r[0] && z > r[1] && x < r[2] && z < r[3];
 const FOOT = {
   tree: [.35, .35, 1], old_oak: [.9, .9, 1], hardwood_tree: [.5, .5, 1], palm: [.35, .35, 1], rock: [.6, .5, 1], copper_rock: [.6, .5, 1], iron_rock: [.7, .55, 1], gem_rock: [.6, .5, 1], silver_rock: [.6, .5, 1], gold_rock: [.7, .55, 1],
   clay: [.7, .5, 0], shell_bed: [.7, .5, 0], herb: [.5, .4, 0], flax: [.6, .45, 0], desert_herb: [.5, .4, 0], rare_herb: [.5, .4, 0], game_trail: [.6, .4, 0], fish_spot: [.4, .4, 0], deep_fish: [.4, .4, 0],
-  npc: [.3, .3, 0], cat: [.25, .2, 0], sheep: [.4, .3, 0], goat: [.35, .25, 0], house_block: [2.45, 2.05, 1], rest_house: [2.45, 2.05, 1], stall: [1.25, .8, 1], shop: [1.25, .8, 1], bank: [.5, .35, 1],
+  npc: [.3, .3, 0], cat: [.25, .2, 0], sheep: [.4, .3, 0], goat: [.35, .25, 0], house_block: [2.45, 2.05, 1], rest_house: [2.45, 2.05, 1], stall: [1.25, .8, 1], shop: [1.25, .8, 1], bank: [.5, .35, 1], deposit: [.5, .35, 1],
   workbench: [.9, .45, 1], furnace: [.8, .7, 1], anvil: [.5, .35, 1], kettle: [.45, .45, 1], loom: [.8, .4, 1], wheel: [.45, .45, 1], craft_table: [.8, .45, 1], oven: [.9, .8, 1], well: [.8, .8, 1], garden: [1.1, .6, 1], log_pile: [.8, .45, 1],
   great_furnace: [1.45, 1.25, 1], pass_forge: [.65, .5, 1], sail_loft: [1.4, .5, 1], boat_frame: [1.7, .8, 1], lime_kiln: [.8, .8, 1], stonecutter: [.7, .5, 1], hewing_trestle: [1.1, .5, 1], study_desk: [.95, .5, 1],
   board: [.9, .15, 1], stage_board: [.9, .15, 1], cart: [1.1, .6, 1], caravan_post: [1.1, .6, 1], survey: [.15, .15, 1], cistern: [2.1, 2.1, 1], lighthouse: [2.2, 2.2, 1], caravanserai: [3.4, 2.4, 1], road_well: [.8, .8, 1], great_well: [1.5, 1.5, 1],
@@ -63,6 +63,7 @@ export class World {
     for (const [id, q] of Object.entries(D.farm.plots)) { const p = R.layout[id] || q; add({ id, kind: 'plot', name: 'Farm plot', x: p[0], z: p[2], zone: 'fields' }); }
     add({ id: 'scarecrow', kind: 'scarecrow', name: 'Scarecrow', x: D.farm.scarecrow[0], z: D.farm.scarecrow[2], zone: 'fields' });
     for (const e of D.late) take({ ...e, late: true });   // whatever came after the approved valley: last, so that nothing already standing moves
+    for (const e of R.added) take({ ...e, late: true });   // approved after the layout audit: last of all, so that each thing before them keeps its number and with it its look
     this.byId.workbench.kind = 'workbench'; Object.assign(this.byId.workbench, { hx: .9, hz: .45, solid: true, name: "Bilal's workbench" });
     for (const id of ['silt_1', 'silt_2', 'silt_3', 'silt_4', 'silt_5']) this.byId[id].work = 'silt';
     for (const id of ['fence', 'garden_fence', 'well_oasis_1', 'well_oasis_2', 'great_well', 'boat_frame']) this.byId[id].work = id;
@@ -71,7 +72,8 @@ export class World {
     this.byId.deep_3.name = 'Deep-water fishing spot';
 
     this.streams = R.streams.map(s => smooth(s)); this.roads = R.roads.map(r => ({ w: r.w, p: smooth(r.p) }));
-    this.scenery = R.scenery; this.bridges = this.findBridges(); this.scatter = this.makeScatter();
+    this.scenery = R.scenery; this.bridges = this.findBridges(); this.scatter = this.makeScatter(); this.treeLine = this.lineTrees();
+    [...this.scatter.filter(o => o.kind === 'dtree'), ...this.treeLine].forEach(t => { t.id = `wild_tree_${Math.round(t.x * 10)}_${Math.round(t.z * 10)}`; /* named by its place, so that one that gives way to a building renames no other */ add({ id: t.id, kind: 'tree', name: 'Tree', x: t.x, z: t.z, zone: this.regionAt(t.x, t.z) || '', yaw: 0, solid: false, wild: true }); }); // a tree that is planted is a tree the rules know: it can be chopped like any other. The ground under it is closed already
     this.grid = new Grid(R.bounds); this.base = null;
     this.roomOf = new Uint8Array(this.grid.solid.length); this.roomIds = [null, ...Object.keys(R.rooms)];
     this.roomIds.forEach((id, k) => { if (id) { const r = R.rooms[id].rect; this.grid.each(...r, (c, x, z) => { if (inRect(x, z, r)) this.roomOf[c] = k; }); } });
@@ -96,7 +98,9 @@ export class World {
     if (Math.hypot(x - R.pond.pos[0], z - R.pond.pos[1]) < R.pond.r + keep) return true;
     return this.streams.some(s => atLeast(x, z, s) < R.stream_width / 2 + keep && pathDist(x, z, s) < R.stream_width / 2 + keep);
   }
-  /** Decorative trees. They were placed round what stood there before the layout pass; what has moved since moves none of them, it only clears the ground it now stands on. */
+  /** The two lines of trees between the regions, tree by tree. */
+  lineTrees() { const out = []; for (const w of this.R.walls) if (w.kind === 'trees') { const n = Math.round(Math.hypot(w.b[0] - w.a[0], w.b[1] - w.a[1]) / 1.7); for (let i = 0; i < n; i++) { const t = (i + .5) / n; out.push({ i, x: w.a[0] + (w.b[0] - w.a[0]) * t + Math.sin(i * 5) * .3, z: w.a[1] + (w.b[1] - w.a[1]) * t + Math.cos(i * 3) * .4, pine: i % 3 === 0 }); } } return out; }
+  /** The trees that grow by themselves. They were placed round what stood there before the layout pass; what has moved since moves none of them, it only clears the ground it now stands on. */
   makeScatter() {
     const moved = this.ents.filter(e => e.stood), now = moved.map(e => [e.x, e.z]); for (const e of moved) [e.x, e.z] = e.stood; const out = this.growScatter(); moved.forEach((e, i) => [e.x, e.z] = now[i]);
     const S = [...moved.filter(e => e.solid), ...this.scenery.filter(o => o.solid).map(o => ({ x: o.at[0], z: o.at[1], hx: o.half[0], hz: o.half[1] }))]; return out.filter(o => !S.some(e => Math.abs(e.x - o.x) < e.hx + 1.1 && Math.abs(e.z - o.z) < e.hz + 1.1));

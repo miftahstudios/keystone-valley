@@ -1,0 +1,19 @@
+{
+ "_note": "The ride in: the scripted opening that plays once for each new game, straight after the traveller is made (the owner's intro prompt, 24 Dec 2026). All of it is a fixed path and a fixed clock: src/core/arrival.js reads this and nothing is rolled. tests/arrival.test.mjs holds the path to the roads of regions.json.",
+ "_path": "Along the road across the Fields, over the bridge, up the road to where the game starts, and on to the Town road when the player has stepped down.",
+ "path": [[34, 27.2], [27, 27.4], [20, 27.1], [11.8, 26.6], [8, 26.7], [5.3, 26.1], [3.9, 24.2], [3.2, 21.6], [2.4, 17], [1.6, 9.3], [1.9, 5.2], [3.5, 2.7], [8, 1.2], [13, 1], [18.7, 1.4], [24, 1.9], [30, 2.2], [36, 2.4]],
+ "from": 26, "stop": 9.75, "speed": 1.6, "brake": 2.4, "leaves": 1.9, "start_off": 1.5,
+ "_times": "Seconds after the cart stands still: when the player slides down, walks to the start, when the caravan goes on, when the camera begins to settle, and when the game begins.",
+ "down": [0.35, 1.25], "walk": [1.5, 2.95], "goes": 2.0, "settle": [1.9, 8.4], "ends": 13.6,
+ "_shots": "until: seconds, or the end. light: the hour at its first and last moment. Each camera turns about a point: a place, the cart, or the player. yaw 0 looks north; along the cart it is counted from straight behind it. tall, tallAt: how much farther off it stands, and what it looks at, on a phone held upright.",
+ "shots": [
+  {"id": "approach", "until": 11.4, "light": [354, 374], "about": "place", "at": [[16, 22], [9, 22]], "tallAt": [[23, 24], [11, 22]], "from": {"yaw": -0.12, "pitch": 0.3, "dist": 27, "h": 2.5}, "to": {"yaw": -0.02, "pitch": 0.17, "dist": 20, "h": 2.2}, "tall": 1.35},
+  {"id": "alongside", "until": 19.6, "light": [392, 408], "about": "cart", "from": {"yaw": -1.35, "pitch": 0.12, "dist": 6.4, "h": 1.1}, "to": {"yaw": -0.6, "pitch": 0.1, "dist": 5.2, "h": 1.15}, "tall": 2.1},
+  {"id": "arrival", "light": [412, 480], "about": "player", "from": {"yaw": -0.34, "pitch": 0.06, "dist": 6, "h": 1.5}, "to": {"yaw": -0.24, "pitch": 0.05, "dist": 5, "h": 1.5}, "tall": 1.25}
+ ],
+ "_driver": "The carter who walks at the donkey's head. No name and no words. Of the player's own gender, as everyone is who travels with the player (roads.json, walks).",
+ "driver": {
+  "boy": {"style": "robe", "skin": [0.6, 0.43, 0.3], "robe": [0.56, 0.46, 0.33], "cap": [0.42, 0.24, 0.16], "beard": [0.16, 0.12, 0.09]},
+  "girl": {"style": "dress", "skin": [0.6, 0.43, 0.3], "dress": [0.42, 0.33, 0.25], "hijab": [0.72, 0.6, 0.42]}
+ }
+}

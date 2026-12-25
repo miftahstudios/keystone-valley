@@ -14,7 +14,7 @@ import { lifeRules } from './life.js';
 import { masteryRules } from './mastery.js';
 import { delveRules, PLACE } from './delve.js';
 import { peopleRules } from './people.js'; import { dayRules } from './day.js'; import { stewardRules } from './steward.js'; import { paceRules } from './pace.js';
-import { huntRules } from './hunt.js'; import { roadRules } from './road.js'; import { unlockRules } from './unlocks.js'; import { pinRules } from './pins.js'; import { SAVE_VERSION, migrate } from './save.js';
+import { huntRules } from './hunt.js'; import { roadRules } from './road.js'; import { unlockRules } from './unlocks.js'; import { pinRules } from './pins.js'; import { arrivalRules } from './arrival.js'; import { runRules, newRun } from './run.js'; import { markerRules, goodMarker } from './marker.js'; import { SAVE_VERSION, migrate } from './save.js';
 
 export const INV = 28, REACH = 2.6;
 export class Game {
@@ -30,20 +30,20 @@ export class Game {
       v: SAVE_VERSION, name: 'Traveller', cls: 'craftsman', look: { gender: 'girl' }, day: 1, clock: D.world.start_minute, resolve: 100, tea: 0, bedUntil: 0,
       xp: Object.fromEntries([...D.skills, D.steward.skill].map(k => [k, 0])), inv: Array(INV).fill(null), bank: {}, bankTab: {}, coins: 0, qp: 0, worn: {},
       quests: Object.fromEntries([...D.questOrder, ...D.miniOrder].map(q => [q, { state: 'not_started', stage: 0, n: 0 }])), choices: {}, flags: {}, gates: {}, seen: {}, works: {}, surveys: [],
-      stage: 0, upgrades: [], board: {}, masters: {}, commissions: {}, home: [], kitchen: false, plots: {}, caravan: null, claimed: [], bestWave: 0, ammo: 0, snares: {}, surge: null, roll: {}, presets: {}, daily: {}, marks: [], found: {}, tally: {}, record: {}, tasks: {}, tiers: {}, letters: { now: '', step: 0, done: {} }, ladder: {}, fits: {}, wardrobe: { sets: {}, pieces: {} }, awards: {}, events: {}, annex: {}, guests: {}, posts: {}, pals: {}, pal: '', bond: {}, delve: { open: 0, oil: 0, works: {}, marks: {}, finds: {}, back: {}, lit: {}, silt: { week: -1, done: [] } },
+      stage: 0, upgrades: [], board: {}, masters: {}, commissions: {}, home: [], kitchen: false, plots: {}, caravan: null, claimed: [], bestWave: 0, ammo: 0, run: newRun(), marker: null, snares: {}, surge: null, roll: {}, presets: {}, daily: {}, marks: [], found: {}, tally: {}, record: {}, tasks: {}, tiers: {}, letters: { now: '', step: 0, done: {} }, ladder: {}, fits: {}, wardrobe: { sets: {}, pieces: {} }, awards: {}, events: {}, annex: {}, guests: {}, posts: {}, pals: {}, pal: '', bond: {}, delve: { open: 0, oil: 0, works: {}, marks: {}, finds: {}, back: {}, lit: {}, silt: { week: -1, done: [] } },
       bg: '', calling: {}, gifts: {}, favours: {}, known: {}, scenes: {}, hungry: false, alloc: null, road: { met: {}, cleared: {}, passed: {} }, spar: { day: 0, nerve: 0, guard: 0, met: false, taught: false }, jobs: { week: -1, up: [], st: {} }, basket: {}, quiet: {}, walk: null, walks: {}, steward: { open: 0, parts: 0, built: {}, care: {}, tools: [], marks: {} }, pins: [], mode: 'standard', one: false,
       pos: [3, 10], rng: 20261222, played: 0,
     };
     this.p = { x: 3, z: 10, dir: Math.PI / 2, path: [], target: null, verb: null, moving: false };
-    this.act = null; this.hunt = null; this.nodes = {}; this.waits = {}; this.fight = null; this.run = null; this.talk = null; this.amb = { pending: 0, forced: '' }; this.out = []; this.outT = 0; this.lastWords = []; this.warned = {}; this.asked = ''; this.onward = this.walker = this.runner = null;
+    this.act = null; this.hunt = null; this.fresh = false; this.nodes = {}; this.waits = {}; this.fight = null; this.run = null; this.talk = null; this.amb = { pending: 0, forced: '' }; this.out = []; this.outT = 0; this.lastWords = []; this.warned = {}; this.asked = ''; this.onward = this.walker = this.runner = null;
     this.cave = this.cv = null; this.cart = null; this.foes = []; this.feast = false; this.wr = 12345; this.autoT = 0;
     this.ways = {}; this.wayKey = ''; for (const e of this.folk) Object.assign(e, { in: '', way: null, at: '', to: '', want: '', stuck: '', out: 0, spot: null, slot: null, pray: false, room: undefined, held: 0 }); this.need = new Set(); for (const e of this.world.ents) { [e.x, e.z] = e.home; e.goal = null; e.wait = 1 + (e.x * 7 + e.z * 13 & 7); }
     this.guestId = ''; this.pal = this.eve = this.eves = null; this.walk(); this.placeAll();
   }
-  start({ name, cls, look, bg = '', mode = 'standard', one = false }) { this.reset(); Object.assign(this.s, { name: (name || 'Traveller').slice(0, 18), cls, look, bg, mode, one }); this.emit('change'); this.say(this.D.lines['_play_intro#0']); }
+  start({ name, cls, look, bg = '', mode = 'standard', one = false }) { this.reset(); Object.assign(this.s, { name: (name || 'Traveller').slice(0, 18), cls, look, bg, mode, one }); this.fresh = true; this.emit('change'); this.say(this.D.lines['_play_intro#0']); }
   save() { const at = this.cave ? PLACE : this.p; this.s.pos = [Math.round(at.x * 100) / 100, Math.round(at.z * 100) / 100]; const s = JSON.parse(JSON.stringify(this.s)); if (this.fight?.context === 'spar') s.resolve = this.fight.keep; return s; }
   load(save) {
-    const s = migrate(save, this.D); this.reset(); this.s = Object.assign(this.s, s); const D = this.D; if (!save.basket) for (const j of D.roads.jobs) if (j.basket && this.s.jobs.st[j.id] === 'done') this.s.basket[j.id] = this.s.day + j.basket.days; // paid before baskets came in
+    const s = migrate(save, this.D); this.reset(); this.s = Object.assign(this.s, s); this.s.marker = goodMarker(this.s.marker); const D = this.D; if (!save.basket) for (const j of D.roads.jobs) if (j.basket && this.s.jobs.st[j.id] === 'done') this.s.basket[j.id] = this.s.day + j.basket.days; // paid before baskets came in
     for (const k of [...D.skills, D.steward.skill]) this.s.xp[k] ??= 0;
     for (const q of [...D.questOrder, ...D.miniOrder]) this.s.quests[q] ??= { state: 'not_started', stage: 0, n: 0 };
     [this.p.x, this.p.z] = this.s.pos; this.walk();
@@ -163,7 +163,7 @@ export class Game {
     this.emit('change'); this.autosave();
   }
   collapse() { this.hunt = null; if (this.s.walk) this.walkRan(); this.goUp(true); this.stop(); const w = this.wakeSpot(); this.p.x = w[0]; this.p.z = w[1]; if (this.cart) { this.cart.x = 59.75; this.cart.z = 10; } this.rest(this.hasBed() ? 'bed' : 'mat', true); }
-  advance(min) { this.s.clock += min; while (this.s.clock >= 1440) { this.s.clock -= 1440; this.s.day++; this.note(`A new day: Day ${this.s.day}.`); this.newDay(); this.newEvents(); } if (this.s.resolve > this.cap) this.s.resolve = this.cap; this.guestTick(); }
+  advance(min) { this.s.clock += min; for (const k in this.nodes) if (this.nodes[k].clock && (this.nodes[k].left -= min) <= 0) delete this.nodes[k]; /* what grows by the clock grows while you sleep */ while (this.s.clock >= 1440) { this.s.clock -= 1440; this.s.day++; this.note(`A new day: Day ${this.s.day}.`); this.newDay(); this.newEvents(); } if (this.s.resolve > this.cap) this.s.resolve = this.cap; this.guestTick(); }
 
   // ---------------------------------------------------------------- what can be done with a thing
   /** Is the thing there at all, for this save? */
@@ -208,6 +208,7 @@ export class Game {
     else if (e.kind === 'steward') v('steward', 'See to');
     else if (e.kind === 'shop' || e.kind === 'stall') v('trade', 'Trade at');
     else if (e.kind === 'bank') v('bank', 'Open');
+    else if (e.kind === 'deposit') v('deposit', 'Open'); // takes things in for the bank, and gives nothing out
     else if (e.kind === 'rest_spot') v('sit', 'Sit at'); // A bench is a place to sit and enjoy the view, nothing more.
     else if (['rest_house', 'mat', 'bed', 'inn_bed'].includes(e.kind)) v('rest', /bed/.test(e.kind) ? 'Sleep in' : 'Rest at');
     else if (e.kind === 'board') v('board', 'Read');
@@ -274,7 +275,7 @@ export class Game {
       case 'station': { if (e.kind === 'home_kitchen' && !this.s.kitchen) return open('kitchen'); const why = this.stationShut(e.kind); return why ? this.banner(why) : open('station', { kind: e.kind }); }
       case 'knock': return this.knock(e, then); case 'enter': return this.goIn(e);
       case 'trade': if (this.stallsShut()) return this.banner(this.D.days.texts.closed); return open('shop', { shop: e.shop || 'omar' });
-      case 'bank': return open('bank');
+      case 'bank': case 'deposit': return open(verb);
       case 'sit': this.p.sit = [e.x, e.z]; return this.emit('change');
       case 'rest': { const at = { bed: 'bed', mat: 'mat', rest_house: 'inn', inn_bed: 'inn' }[e.kind] || 'camp', home = at === 'bed' || at === 'mat'; return home && this.evening(() => this.rest(at)) || this.rest(at); }
       case 'friend': return open('friend', { npc: e.id }); case 'alloc': return open('alloc');
@@ -302,14 +303,14 @@ export class Game {
   tick(dt) {
     const s = this.s; s.played += dt; this.advance(dt * 60 / this.D.world.real_seconds_per_game_hour);
     if (s.tea > 0) { s.tea = Math.max(0, s.tea - dt); if (!s.tea) { s.resolve = Math.min(s.resolve, this.cap); this.note('The tea has worn off.'); } }
-    for (const k in this.nodes) { const n = this.nodes[k]; if (n.left > 0 && (n.left -= dt) <= 0) delete this.nodes[k]; }
+    for (const k in this.nodes) { const n = this.nodes[k]; if (!n.clock && n.left > 0 && (n.left -= dt) <= 0) delete this.nodes[k]; }
     for (const k in s.plots) if (s.plots[k].state === 1 && (s.plots[k].left -= dt) <= 0) { s.plots[k] = { state: 2, left: 0 }; }
     for (const k in this.waits) if ((this.waits[k] -= dt) <= 0) delete this.waits[k];
-    this.tickWalk(dt); this.tickHunt(dt); this.tickPeople(dt); this.tickAct(dt); this.tickRoad(dt); this.tickFight(dt); this.tickOut(dt); this.tickRecord(dt); this.tickPal(dt); this.tickCave(dt);
+    this.tickWalk(dt); this.tickRun(dt); this.tickHunt(dt); this.tickPeople(dt); this.tickAct(dt); this.tickRoad(dt); this.tickFight(dt); this.tickOut(dt); this.tickRecord(dt); this.tickPal(dt); this.tickCave(dt);
     if (s.resolve <= 0 && !this.fight && !this.talk && !this.feast) this.collapse();
     if ((this.autoT += dt) > 30) { this.autoT = 0; this.autosave(); }
   }
-  get speed() { return this.D.tuning.WALK_SPEED * (this.surveyed().all ? 1.12 : 1) * (this.power(this.regionHere(), 1) ? 1.04 : 1) * (this.perk('Cartography') ? 1.03 : 1) * this.roadPace() * this.setPace(); }
+  get speed() { return this.D.tuning.WALK_SPEED * (this.surveyed().all ? 1.12 : 1) * (this.power(this.regionHere(), 1) ? 1.04 : 1) * (this.perk('Cartography') ? 1.03 : 1) * this.roadPace() * this.setPace() * this.runPace(); }
   /** Idris counts six posts, and the walking speed comes from those. The far posts in the Oasis and Forest are counted apart. */
   surveyed() { const six = Object.keys(this.D.surveys), has = l => l.filter(id => this.s.surveys.includes(id)).length, n = has(six); return { n, of: six.length, all: n >= six.length, far: has(this.D.farSurveys), farOf: this.D.farSurveys.length }; }
   tickWalk(dt) {
@@ -332,4 +333,4 @@ export class Game {
     }
   }
 }
-for (const m of [questRules, makeRules, tradeRules, fightRules, homeRules, lookRules, kitRules, recordRules, letterRules, masteryRules, lifeRules, delveRules, peopleRules, stewardRules, paceRules, dayRules, huntRules, roadRules, clothesRules, unlockRules, pinRules]) for (const k of Object.getOwnPropertyNames(m)) Object.defineProperty(Game.prototype, k, Object.getOwnPropertyDescriptor(m, k));
+for (const m of [questRules, makeRules, tradeRules, fightRules, homeRules, lookRules, kitRules, recordRules, letterRules, masteryRules, lifeRules, delveRules, peopleRules, stewardRules, paceRules, dayRules, huntRules, roadRules, clothesRules, unlockRules, pinRules, arrivalRules, runRules, markerRules]) for (const k of Object.getOwnPropertyNames(m)) Object.defineProperty(Game.prototype, k, Object.getOwnPropertyDescriptor(m, k));

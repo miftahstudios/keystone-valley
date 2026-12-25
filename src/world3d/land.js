@@ -1,6 +1,6 @@
 // The ground as real terrain: heights, blended surfaces, water you can see into, and the far hills.
 import * as T from '../../vendor/three/three.module.js'; import { groundLayers, noiseTex } from './textures.js'; import { U, CLOUD } from './material.js'; import { noise, clamp, lerp, step } from './noise.js'; import { pathDist } from '../core/world.js';
-const X0 = -32, Z0 = -80, SX = 160, SZ = 160, Q = 2, NX = SX * Q + 1, NZ = SZ * Q + 1, M = 1024, WATER = -.28;
+const X0 = -32, Z0 = -80, SX = 160, SZ = 160, Q = 2, NX = SX * Q + 1, NZ = SZ * Q + 1, M = 1024; export const WATER = -.28;
 export const AREA = [X0, Z0, SX, SZ];
 /** Ground that must be level, whatever the hills do: [x0, z0, x1, z1, how far the level ground eases out]. */
 const LEVEL = [[-10.5, -20, 17, -2, 5], [31, -19, 71, 13, 7], [-17, 4, -9, 12, 3], [-17.5, -18.5, -9.5, -10, 3], [82, 24, 98, 26, 3], [72, 0, 100, 8, 5], [84, 36, 118, 68, 6], [-21, 49, -9, 61, 4]];

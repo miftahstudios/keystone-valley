@@ -8,7 +8,7 @@ export const FILES = [
   'Design/home', 'Design/items_design', 'Design/masjid_stages', 'Design/masjid_upgrades', 'Design/quest_cards', 'Design/recipes', 'Design/skills',
   'Design/skill_quests', 'Design/stations', 'Design/tools', 'Design/world',
   'web/design', 'web/quest_flow', 'web/regions', 'web/godot_dialogue', 'web/godot_consts', 'web/godot_regions',
-  'web/looks', 'web/methods', 'web/record', 'web/tasks', 'web/letters', 'web/halls', 'web/mastery', 'web/events', 'web/life', 'web/cistern', 'web/people', 'web/steward', 'web/owner_lines', 'web/pace', 'web/acts', 'web/masjid', 'web/chains', 'web/trails', 'web/ladders', 'web/depths', 'web/days', 'web/homes', 'web/hunt', 'web/roads', 'web/clothes', 'web/unlocks',
+  'web/looks', 'web/methods', 'web/record', 'web/tasks', 'web/letters', 'web/halls', 'web/mastery', 'web/events', 'web/life', 'web/cistern', 'web/people', 'web/steward', 'web/owner_lines', 'web/pace', 'web/acts', 'web/masjid', 'web/chains', 'web/trails', 'web/ladders', 'web/depths', 'web/days', 'web/homes', 'web/hunt', 'web/roads', 'web/clothes', 'web/unlocks', 'web/arrival',
 ];
 /** What came after the approved game: each file may add items, places, work spots, recipes, lines and shop goods, all in one shape. */
 export const PACKS = ['web/methods', 'web/tasks', 'web/letters', 'web/halls', 'web/mastery', 'web/events', 'web/life', 'web/cistern', 'web/people', 'web/steward', 'web/acts', 'web/chains', 'web/trails', 'web/depths', 'web/homes', 'web/hunt', 'web/roads'];
@@ -43,7 +43,7 @@ export function buildData(raw) {
   for (const id of ID.kept) items[id].kept = true;
   for (const id of ID.drinks) items[id].drink = true;
   D.items = items; D.maxStack = ID.max_stack;
-  D.tools = { ...T.tools, ...all('tools') }; D.hunt = raw['web/hunt']; D.roads = raw['web/roads']; D.toolKinds = T.kinds; D.toolWhere = T.where;
+  D.tools = { ...T.tools, ...all('tools') }; D.hunt = raw['web/hunt']; D.roads = raw['web/roads']; D.arrival = raw['web/arrival']; D.toolKinds = T.kinds; D.toolWhere = T.where;
   D.nodeTiers = { ...T.node_tiers, ...W.node_tiers };
 
   // ---- gathering and making
