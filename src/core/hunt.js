@@ -4,7 +4,7 @@ export const COMPASS = { N: [0, -1], NE: [.7071, -.7071], E: [1, 0], SE: [.7071,
 const NAMES = { N: 'north', NE: 'north-east', E: 'east', SE: 'south-east', S: 'south', SW: 'south-west', W: 'west', NW: 'north-west' }, far = (a, b, c, d) => Math.hypot(a - c, b - d);
 export const huntRules = {
   isTrail(e) { return !!this.D.hunt.trails[e?.id]; },
-  huntWays() { return ['wait', ...(this.snareBlock() ? [] : ['snare']), ...(this.bowBlock() ? [] : ['bow'])]; },
+  huntWays(id) { return ['wait', ...(this.snareBlock() ? [] : ['snare']), ...(this.bowBlock() ? [] : ['bow']), ...(this.falconHere() && this.falconGame(id) ? ['falcon'] : [])]; },
   /** Why a snare cannot be set just now, or nothing. */
   snareBlock() { const N = this.D.hunt.snare; return this.level('Hunting') < N.level ? `This needs Hunting ${N.level}.` : !this.count('snare') ? 'You have none with you. The workbench makes them.' : Object.keys(this.s.snares).filter(id => this.snareAt(id) !== 'empty').length >= N.most ? `You have ${N.most} set already.` : ''; },
   /** A snare on a trail: 'set' and waiting, 'full', or 'empty' because it was left past the end of the day after it filled. */
@@ -19,12 +19,12 @@ export const huntRules = {
   /** Why the bow cannot be used just now, or nothing. */
   bowBlock() { return !this.bow() ? 'Put the bow on first.' : !this.s.ammo ? 'Put arrows on first.' : ''; },
   /** The way used last comes first. */
-  huntChoices() { const W = this.huntWays(), l = this.s.hunt; return W.includes(l) ? [l, ...W.filter(w => w !== l)] : W; },
+  huntChoices(id) { const W = this.huntWays(id), l = this.s.hunt; return W.includes(l) ? [l, ...W.filter(w => w !== l)] : W; },
   huntText(k) { return this.linesOf('hunt_' + k).map(l => l[1] ?? l.text).join(' '); },
-  huntAsk(e) { if (this.s.snares[e.id]) return this.snareVisit(e); const W = this.huntChoices(); if (W.length < 2 && !this.owns('hunting_bow') && !this.owns('snare')) return this.startHunt(e.id, W[0]); this.emit('open', { panel: 'hunt', id: e.id }); },
+  huntAsk(e) { if (this.s.snares[e.id]) return this.snareVisit(e); const W = this.huntChoices(e.id); if (W.length < 2 && !this.owns('hunting_bow') && !this.owns('snare') && !(this.falconOwned() && this.falconGame(e.id))) return this.startHunt(e.id, W[0]); this.emit('open', { panel: 'hunt', id: e.id }); },
   startHunt(id, how) {
-    const e = this.world.byId[id], why = this.gatherBlock(e) || (this.s.snares[id] ? 'A snare is set here.' : ''); if (why) { this.banner(why); return false; } if (how === 'bow' && this.owns('hunting_bow') && this.bowBlock()) { this.banner(this.bowBlock()); return false; } if (how === 'snare' && this.snareBlock()) { this.banner(this.snareBlock()); return false; } if (!this.huntWays().includes(how) || this.busy()) return false; if (this.worn_out()) return false;
-    if (this.space(this.D.nodes[e.kind].item) < 1) { this.banner('Your pack is full.'); return false; } this.stop(); this.s.hunt = how;
+    const e = this.world.byId[id], why = this.gatherBlock(e) || (this.s.snares[id] ? 'A snare is set here.' : ''); if (why) { this.banner(why); return false; } if (how === 'bow' && this.owns('hunting_bow') && this.bowBlock()) { this.banner(this.bowBlock()); return false; } if (how === 'snare' && this.snareBlock()) { this.banner(this.snareBlock()); return false; } if (!this.huntWays(id).includes(how) || this.busy()) return false; if (this.worn_out()) return false;
+    if (this.space(how === 'falcon' ? this.D.falcon.game[this.falconGame(id)].item : this.D.nodes[e.kind].item) < 1) { this.banner('Your pack is full.'); return false; } this.stop(); this.s.hunt = how; if (how === 'falcon') return this.startFalcon(id);
     const day = (this.s.day - 1) % 7, part = Math.floor(this.s.clock / 180) % 8, w = this.D.hunt.wind[day][part];
     this.hunt = { id, how, e, phase: how === 'wait' ? 'stand' : how === 'snare' ? 'runs' : 'sign', fresh: +this.D.hunt.snare.fresh[day][part], old: [], stir: 0, wind: COMPASS[w], beast: { kind: this.D.hunt.beasts[e.kind], x: e.x, z: e.z, dir: 0, v: 0, on: false }, at: 0, track: this.D.hunt.trails[id].tracks[(this.s.day - 1) % 2], step: 0, tried: false, draw: -1, back: 0, out: 0, told: false, missed: false }; this.emit('change'); return true;
   },
@@ -56,11 +56,12 @@ export const huntRules = {
   // ---- the take
   huntWon() { const h = this.hunt, b = h.beast; this.stop(); h.phase = 'walk'; h.at = 0; b.v = 0; this.p.path = this.here.grid.find(this.p.x, this.p.z, (x, z) => far(x, z, b.x, b.z) < 1.1, (x, z) => far(x, z, b.x, b.z)).path; this.emit('change'); },
   /** Everything the visit holds, by the same rule that pays for every other node. */
-  huntPay() { const h = this.hunt, e = h.e; let n = 0; while (this.gatherTick(e) && n++ < 9); this.hunt = null; this.p.path = []; if (h.how === 'snare' && this.nodes[e.id]?.left > 0) delete this.s.snares[e.id]; if (this.nodes[e.id]?.left > 0) this.banner(this.huntText('took_' + h.how)); this.emit('change'); },
+  huntPay() { const h = this.hunt, e = h.e; let n = 0; const own = h.how === 'falcon' ? this.D.falcon.game[h.beast.kind] : null; while (this.gatherTick(e, own) && n++ < 9); this.hunt = null; this.p.path = []; if (h.how === 'snare' && this.nodes[e.id]?.left > 0) delete this.s.snares[e.id]; if (this.nodes[e.id]?.left > 0) this.banner(own ? this.falconText('took') : this.huntText('took_' + h.how)); this.emit('change'); },
   tickHunt(dt) {
     const h = this.hunt; if (!h || this.talk) return; if (this.fight || this.cave || this.feast) return this.huntEnd(); const H = this.D.hunt, W = H.wait, p = this.p, b = h.beast; if (h.phase !== 'walk' && this.huntFar() > W.leave) return this.huntEnd();
     if (h.out > 0) { b.v = 5; b.x += Math.cos(b.dir) * 5 * dt; b.z += Math.sin(b.dir) * 5 * dt; if ((h.out -= dt) <= 0) { h.out = 0; b.on = false; b.v = 0; } }
-    if (h.phase === 'walk') { h.at += dt; if (!p.path.length || h.at > 8) { p.dir = Math.atan2(b.z - p.z, b.x - p.x); this.huntPay(); } return; }
+    if (h.phase === 'walk') { if (h.bird) this.falconWing(dt); h.at += dt; if (!p.path.length || h.at > 8) { p.dir = Math.atan2(b.z - p.z, b.x - p.x); this.huntPay(); } return; }
+    if (h.bird) return this.tickFalcon(dt);
     if (h.phase === 'runs') { // the run with new tracks is the one to set it on; an old one costs only the walk
       const N = H.snare, i = N.runs[h.id].findIndex(q => far(p.x, p.z, ...q) < N.reach); if (i < 0 || h.old.includes(i)) return; if (i !== h.fresh) { h.old.push(i); this.banner(this.huntText('wrong')); return this.emit('change'); }
       this.stop(); h.phase = 'set'; h.at = 0; return this.emit('change');

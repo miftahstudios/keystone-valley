@@ -35,6 +35,7 @@ export const questRules = {
     const l = this.D.lines[ref] || []; return only ? l.slice(0, only) : l;
   },
   say(lines, words = {}, then) {
+    words = { falcon: this.falconName(), ...words };
     lines = lines.map(l => { let [a, b] = [l[0] ?? l.speaker, l[1] ?? l.text]; for (const [k, v] of Object.entries(words)) { a = a.replaceAll(`{${k}}`, v); b = b.replaceAll(`{${k}}`, v); } return [a, b]; });
     if (!lines.length) { then?.(); return; } this.stop(); this.talk = { lines, i: 0, then, npc: this.talkNpc || null }; this.emit('dialogue', this.talk);
   },
@@ -51,7 +52,7 @@ export const questRules = {
     const mine = this.active().sort((a, b) => (b === this.tracked()) - (a === this.tracked()));
     for (const id of mine) { const st = this.stageOf(id); if ((st.type === 'talk' || st.type === 'choice') && st.npc === npc && this.holds(st.needs)) return this.finishTalk(id, st); }
     for (const id of mine) { const r = this.stageOf(id).refill; if (r && r.npc === npc) { const want = this.stageOf(id).needs[r.item], n = want - this.have(r.item); if (n > 0) { this.give({ [r.item]: want }); return this.say(this.linesOf(r.lines)); } } }
-    if (this.bringBack(npc) || this.jobTalk(npc) || this.guestTalk(npc) || this.letterErrand(npc)) return;
+    if (npc === 'falconer' && this.falconTalk()) return; if (this.bringBack(npc) || this.jobTalk(npc) || this.guestTalk(npc) || this.letterErrand(npc)) return;
     // 2. work this person offers
     const offer = this.offeredBy(npc);
     if (offer) { const q = D.quests[offer], alt = q.offer_if && this.flag(q.offer_if.flag); return this.say(this.linesOf(alt ? q.offer_if.lines : q.offer), {}, () => { this.talk = { offer, npc }; this.emit('dialogue', this.talk); }); }
@@ -117,7 +118,7 @@ export const questRules = {
   },
   complete(id) {
     const q = this.q(id), d = this.D.quests[id], r = d.rewards; q.state = 'done'; this.s.coins += r.coins || 0; this.s.qp += r.qp || 0;
-    for (const [k, v] of Object.entries(d.set || {})) this.s.flags[k] = v === 'ending' ? this.ending() : v;
+    for (const [k, v] of Object.entries(d.set || {})) this.s.flags[k] = v === 'ending' ? this.ending() : v; if (d.falcon) this.falconJoins();
     for (const [k, v] of Object.entries(r.xp || {})) this.gain(k, v); if (this.s.cls === 'student') for (const [k, v] of Object.entries(this.D.studentBonus)) this.gain(k, v);
     this.emit('quest', { id, what: 'done', rewards: r }); this.note(`Quest complete: ${d.name}.`); if (d.banner) this.banner(d.banner); if (d.set?.town_open) this.rollSurge(); if (d.set?.karim && this.karimLeaving() && !this.isDone('own_karim')) this.note('Karim means to leave, but he has one thing to finish first. Until then he is still by the guild hall.'); this.settle(); this.walk(); this.emit('change'); this.autosave();
   },

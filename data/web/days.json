@@ -125,6 +125,9 @@
   "yasir": {"at":[95.5,43],"name":"By the trade cart, Oasis"},
   "S": {"at":[90.6,52.4],"name":"Caravanserai","house":"caravanserai","public":true},
   "Q": {"at":[84,40.7],"name":"Rest House, Oasis","house":"rest_house_oasis","public":true},
+  "R": {"at":[9,-33.3],"name":"Rest House, Forest","house":"rest_house_forest","public":true},
+  "falconer": {"at":[15.6,-31.2],"name":"The perches, at the forest camp"},
+  "fcamp": {"at":[8.2,-30.4],"name":"Cook fire, at the forest camp"},
   "owell": {"at":[87.3,34.6],"name":"North road well"},
   "road1": {"at":[92.5,33.5],"name":"Oasis road, north"},
   "road2": {"at":[88,55],"name":"Oasis road, south"},
@@ -786,6 +789,25 @@
    ],
    "dry": "It does not rain on the Oasis Road.",
    "jumuah": [750,840,"S","Joins the caravanserai"],
+   "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
+  },
+  "falconer": {
+   "group": "The Deep Forest",
+   "role": "Falconer",
+   "why": "Added with the falcon, by the owner's order of 25 Dec 2026.",
+   "day": [
+    [390,"falconer","Feeds the falcons"],
+    [480,"falconer","At the perches, for whoever comes to learn"],
+    [770,"falconer","Stops for the midday prayer"],
+    [790,"fcamp","Eats at the cook fire"],
+    [840,"falconer","At the perches, for whoever comes to learn"],
+    [990,"falconer","Stops for ^Asr"],
+    [1010,"falconer","At the perches, for whoever comes to learn"],
+    [1140,"fcamp","Sits by the fire"],
+    [1215,"R","The Rest House, for the night"]
+   ],
+   "dry": "He does not leave the falcons for a little rain.",
+   "jumuah": [765,825,"R","Gathers at the Rest House, until the masjid is whole"],
    "whole": [690,930,"court","comes to the masjid for Jumu'ah"]
   }
  }

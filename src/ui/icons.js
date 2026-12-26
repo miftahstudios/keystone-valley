@@ -1,10 +1,13 @@
 // Item pictures, drawn in code and kept as small images.
-import { C, css, hex, lift, mul } from '../render/pen.js';
+import { C, css, hex, lift, mul } from '../render/pen.js'; import { rank } from './rank.js';
 const cache = new Map();
-export function icon(D, id, her = false) { const key = her && D.items[id]?.nameHer ? id + ':her' : id;
+/** `bare` leaves out the notches of its step on the ladder: it then stands for the kind of thing, not for one of them. */
+export function icon(D, id, her = false, bare = false) { const key = bare ? id + ':bare' : her && D.items[id]?.nameHer ? id + ':her' : id;
   if (cache.has(key)) return cache.get(key); const n = 72, cv = document.createElement('canvas'); cv.width = cv.height = n; const c = cv.getContext('2d', { willReadFrequently: true }); c.scale(n / 36, n / 36); c.lineCap = c.lineJoin = 'round'; const it = D.items[id], col = it.color || [.6, .6, .6];
-  c.fillStyle = 'rgba(8,12,18,.28)'; c.beginPath(); c.ellipse(18, 30, 11, 2.6, 0, 0, 7); c.fill(); draw(c, id, it, col, key !== id); const u = cv.toDataURL(); cache.set(key, u); return u;
+  c.fillStyle = 'rgba(8,12,18,.28)'; c.beginPath(); c.ellipse(18, 30, 11, 2.6, 0, 0, 7); c.fill(); draw(c, id, it, col, key === id + ':her'); if (!bare) notches(c, rank(D, it)); const u = cv.toDataURL(); cache.set(key, u); return u;
 }
+/** One notch for each step up the ladder, along the top. */
+function notches(c, n) { for (let i = 0; i < n; i++) { c.beginPath(); c.roundRect(1.6 + i * 4.6, 1.2, 3.1, 4.6, 1); c.lineWidth = 1.7; c.strokeStyle = '#10180f'; c.stroke(); c.fillStyle = '#fff3cf'; c.fill(); } }
 function draw(c, id, it, col, her) {
   const f = (k, a) => { c.fillStyle = typeof k === 'string' ? k : css(k, a); c.fill(); }, s = (k = mul(col, .45), w = 1.1) => { c.strokeStyle = typeof k === 'string' ? k : css(k); c.lineWidth = w; c.stroke(); }, P = (...p) => { c.beginPath(); for (let i = 0; i < p.length; i += 2) i ? c.lineTo(p[i], p[i + 1]) : c.moveTo(p[i], p[i + 1]); c.closePath(); }, O = (x, y, a, b = a, r = 0) => { c.beginPath(); c.ellipse(x, y, a, b, r, 0, 7); }, L = (k, w, ...p) => { c.beginPath(); for (let i = 0; i < p.length; i += 2) i ? c.lineTo(p[i], p[i + 1]) : c.moveTo(p[i], p[i + 1]); s(k, w); }, B = (x, y, w, h, k = col) => { c.beginPath(); c.roundRect(x, y, w, h, 1.6); f(k); s(mul(k, .5)); };
   const hi = lift(col, .35), lo = mul(col, .7);
@@ -21,11 +24,11 @@ function draw(c, id, it, col, her) {
     case 'planks': for (const [x, y] of [[5, 21], [7, 15], [5, 9]]) { B(x, y, 25, 5); L(lo, .8, x + 4, y + 2.5, x + 20, y + 2.5); } return;
     case 'frame': c.beginPath(); c.rect(8, 7, 20, 21); s(C.dark, 5); s(col, 3.2); return L(col, 2.6, 8, 28, 28, 7);
     case 'bread': O(18, 19, 12, 7.5); f(col); s(); for (const x of [12, 17, 22]) L(lift(col, .6), 1.6, x, 15, x + 2.5, 21); return;
-    case 'wheat': case 'flax': case 'herbs': case 'herb_bundle': for (let i = -2; i < 3; i++) { L(id === 'herbs' ? C.leaf : lo, 1.5, 18, 30, 18 + i * 4.2, 9 + Math.abs(i) * 2); for (let k = 0; k < 3; k++) { O(18 + i * 4.2 * (1 - k * .16), 9 + Math.abs(i) * 2 + k * 3.4, 1.9, 2.4, i * .3); f(k % 2 ? col : hi); } } return L(C.rope, 2, 14, 25, 22, 25);
+    case 'wheat': case 'flax': case 'herbs': case 'herb_bundle': for (let i = -2; i < 3; i++) { L(id === 'herbs' ? C.leaf : lo, 1.5, 18, 30, 18 + i * 4.2, 9 + Math.abs(i) * 2); for (let k = 0; k < 3; k++) { O(18 + i * 4.2 * (1 - k * .16), 9 + Math.abs(i) * 2 + k * 3.4, 1.9, 2.4, i * .3); f(k % 2 ? col : hi); } } if (id === 'herb_bundle') { O(18, 24, 4.6, 3.2); f(C.rope); s(C.dark); } return L(C.rope, 2, 14, 25, 22, 25);
     case 'herb_tea': case 'milk': P(9, 14, 27, 14, 24, 28, 12, 28); f(C.white); s(C.stoneD); c.beginPath(); c.arc(27.5, 19, 4, -1.3, 1.6); s(C.stoneD, 1.6); O(18, 14, 9, 2.8); f(id === 'milk' ? '#fffdf6' : col); s(C.stoneD, .8); if (id !== 'milk') for (const x of [15, 20]) { c.beginPath(); c.moveTo(x, 10); c.quadraticCurveTo(x - 3, 7, x, 4); s('rgba(255,255,255,.7)', 1.2); } return;
     case 'clay_pot': c.beginPath(); c.moveTo(13, 9); c.quadraticCurveTo(4, 19, 12, 29); c.lineTo(24, 29); c.quadraticCurveTo(32, 19, 23, 9); c.closePath(); f(col); s(); O(18, 9, 5.5, 2); f(lo); s(); return L(hi, 1.4, 9.5, 18, 26.5, 18);
     case 'cloth': case 'sailcloth': case 'pelt': case 'woven_rug': B(6, 10, 24, 17); if (id === 'woven_rug') { for (const x of [11, 18, 25]) { P(x, 14, x + 3, 18.5, x, 23, x - 3, 18.5); f(C.brass); } } else for (const y of [15, 20]) L(lo, 1, 7, y, 29, y + 1.5); return;
-    case 'bound_book': case 'copied_ledger': case 'copied_almanac': case 'pressed_atlas': B(8, 7, 20, 23); B(10.5, 7, 17, 21, C.white); B(8, 6, 18, 22); return L(C.brass, 1.4, 12, 11, 22, 11);
+    case 'bound_book': case 'copied_ledger': case 'copied_almanac': case 'pressed_atlas': B(8, 7, 20, 23); B(10.5, 7, 17, 21, C.white); B(8, 6, 18, 22); if (id === 'copied_almanac') { O(17, 18, 3.4); f(C.brass); } if (id === 'pressed_atlas') { L(C.brass, 1.4, 12, 22, 22, 14); L(C.brass, 1.4, 12, 14, 22, 22); } if (id === 'copied_ledger') for (const y of [16, 20]) L(C.brass, 1.4, 12, y, 22, y); return L(C.brass, 1.4, 12, 11, 22, 11);
     case 'nails': for (const [x, r] of [[11, -.2], [18, .1], [25, .25]]) { c.save(); c.translate(x, 18); c.rotate(r); P(-1.4, -9, 1.4, -9, .4, 11, -.4, 11); f(col); O(0, -9, 3.4, 1.4); f(hi); s(); c.restore(); } return;
     case 'folded_hinge': case 'iron_fittings': c.beginPath(); c.arc(13, 14, 5, 0, 7); s(col, 3); B(18, 12, 13, 4.5); B(8, 23, 22, 4.5); for (const x of [11, 18, 26]) { O(x, 25.2, 1.1); f('#26282c'); } return;
     case 'gem': case 'cut_gem': case 'turquoise': case 'onyx': case 'agate': P(18, 29, 6, 15, 11, 8, 25, 8, 30, 15); f(col); s(); P(6, 15, 11, 8, 25, 8, 30, 15); f(hi); P(13, 15, 18, 29, 23, 15); f(lift(col, .15)); return;
@@ -49,6 +52,8 @@ function draw(c, id, it, col, her) {
     case 'copy_satchel': c.beginPath(); c.arc(18, 14, 9, Math.PI, 0); s(lo, 2); B(6, 13, 24, 16); P(6, 13, 30, 13, 26, 21, 10, 21); f(hi); s(); return B(16, 19, 4, 4, C.brass);
     case 'builders_level': B(4, 14, 28, 9); O(18, 18.5, 6, 2.6); f('#cfe6b8'); s(); O(19, 18, 1.9, 1.6); return f(C.white);
     case 'dates': for (const [x, y] of [[13, 15], [21, 14], [17, 22], [25, 22]]) { O(x, y, 4.2, 5.6, .4); f(col); s(); O(x - 1, y - 2, 1, 1.6, .4); f(hi); } return;
+    case 'raw_hare': case 'cooked_hare': c.beginPath(); c.moveTo(29, 9); c.quadraticCurveTo(34, 20, 22, 25); c.quadraticCurveTo(14, 28, 11, 22); c.quadraticCurveTo(10, 14, 18, 9); c.quadraticCurveTo(25, 4, 29, 9); f(col); s(); O(22, 15, 5.5, 3.4, -.5); f(hi); L(C.white, 3, 12.5, 23.5, 6, 29); for (const [x, y] of [[4.6, 28], [7.4, 30.6]]) { O(x, y, 2); f(C.white); } return;
+    case 'raw_fowl': case 'cooked_fowl': O(19, 20, 12, 8.6); f(col); s(); O(16, 16.5, 6, 3.4, -.3); f(hi); c.beginPath(); c.ellipse(24, 21, 6, 4, .5, 0, 7); f(mul(col, .88)); s(); for (const [x, y] of [[29, 25], [26, 28]]) { L(C.white, 2.4, x - 1.5, y - 1.5, x + 4, y + 2.5); O(x + 4, y + 2.6, 1.9); f(C.white); } return;
     case 'raw_meat': case 'cooked_meat': O(19, 18, 10.5, 8, -.3); f(col); s(); O(21, 17, 5, 3.6, -.3); f(hi); return L(C.white, 3.4, 6, 27, 11, 23);
     case 'wool': for (const [x, y, r] of [[12, 19, 6], [19, 15, 7], [25, 20, 6], [18, 23, 6]]) { O(x, y, r); f(col); s(lo, .8); } return;
     case 'birds_nest': O(18, 21, 13, 7); f(col); s(); O(18, 19, 9, 4); f(lo); for (const x of [14, 18.5, 23]) { O(x, 17.5, 2.6, 3.4); f('#cfe0dc'); } return;

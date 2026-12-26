@@ -1,0 +1,17 @@
+{
+  "name": "keystone-valley-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "description": "Keystone Valley, in the browser. No build step and no dependencies.",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test",
+    "test:quick": "node --test \"tests/!(playthrough*).test.mjs\"",
+    "package": "node tools/package.mjs",
+    "public": "node tools/public.mjs"
+  }
+}

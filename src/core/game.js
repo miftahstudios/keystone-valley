@@ -14,11 +14,11 @@ import { lifeRules } from './life.js';
 import { masteryRules } from './mastery.js';
 import { delveRules, PLACE } from './delve.js';
 import { peopleRules } from './people.js'; import { dayRules } from './day.js'; import { stewardRules } from './steward.js'; import { paceRules } from './pace.js';
-import { huntRules } from './hunt.js'; import { roadRules } from './road.js'; import { unlockRules } from './unlocks.js'; import { pinRules } from './pins.js'; import { arrivalRules } from './arrival.js'; import { runRules, newRun } from './run.js'; import { markerRules, goodMarker } from './marker.js'; import { SAVE_VERSION, migrate } from './save.js';
+import { huntRules } from './hunt.js'; import { falconRules, newFalcon } from './falcon.js'; import { roadRules } from './road.js'; import { unlockRules } from './unlocks.js'; import { pinRules } from './pins.js'; import { arrivalRules } from './arrival.js'; import { runRules, newRun } from './run.js'; import { markerRules, goodMarker } from './marker.js'; import { SAVE_VERSION, migrate } from './save.js';
 
 export const INV = 28, REACH = 2.6;
 export class Game {
-  constructor(D) { this.D = D; this.world = new World(D); this.folk = Object.keys(D.days.people).map(id => this.world.byId[id]); this.folk.forEach((e, i) => e.lag = i * 5 % 7); this.listeners = {}; this.speedup = 1; this.reset(); }
+  constructor(D) { this.D = D; this.world = new World(D); this.folk = Object.keys(D.days.people).map(id => this.world.byId[id]); this.folk.forEach((e, i) => e.lag = i * 5 % 7); this.listeners = {}; this.speedup = 1; this.tempo = 1; this.timed = false; this.reset(); }
   on(t, f) { (this.listeners[t] ||= []).push(f); return this; }
   emit(t, d) { for (const f of this.listeners[t] || []) f(d); for (const f of this.listeners['*'] || []) f(t, d); }
   banner(text) { this.emit('banner', text); } note(text) { this.emit('note', text); }
@@ -30,7 +30,7 @@ export class Game {
       v: SAVE_VERSION, name: 'Traveller', cls: 'craftsman', look: { gender: 'girl' }, day: 1, clock: D.world.start_minute, resolve: 100, tea: 0, bedUntil: 0,
       xp: Object.fromEntries([...D.skills, D.steward.skill].map(k => [k, 0])), inv: Array(INV).fill(null), bank: {}, bankTab: {}, coins: 0, qp: 0, worn: {},
       quests: Object.fromEntries([...D.questOrder, ...D.miniOrder].map(q => [q, { state: 'not_started', stage: 0, n: 0 }])), choices: {}, flags: {}, gates: {}, seen: {}, works: {}, surveys: [],
-      stage: 0, upgrades: [], board: {}, masters: {}, commissions: {}, home: [], kitchen: false, plots: {}, caravan: null, claimed: [], bestWave: 0, ammo: 0, run: newRun(), marker: null, snares: {}, surge: null, roll: {}, presets: {}, daily: {}, marks: [], found: {}, tally: {}, record: {}, tasks: {}, tiers: {}, letters: { now: '', step: 0, done: {} }, ladder: {}, fits: {}, wardrobe: { sets: {}, pieces: {} }, awards: {}, events: {}, annex: {}, guests: {}, posts: {}, pals: {}, pal: '', bond: {}, delve: { open: 0, oil: 0, works: {}, marks: {}, finds: {}, back: {}, lit: {}, silt: { week: -1, done: [] } },
+      stage: 0, upgrades: [], board: {}, masters: {}, commissions: {}, home: [], kitchen: false, plots: {}, caravan: null, claimed: [], bestWave: 0, ammo: 0, run: newRun(), marker: null, snares: {}, falcon: newFalcon(), surge: null, roll: {}, presets: {}, daily: {}, marks: [], found: {}, tally: {}, record: {}, tasks: {}, tiers: {}, letters: { now: '', step: 0, done: {} }, ladder: {}, fits: {}, wardrobe: { sets: {}, pieces: {} }, awards: {}, events: {}, annex: {}, guests: {}, posts: {}, pals: {}, pal: '', bond: {}, delve: { open: 0, oil: 0, works: {}, marks: {}, finds: {}, back: {}, lit: {}, silt: { week: -1, done: [] } },
       bg: '', calling: {}, gifts: {}, favours: {}, known: {}, scenes: {}, hungry: false, alloc: null, road: { met: {}, cleared: {}, passed: {} }, spar: { day: 0, nerve: 0, guard: 0, met: false, taught: false }, jobs: { week: -1, up: [], st: {} }, basket: {}, quiet: {}, walk: null, walks: {}, steward: { open: 0, parts: 0, built: {}, care: {}, tools: [], marks: {} }, pins: [], mode: 'standard', one: false,
       pos: [3, 10], rng: 20261222, played: 0,
     };
@@ -40,7 +40,7 @@ export class Game {
     this.ways = {}; this.wayKey = ''; for (const e of this.folk) Object.assign(e, { in: '', way: null, at: '', to: '', want: '', stuck: '', out: 0, spot: null, slot: null, pray: false, room: undefined, held: 0 }); this.need = new Set(); for (const e of this.world.ents) { [e.x, e.z] = e.home; e.goal = null; e.wait = 1 + (e.x * 7 + e.z * 13 & 7); }
     this.guestId = ''; this.pal = this.eve = this.eves = null; this.walk(); this.placeAll();
   }
-  start({ name, cls, look, bg = '', mode = 'standard', one = false }) { this.reset(); Object.assign(this.s, { name: (name || 'Traveller').slice(0, 18), cls, look, bg, mode, one }); this.fresh = true; this.emit('change'); this.say(this.D.lines['_play_intro#0']); }
+  start({ name, cls, look, bg = '', mode = 'standard', one = false }) { this.reset(); Object.assign(this.s, { name: (name || 'Traveller').slice(0, 18), cls, look, bg, mode, one }); this.fresh = true; this.emit('change'); this.say(this.D.lines['_play_intro#0']); this.talk.still = true; }
   save() { const at = this.cave ? PLACE : this.p; this.s.pos = [Math.round(at.x * 100) / 100, Math.round(at.z * 100) / 100]; const s = JSON.parse(JSON.stringify(this.s)); if (this.fight?.context === 'spar') s.resolve = this.fight.keep; return s; }
   load(save) {
     const s = migrate(save, this.D); this.reset(); this.s = Object.assign(this.s, s); this.s.marker = goodMarker(this.s.marker); const D = this.D; if (!save.basket) for (const j of D.roads.jobs) if (j.basket && this.s.jobs.st[j.id] === 'done') this.s.basket[j.id] = this.s.day + j.basket.days; // paid before baskets came in
@@ -148,7 +148,7 @@ export class Game {
     const s = this.s.inv[i]; if (!s) return; const it = this.D.items[s[0]];
     if (it.food || it.tea) return this.eat(it.id);
     if (it.search) { this.remove(it.id); const [k, n] = it.search[Math.floor(this.rnd() * it.search.length)]; this.give({ [k]: n }); this.banner(`Tucked in the nest: ${n} ${this.lower(k)}.`); return this.emit('change'); }
-    if (it.power) return this.usePower(it.power);
+    if (it.power) return this.usePower(it.power); if (this.D.falcon.feeds.includes(it.id) && this.falconHere() && !this.falconFed()) return this.feedFalcon();
     if (it.slot) return this.equip(it.id);
     if (this.D.home.furniture[it.id]) return this.emit('place', it.id);
     this.emit('examine', it.examine || it.name);
@@ -172,7 +172,7 @@ export class Game {
     if (e.gate) return e.gate === 'town' ? !s.flags.town_open : !s.gates[e.gate];
     if (e.work === 'silt') return !s.works[k];
     if (e.kind === 'cache') return this.atStage(e.quest, 'find'); if (e.base !== undefined) return this.eventHere(e);
-    if (e.kind === 'annex') return !s.annex[k.slice(6)]; if (k === 'maroosh') return s.pal !== 'letters';
+    if (e.kind === 'annex') return !s.annex[k.slice(6)]; if (k === 'maroosh') return s.pal !== 'letters'; if (k === 'home_perch') return this.falconOwned();
     if (e.id === 'captain' && this.fight?.context === 'spar') return false; if (e.stands) return this.waitsHere(e); if (k === 'factor') return this.karimGone();
     if (k === 'karim') return !this.karimGone();
     if (k === 'crew_1' || k === 'crew_2') return !!s.flags.town_open;
@@ -200,6 +200,7 @@ export class Game {
     else if (e.kind === 'counter') { v('trade', 'Trade at'); v('outfits', 'See the work clothes at'); v('ladder', 'See the work orders at'); }
     else if (D.nodes[e.kind]) v('gather', D.nodes[e.kind].verb);
     else if (e.kind === 'plot') v('farm', ['Plant', 'Check', 'Harvest'][this.plot(e.id).state]);
+    else if (e.id === 'home_perch') { v('perch', this.falconText(this.s.falcon.perch ? 'fetch' : 'leave')); v('feedfalcon', this.falconText('feed')); }
     else if (e.kind === 'home_kitchen') v('station', this.s.kitchen ? 'Cook at' : 'Build');
     else if (e.kind === 'oven' || e.kind === 'cookfire') { v('cook', 'Cook at'); if (e.kind === 'cookfire') v('rest', this.campLabel()); }
     else if (e.kind === 'mark_stone') v('mark', 'Read');
@@ -270,7 +271,7 @@ export class Game {
       case 'dress': return open('look', { where: e.dresses || 'home' });
       case 'pet': return this.banner(this.D.petLines[Math.floor(this.wander() * this.D.petLines.length)]);
       case 'gather': return this.startGather(e);
-      case 'farm': return this.farm(e.id);
+      case 'farm': return this.farm(e.id); case 'perch': return this.perchFalcon(); case 'feedfalcon': return this.feedFalcon(true);
       case 'cook': return this.startCook(e);
       case 'station': { if (e.kind === 'home_kitchen' && !this.s.kitchen) return open('kitchen'); const why = this.stationShut(e.kind); return why ? this.banner(why) : open('station', { kind: e.kind }); }
       case 'knock': return this.knock(e, then); case 'enter': return this.goIn(e);
@@ -300,9 +301,13 @@ export class Game {
   }
 
   // ---------------------------------------------------------------- time
+  /** Seconds really spent in the valley. The page counts them itself (`timed`), with played.js; anything else that runs the game has them counted by its ticks. */
+  spent(dt) { this.s.played += dt; }
+  /** Is part of the story being told in pages: the opening, an evening call, the feast? The clock waits for those, and for no other talk. */
+  told() { return !!(this.talk && (this.talk.still || this.eve || this.feast)); }
   tick(dt) {
-    const s = this.s; s.played += dt; this.advance(dt * 60 / this.D.world.real_seconds_per_game_hour);
-    if (s.tea > 0) { s.tea = Math.max(0, s.tea - dt); if (!s.tea) { s.resolve = Math.min(s.resolve, this.cap); this.note('The tea has worn off.'); } }
+    const s = this.s; if (!this.timed) this.spent(dt); if (!this.told()) this.advance(dt * 60 / this.D.world.real_seconds_per_game_hour);
+    if (s.tea > 0) { s.tea = Math.max(0, s.tea - this.beatTime(dt)); if (!s.tea) { s.resolve = Math.min(s.resolve, this.cap); this.note('The tea has worn off.'); } }
     for (const k in this.nodes) { const n = this.nodes[k]; if (!n.clock && n.left > 0 && (n.left -= dt) <= 0) delete this.nodes[k]; }
     for (const k in s.plots) if (s.plots[k].state === 1 && (s.plots[k].left -= dt) <= 0) { s.plots[k] = { state: 2, left: 0 }; }
     for (const k in this.waits) if ((this.waits[k] -= dt) <= 0) delete this.waits[k];
@@ -333,4 +338,4 @@ export class Game {
     }
   }
 }
-for (const m of [questRules, makeRules, tradeRules, fightRules, homeRules, lookRules, kitRules, recordRules, letterRules, masteryRules, lifeRules, delveRules, peopleRules, stewardRules, paceRules, dayRules, huntRules, roadRules, clothesRules, unlockRules, pinRules, arrivalRules, runRules, markerRules]) for (const k of Object.getOwnPropertyNames(m)) Object.defineProperty(Game.prototype, k, Object.getOwnPropertyDescriptor(m, k));
+for (const m of [questRules, makeRules, tradeRules, fightRules, homeRules, lookRules, kitRules, recordRules, letterRules, masteryRules, lifeRules, delveRules, peopleRules, stewardRules, paceRules, dayRules, huntRules, falconRules, roadRules, clothesRules, unlockRules, pinRules, arrivalRules, runRules, markerRules]) for (const k of Object.getOwnPropertyNames(m)) Object.defineProperty(Game.prototype, k, Object.getOwnPropertyDescriptor(m, k));

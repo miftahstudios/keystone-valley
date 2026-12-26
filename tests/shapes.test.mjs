@@ -1,0 +1,15 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { D, newGame } from './load.mjs'; import { Kit } from '../src/world3d/kit.js'; import { PROP } from '../src/world3d/props.js'; import { CAVE } from '../src/world3d/cave.js';
+test('every thing in the world has a shape that can be built, empty and full, without a broken number in it', () => {
+  const g = newGame(); let n = 0; for (const e of g.world.ents) { if (!PROP[e.kind]) continue; for (const v of e.kind.startsWith('show_') ? ['', g.showing(e.kind).all.map(i => D.items[i].color.join()).join(';')] : ['', 'mended']) { const k = new Kit(Math.abs(Math.round(e.x * 7 + e.z * 13)) + 2); PROP[e.kind](k, e, v, e.k || 0); if (!k.P.length) continue; assert.ok(!k.geometry().getAttribute('position').array.some(Number.isNaN), e.id); n++; } } assert.ok(n > 300);
+});
+test('every item has an icon that can be drawn', async () => {
+  const c = new Proxy({}, { get: (t, k) => k in t ? t[k] : k === 'createLinearGradient' || k === 'createRadialGradient' ? () => ({ addColorStop() {} }) : () => {}, set: (t, k, v) => { if (typeof v === 'string' && /NaN|undefined/.test(v)) throw new Error(`${String(k)} ${v}`); t[k] = v; return true; } });
+  globalThis.document ||= { createElement: () => ({ getContext: () => c, toDataURL: () => 'data:,' }) }; const { icon } = await import('../src/ui/icons.js'); for (const id of Object.keys(D.items)) assert.ok(icon(D, id), id);
+});
+test('everything in the old cistern has a shape too, before and after it is mended', () => { for (const e of D.cistern.ents) for (const v of ['', 'done', 'lit']) { const k = new Kit(3); CAVE[e.kind](k, { ...e, x: 1, z: 1 }, v); assert.ok(k.P.length, e.id); assert.ok(!k.geometry().getAttribute('position').array.some(Number.isNaN), e.id); } });
+test('sharing corners changes no triangle, for the picture, for the shadow, or when a shape is cut up by place', async () => {
+  const { weld, parts } = await import('../src/world3d/weld.js'), { Kit } = await import('../src/world3d/kit.js'), T = await import('../vendor/three/three.module.js'); const make = f => { const k = new Kit(4); k.box(0, 0, 0, 2, 1, 1); k.at(9, 0, -7, 1, () => k.lathe(0, 0, 0, [[.4, 0], [.6, .5], [0, 1]], { seg: 9 })); return f(k); };
+  const raw = make(k => k.P.slice()), g = make(k => k.geometry()), n = raw.length / 3, P = g.attributes.position.array, I = g.index.array, at = i => [...P.slice(i * 3, i * 3 + 3)], f = Math.fround; assert.ok(g.attributes.position.count < n); assert.equal(g.drawRange.count, n); assert.equal(I.length, n * 2);
+  for (let i = 0; i < n; i++) for (const o of [0, n]) assert.deepEqual(at(I[o + i]), raw.slice(i * 3, i * 3 + 3).map(f)); const L = parts(g, 6); assert.ok(L.length > 1); assert.equal(L.reduce((s, q) => s + q.drawRange.count, 0), n); for (const q of L) assert.ok(q.boundingBox && q.boundingSphere.radius > 0);
+  const flat = new T.BufferGeometry(); assert.equal(weld(Object.assign(flat, {}).setAttribute('position', new T.Float32BufferAttribute([], 3))), flat);
+});

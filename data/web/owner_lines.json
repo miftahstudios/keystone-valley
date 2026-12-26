@@ -1,12 +1,12 @@
 {
  "_note": "The owner's own words for the lines that were placeholders, exactly as written. Each string is one dialogue box. Written by tools/import-lines.mjs: change the Word document, not this file.",
  "sources": {
-  "_talk_abdullah#0#2": "Source: Abu Shuja translation (Drive), \"The Book of Game and Slaughtered Animals\" — obligatory cuts windpipe + esophagus; best adds the two jugular veins; anything that cuts except teeth/claws; unreachable wild animal slaughtered however one is able."
+  "_talk_abdullah#0#2": "Source: Abu Shuja translation (Drive), \"The Book of Game and Slaughtered Animals\" — obligatory cuts windpipe + esophagus; best adds the two jugular veins; anything that cuts except teeth/claws. Corrected by the owner on 25 December 2026: the wild animal that cannot be reached is taken by sharpness, not by weight — Summary of ^Abdullah al-Harariyy, Sins of the Body (book p. 91): hunting with a heavy object that kills by its weight is a sin."
  },
  "lines": {
   "_talk_abdullah#0#2": [
    "The lawful taking — thakāh — is a cut at the neck, at its upper part or its lower. Two cuts are the obligation: the windpipe, and the gullet beside it. The best of it takes the two jugular veins as well, and lets the blood run.",
-   "Your blade may be anything that cuts — except a tooth, and except a claw. And the wild one, that you cannot reach to slaughter in this way, is slaughtered however you are able. That is the ruling for the hunt."
+   "Your blade may be anything that cuts — except a tooth, and except a claw. And the wild one, that you cannot reach to slaughter in this way, you take with what cuts or pierces — a blade, a point, an arrow. Never with a weight that kills by its weight alone: a stone is no lawful taking. That is the ruling for the hunt."
   ],
   "first_boat_offer": [
    "You've seen how it is at the Port. Fishers enough, and not one boat to call our own — we borrow hulls, or we stand on the shore and watch the water.",
@@ -1210,6 +1210,30 @@
   ],
   "escort_elder_there": [
    "The Rest House, and an old one delivered whole to its door. Take your coin — you carried more than my bag on that road, and we both know it."
+  ],
+  "hunt_snare_item": [
+   "A loop of cord tied to a bent sapling, set where game runs. It tightens and holds what it catches — alive, until you come back for it."
+  ],
+  "hunt_snare_set": [
+   "The snare is set on the fresh run, loop open and cord taut. Come back in about three hours."
+  ],
+  "hunt_snare_empty": [
+   "The snare hangs slack and empty. It was left too long — whatever runs this trail passed long ago, or never came."
+  ],
+  "hunt_took_snare": [
+   "The snare held its catch alive, as it should. You take it in hand and slaughter it the way you were taught."
+  ],
+  "spar_drill_beat": [
+   "Watch the edge of your hold as it fills — see how it lights? Let go inside that light and the hold lands steady: a quarter again the nerve out of a man. Mash at it and you'll never earn it.",
+   "I won't press you in this drill. Only steady holds move me. Show me."
+  ],
+  "spar_drill_heavy": [
+   "Now the heavy hold. Commit to it fully and it takes near twice the nerve out of a man — but it leaves you open: any press that lands on you after it costs you double, until an ordinary hold settles you again. So the rhythm is this: heavy, then ordinary.",
+   "Heavy, then ordinary. And only the heavy ones move me here. Begin."
+  ],
+  "spar_drill_brace": [
+   "Last lesson: the brace. When a man draws back and the red sign shows by his name, his heavy press is one breath away. Brace for it and it costs you half — though your next hold comes a beat later for the bracing.",
+   "In this drill every second press of mine is heavy. Only a heavy press you've braced will move me. Stand ready."
   ]
  }
 }

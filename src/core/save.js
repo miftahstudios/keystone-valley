@@ -1,5 +1,5 @@
 // The save format. Bump SAVE_VERSION when the shape changes and add a step to STEPS; old saves are walked forward.
-export const SAVE_VERSION = 6;
+export const SAVE_VERSION = 7;
 const toBank = (s, id) => { (s.bank ||= {})[id] = (s.bank[id] || 0) + 1; (s.bankTab ||= {})[id] ??= 0; };
 const STEPS = {
   // 1 -> 2: bank tabs came in; everything an older bank held goes to the first tab.
@@ -12,6 +12,8 @@ const STEPS = {
   4: s => { if (s.roll?.hunting_bow) { delete s.roll.hunting_bow; const i = (s.inv ||= []).findIndex(x => !x); if (i >= 0) s.inv[i] = ['hunting_bow', 1]; else toBank(s, 'hunting_bow'); } s.ammo = 0; s.v = 5; return s; },
   // 5 -> 6: the wardrobe at home began to hold clothes, and the circle halls to give them.
   5: s => { s.wardrobe = { sets: {}, pieces: {} }; s.fits = {}; s.v = 6; return s; },
+  // 6 -> 7: the falcon came in: how far its training is, its name, the day it was last fed, and whether it is on its perch at home.
+  6: s => { s.falcon = { stage: 0, name: '', fed: 0, perch: false }; s.v = 7; return s; },
 };
 export function migrate(save, D) {
   if (!save || typeof save !== 'object' || !Number.isInteger(save.v)) throw new Error('This is not a Keystone Valley save.');

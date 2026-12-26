@@ -1,0 +1,12 @@
+// Sheets of people, drawn on the dressing-room stage, for judging the figure maker. In the console on this computer:
+//   const F = await import('/tests/figures.mjs'); F.people(['yusuf', 'bilal'])      F.people([...ids], 6, F.head)      F.gone()
+import { playerLook, npcLook } from '/src/world3d/looks.js';
+const { g, scene, D } = window.kv, st = scene.dressing(); export const mine = o => playerLook(o, D), npc = id => npcLook(g.world.byId[id]);
+/** One person on the plinth, as a canvas. o: { turn, worn, eye: { h: height looked at, d: how much is seen, up } }. */
+export function body(look, w = 240, h = 380, o = {}) { const c = document.createElement('canvas'); c.style.cssText = `position:fixed;left:0;top:0;width:${w}px;height:${h}px;z-index:1`; document.body.append(c); st.cv2 = c; st.worn = null; st.zoom = o.eye; st.gear = o.worn; st.wear(Math.random() + '', look); st.turn = o.turn ?? .45; st.tick(.05, true); const q = document.createElement('canvas'); q.width = c.width; q.height = c.height; q.getContext('2d').drawImage(c, 0, 0); c.remove(); st.cv2 = null; st.zoom = st.gear = null; return q; }
+export const head = look => { const p = st.portrait(Math.random() + '', look), q = document.createElement('canvas'); q.width = q.height = 320; q.getContext('2d').drawImage(p, 0, 0); return q; };
+/** A close look at a head on the stage, larger than the portrait. */
+export const close = (look, turn = .45, w = 400, h = 420) => body(look, w, h, { turn, eye: { h: 1.8, d: .24, up: .03 } });
+export function sheet(list, cols) { gone(); const d = document.createElement('div'); d.id = 'sheet'; d.style.cssText = `position:fixed;inset:0;z-index:99;background:#132328;display:grid;grid-template-columns:repeat(${cols},minmax(0,1fr));gap:6px;padding:6px;align-content:start;overflow:auto`; for (const [t, c] of list) { const f = document.createElement('div'); f.style.cssText = 'position:relative'; c.style.cssText = 'width:100%;display:block'; const l = document.createElement('div'); l.textContent = t; l.style.cssText = 'position:absolute;left:4px;bottom:4px;background:#000b;color:#fff;font:600 13px sans-serif;padding:2px 7px;border-radius:3px'; f.append(c, l); d.append(f); } document.body.append(d); return list.length; }
+export const gone = () => document.getElementById('sheet')?.remove();
+export const people = (ids, cols = 6, f = body) => sheet(ids.map(id => [g.world.byId[id].name, f(npc(id))]), cols);

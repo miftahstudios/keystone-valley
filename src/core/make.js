@@ -19,8 +19,9 @@ export const makeRules = {
     if (this.isTrail(e)) return this.huntAsk(e);
     if (this.worn_out()) return; this.act = { kind: 'gather', id: e.id, verb: 'gather', t: 0, every: .7 }; this.emit('change');
   },
-  gatherTick(e) {
-    const D = this.D, d = D.nodes[e.kind]; if (!this.add(d.item)) { this.banner('Your pack is full.'); return false; }
+  /** `own`: what is taken here instead of the spot's own yield: { item, gives }. */
+  gatherTick(e, own) {
+    const D = this.D, d = own ? { ...D.nodes[e.kind], item: own.item, gives: own.gives } : D.nodes[e.kind]; if (!this.add(d.item)) { this.banner('Your pack is full.'); return false; }
     const n = this.nodes[e.id] ||= { charges: d.charges, left: 0 }; n.charges--; this.spend(this.s.cls === 'ranger' ? 1 : 2); this.emit('got', { item: d.item, n: 1, at: e }); this.learn(d.skill, d.xp); this.perkNode(e, n);
     let roll = D.drops[e.kind] ? this.rnd() : 1; for (const [id, one] of D.drops[e.kind] || []) { if (roll < 1 / one) { if (this.add(id)) { this.emit('got', { item: id, n: 1, at: e }); this.banner(`A rare find: ${this.lower(id)}!`); } break; } roll -= 1 / one; }
     if (n.charges <= 0) { if (e.wild) n.clock = true; /* its wait is in minutes of the game's clock, not in seconds of play */ n.left = e.wild ? D.web.wild_tree.regrow_hours * 60 : d.respawn * ((e.kind === 'old_oak' || e.kind === 'rare_herb') && this.power('forest', 4) ? 2 / 3 : 1); n.charges = d.charges; const f = D.felled[e.kind] || d.gives; if (f) { this.give({ [f]: 1 }); this.emit('got', { item: f, n: 1, at: e }); } }

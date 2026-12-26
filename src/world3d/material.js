@@ -2,7 +2,7 @@
 // how rough and metallic it is, how high it stands above its own base (for the dark of a wall's foot) and whether it glows.
 import * as T from '../../vendor/three/three.module.js'; import { surfaceLayers, foliage, noiseTex } from './textures.js';
 /** Shared by every shader, set once a frame. */
-export const U = { time: { value: 0 }, night: { value: 0 }, sunDir: { value: new T.Vector3(0, 1, 0) }, sunCol: { value: new T.Color() }, player: { value: new T.Vector3(0, 0, -10) }, cut: { value: new T.Vector4(0, 0, 0, 0) }, cutY: { value: 99 }, wallY: { value: 99 }, wind: { value: 1 }, noise: { value: null }, see: { value: 1 }, focus: { value: new T.Vector3() }, stir: { value: 1 }, cloud: { value: new T.Vector3() } };
+export const U = { time: { value: 0 }, night: { value: 0 }, sunDir: { value: new T.Vector3(0, 1, 0) }, sunCol: { value: new T.Color() }, player: { value: new T.Vector3(0, 0, -10) }, spot: { value: new T.Vector4(0, 0, -10, 0) }, cut: { value: new T.Vector4(0, 0, 0, 0) }, cutY: { value: 99 }, wallY: { value: 99 }, wind: { value: 1 }, noise: { value: null }, see: { value: 1 }, focus: { value: new T.Vector3() }, stir: { value: 1 }, cloud: { value: new T.Vector3() } };
 /** The soft shade of a passing cloud, 0 to 1. U.cloud: how far the clouds have drifted, and how dark their shade is. */
 export const CLOUD = 'uniform vec3 uCloud; float cloudShade( sampler2D tx, vec2 w ) { return uCloud.z * smoothstep( .50, .68, texture2D( tx, w * .0062 - uCloud.xy ).r * .8 + texture2D( tx, w * .021 - uCloud.xy * 2. ).g * .2 ); }';
 // A warm grade after the filmic curve: a little more colour, a little lift in the darks.
@@ -12,11 +12,12 @@ T.ShaderChunk.lights_fragment_begin = T.ShaderChunk.lights_fragment_begin.replac
   // nor is the sun's shadow looked up on a side that is turned from the sun and dark already
   .replace('( directLight.visible && receiveShadow ) ? getShadow( directionalShadowMap', '( directLight.visible && receiveShadow && dot( geometryNormal, directLight.direction ) > 0. ) ? getShadow( directionalShadowMap');
 /** Hides whatever stands between the camera and the traveller, and opens the room they are in. */
-export const SEE = { pars: `uniform vec3 uPlayer; uniform vec4 uCut; uniform float uCutY; uniform float uWallY; uniform float uSee; varying vec3 vWP;
+export const SEE = { pars: `uniform vec3 uPlayer; uniform vec4 uSpot; uniform vec4 uCut; uniform float uCutY; uniform float uWallY; uniform float uSee; varying vec3 vWP;
   float ign( vec2 p ) { return fract( 52.9829189 * fract( dot( p, vec2( .06711056, .00583715 ) ) ) ); }
+  void opening( vec3 at, float wide ) { vec3 f = -vViewPosition; float t = dot( f, at ) / dot( at, at ); if ( t < .94 && t > .02 ) { float r = length( f - at * t ) / ( ( .35 + t * .75 ) * wide ); if ( smoothstep( .75, 1.5, r ) < ign( gl_FragCoord.xy ) ) discard; } }
   void seeThrough( float top ) { if ( vWP.y > top && vWP.x > uCut.x && vWP.z > uCut.y && vWP.x < uCut.z && vWP.z < uCut.w ) discard;
-    vec3 f = -vViewPosition; float t = dot( f, uPlayer ) / dot( uPlayer, uPlayer ); if ( uSee > .5 && t < .94 && t > .02 ) { float r = length( f - uPlayer * t ) / ( .35 + t * .75 ); if ( smoothstep( .75, 1.5, r ) < ign( gl_FragCoord.xy ) ) discard; } }`,
-  uni: s => { s.uniforms.uPlayer = U.player; s.uniforms.uCut = U.cut; s.uniforms.uCutY = U.cutY; s.uniforms.uWallY = U.wallY; s.uniforms.uSee = U.see; },
+    if ( uSee > .5 ) { opening( uPlayer, 1. ); if ( uSpot.w > 0. ) opening( uSpot.xyz, uSpot.w ); } }`,
+  uni: s => { s.uniforms.uPlayer = U.player; s.uniforms.uSpot = U.spot; s.uniforms.uCut = U.cut; s.uniforms.uCutY = U.cutY; s.uniforms.uWallY = U.wallY; s.uniforms.uSee = U.see; },
   world: `#include <project_vertex>
     vec4 wq = vec4( transformed, 1. );
     #ifdef USE_INSTANCING

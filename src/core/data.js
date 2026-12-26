@@ -8,10 +8,10 @@ export const FILES = [
   'Design/home', 'Design/items_design', 'Design/masjid_stages', 'Design/masjid_upgrades', 'Design/quest_cards', 'Design/recipes', 'Design/skills',
   'Design/skill_quests', 'Design/stations', 'Design/tools', 'Design/world',
   'web/design', 'web/quest_flow', 'web/regions', 'web/godot_dialogue', 'web/godot_consts', 'web/godot_regions',
-  'web/looks', 'web/methods', 'web/record', 'web/tasks', 'web/letters', 'web/halls', 'web/mastery', 'web/events', 'web/life', 'web/cistern', 'web/people', 'web/steward', 'web/owner_lines', 'web/pace', 'web/acts', 'web/masjid', 'web/chains', 'web/trails', 'web/ladders', 'web/depths', 'web/days', 'web/homes', 'web/hunt', 'web/roads', 'web/clothes', 'web/unlocks', 'web/arrival',
+  'web/looks', 'web/methods', 'web/record', 'web/tasks', 'web/letters', 'web/halls', 'web/mastery', 'web/events', 'web/life', 'web/cistern', 'web/people', 'web/steward', 'web/owner_lines', 'web/pace', 'web/acts', 'web/masjid', 'web/chains', 'web/trails', 'web/ladders', 'web/depths', 'web/days', 'web/homes', 'web/hunt', 'web/roads', 'web/clothes', 'web/unlocks', 'web/arrival', 'web/falcon',
 ];
 /** What came after the approved game: each file may add items, places, work spots, recipes, lines and shop goods, all in one shape. */
-export const PACKS = ['web/methods', 'web/tasks', 'web/letters', 'web/halls', 'web/mastery', 'web/events', 'web/life', 'web/cistern', 'web/people', 'web/steward', 'web/acts', 'web/chains', 'web/trails', 'web/depths', 'web/homes', 'web/hunt', 'web/roads'];
+export const PACKS = ['web/methods', 'web/tasks', 'web/letters', 'web/halls', 'web/mastery', 'web/events', 'web/life', 'web/cistern', 'web/people', 'web/steward', 'web/acts', 'web/chains', 'web/trails', 'web/depths', 'web/homes', 'web/hunt', 'web/roads', 'web/falcon'];
 import { buildClothes } from './clothes.js'; import { virtualTable } from './kit.js'; import { paceTable } from './pace.js'; import { steeper } from './steward.js';
 const isNote = k => k.startsWith('_');
 const clean = o => Object.fromEntries(Object.entries(o).filter(([k]) => !isNote(k)));
@@ -66,7 +66,7 @@ export function buildData(raw) {
   for (const r of list.filter(r => r.at === 'anvil')) list.push({ ...r, id: 'pass_' + r.id, at: 'pass_forge' });
   D.recipes = Object.fromEntries(list.map(r => [r.id, r]));
   D.recipesAt = at => list.filter(r => r.at === at);
-  D.cook = W.cook;
+  D.cook = [...W.cook, ...PK.flatMap(p => p.cook || [])];
 
   // ---- trade
   const C = raw['web/godot_consts'];
@@ -82,6 +82,10 @@ export function buildData(raw) {
   D.lines = { ...raw['web/godot_dialogue'].lines, ...raw['Design/dialogue'].lines, ...F.lines, ...L.lines, ...all('lines') };
   // The owner's words take the place of each placeholder that has them; a line with more than three sentences fills more than one box.
   const own = raw['web/owner_lines'].lines; for (const [ref, list] of Object.entries(D.lines)) if (list.some(l => (l[1] ?? l.text ?? '').includes('[PLACEHOLDER'))) D.lines[ref] = list.flatMap((l, i) => { const t = l[1] ?? l.text ?? '', w = t.includes('[PLACEHOLDER') && own[i ? `${ref}#${i}` : ref]; return w ? w.map((x, n) => [l[0] ?? l.speaker, x + (n === w.length - 1 && t.includes('{stage_text}') ? ' {stage_text}' : '')]) : [l]; });
+  // The falcon's words are all still to come from the owner. Until each one does, plain words stand in for it, so that no mark is ever shown.
+  const FA = raw['web/falcon'], word = k => D.lines['falcon_' + k].map(l => l[1]).join(' '); for (const [ref, t] of Object.entries(FA.stand)) if (D.lines[ref].some(l => l[1].includes('[PLACEHOLDER'))) D.lines[ref] = [['Keystone Valley', t]];
+  for (const ref in FA.lines) D.lines[ref] = D.lines[ref].map(([who, t]) => [who === 'The falconer' ? word('falconer_name') : who, t]); for (const id of Object.keys(FA.items)) Object.assign(items[id], { name: word(id), examine: word(id + '_item') });
+  D.falcon = { ...FA, placed: FA.placed.map(e => e.name ? { ...e, name: word(e.name.slice(1)) } : e) };
   for (const [id, k] of [['hunting_bow', 'hunt_bow_item'], ['arrow', 'hunt_arrow_item'], ['snare', 'hunt_snare_item']]) items[id].examine = D.lines[k].map(l => l[1]).join(' ');
   D.texts = raw['web/godot_dialogue'].texts; D.npcTalk = { ...F.npcs, ...L.npcs, ...all('npcs') }; const AC = D.acts = raw['web/acts']; D.questOrder = AC.acts.flatMap(a => a.quests);
   D.studentBonus = cards.student_bonus;
@@ -95,7 +99,7 @@ export function buildData(raw) {
     for (const st of q.stages) { if (st.needs === 'card') st.needs = c.needs; if (typeof st.gives === 'string') st.gives = c.given[st.gives]; }
     q.skills = AC.skills[id]; if (AC.after[id]) q.after = AC.after[id]; if (AC.banner[id]) q.banner = AC.banner[id]; D.quests[id] = q;
   }
-  const MY = raw['web/mastery']; D.miniOrder = MY.mini_order; const PE = D.people = { ...raw['web/people'], recall: { ...raw['web/people'].recall, ...raw['web/trails'].recall } }; for (const id of D.miniOrder) D.quests[id] = { id, ...MY.minis[id], recall: PE.recall[id] }; D.miniOrder = [...D.miniOrder, ...PE.mini_order]; for (const id of PE.mini_order) { const st = [...PE.quests[id].stages]; st.splice(-1, 0, ...raw['web/chains'].chains[id]); D.quests[id] = { id, ...PE.quests[id], stages: st }; } D.deeds = Object.fromEntries(PE.deeds.map(d => [d.id, d])); D.cloaks = MY.cloaks; D.events = raw['web/events']; D.life = raw['web/life']; const slab = raw['web/cistern'].slab, cut = own.cistern_slab, look = slab.split(' [PLACEHOLDER')[0]; const CI = raw['web/cistern'], DP = raw['web/depths'], both = k => ({ ...CI[k], ...DP[k] }); D.cistern = { ...CI, ...Object.fromEntries(['chambers', 'ways', 'works', 'blocks', 'wades', 'falls', 'marks', 'finds'].map(k => [k, both(k)])), pools: [...CI.pools, ...DP.pools], pillars: [...CI.pillars, ...DP.pillars], ents: [...CI.ents, ...DP.ents], bounds: DP.bounds, bands: DP.bands, deep: { marks: { ...CI.deep.marks, ...DP.deep_marks } }, slabLook: look, slab: cut ? [look, ...cut].join(' ') : slab }; D.moreTallies = raw['web/record'].tallies;
+  const MY = raw['web/mastery']; D.miniOrder = MY.mini_order; const PE = D.people = { ...raw['web/people'], recall: { ...raw['web/people'].recall, ...raw['web/trails'].recall } }; for (const id of D.miniOrder) D.quests[id] = { id, ...MY.minis[id], recall: PE.recall[id] }; D.miniOrder = [...D.miniOrder, ...PE.mini_order]; for (const id of PE.mini_order) { const st = [...PE.quests[id].stages]; st.splice(-1, 0, ...raw['web/chains'].chains[id]); D.quests[id] = { id, ...PE.quests[id], stages: st }; } for (const [id, q] of Object.entries(FA.quests)) { D.quests[id] = { id, ...q, name: word('quest_name'), desc: word('quest_desc'), place: word('place'), stages: q.stages.map(s => ({ ...s, text: word('step_' + s.id) })) }; D.miniOrder.push(id); } D.deeds = Object.fromEntries(PE.deeds.map(d => [d.id, d])); D.cloaks = MY.cloaks; D.events = raw['web/events']; D.life = raw['web/life']; const slab = raw['web/cistern'].slab, cut = own.cistern_slab, look = slab.split(' [PLACEHOLDER')[0]; const CI = raw['web/cistern'], DP = raw['web/depths'], both = k => ({ ...CI[k], ...DP[k] }); D.cistern = { ...CI, ...Object.fromEntries(['chambers', 'ways', 'works', 'blocks', 'wades', 'falls', 'marks', 'finds'].map(k => [k, both(k)])), pools: [...CI.pools, ...DP.pools], pillars: [...CI.pillars, ...DP.pillars], ents: [...CI.ents, ...DP.ents], bounds: DP.bounds, bands: DP.bands, deep: { marks: { ...CI.deep.marks, ...DP.deep_marks } }, slabLook: look, slab: cut ? [look, ...cut].join(' ') : slab }; D.moreTallies = raw['web/record'].tallies;
   D.skills = [...raw.skills, ...raw['Design/combat'].skills];
   D.experts = MY.experts; D.steward = { ...raw['web/steward'], cloak: 'cloak_stewardship' }; D.skillInfo = { ...raw['Design/skills'].skills, [D.steward.skill]: D.steward.info };
   // Which quest opens a skill or a station (quest_cards.json: opens, teaches)
@@ -106,7 +110,7 @@ export function buildData(raw) {
   D.gates = { ...raw.gate_reqs, ...Object.fromEntries(Object.entries(raw['Design/gates']).filter(([k]) => ['port', 'pass', 'oasis', 'forest'].includes(k))) };
   D.gateRoad = C.gate_road; const MA = raw['web/masjid']; D.stages = raw['Design/masjid_stages'].stages.map(s => ({ ...s, ...MA.stages[s.id] })); D.stageRegions = raw['Design/masjid_stages'].regions;
   D.upgrades = raw['Design/masjid_upgrades'].upgrades.map(u => ({ ...u, level: MA.upgrades[u.id] })); D.works = { ...W.works, ...AC.works }; D.web = W; D.felled = W.felled;
-  D.home = { ...raw['Design/home'], furniture: { ...raw['Design/home'].furniture, ...L.furniture, ...all('furniture') } }; D.looks = L; D.late = [L, ...PK].flatMap(p => p.place || []); D.moreExamine = all('examine'); D.moreStations = new Set(PK.flatMap(p => Object.values(clean(p.stations || {})).map(s => s.at)));
+  D.home = { ...raw['Design/home'], furniture: { ...raw['Design/home'].furniture, ...L.furniture, ...all('furniture') } }; D.looks = L; D.late = [L, ...PK].flatMap(p => p.place || []); D.moreExamine = { ...all('examine'), camp_perch: word('perch_item'), home_perch: word('perch_item'), falconer: word('falconer_item') }; D.moreStations = new Set(PK.flatMap(p => Object.values(clean(p.stations || {})).map(s => s.at)));
   const ME = raw['web/methods']; D.marks = clean(ME.marks); D.orders = ME.orders.list; D.unlocks = raw['web/unlocks']; D.bearing = ME.bearing; D.farm = raw['Design/farm']; D.world = raw['Design/world']; D.combat = raw['Design/combat']; D.tuning = raw.tuning;
   D.xp = raw.xp_table; D.xpv = virtualTable(D.xp); D.curves = { [D.steward.skill]: { t: steeper(D.xp), v: steeper(D.xpv) } }; D.classes = raw.classes; D.classOrder = raw.class_order; D.creator = raw['Design/creator'];
   const PC = raw['web/pace']; D.pace = { ...PC, table: paceTable(D.xp, PC) };

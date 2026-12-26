@@ -1,0 +1,11 @@
+// The thumb that turns the view: how far a stroke turns, when a touch is a drag, and which touches belong together. The touches themselves are tried on the real page by tests/touch.mjs, part `swipe`.
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import { Swipe, SLIP, TURN, thumbs } from '../src/ui/swipe.js'; import { WAKE } from '../src/ui/stick.js';
+const deg = a => a * 180 / Math.PI;
+test('a stroke as wide as the screen turns the view between half a round and a whole one, the same on every screen', () => { assert.ok(TURN >= 180 && TURN <= 360); for (const w of [360, 390, 844, 1024]) { const s = new Swipe(); s.begin(3, 0, 100, 0); let a = 0; for (let x = 7; x < w; x += 7) a += s.move(x, 100, w)[0]; a += s.move(w, 100, w)[0]; assert.ok(Math.abs(deg(a) - TURN) < 1e-6, w); } });
+test('up and down is a little slower than across, and nothing happens without a move', () => { const s = new Swipe(); s.begin(1, 50, 50, 0); const [a] = s.move(60, 50, 400), [, b] = s.move(60, 60, 400); assert.ok(b > .6 * a && b < a); assert.deepEqual(s.move(60, 60, 400), [0, 0]); });
+test('a touch is a drag for the view after about ten pixels, well before the stick wakes', () => { assert.ok(SLIP >= 8 && SLIP <= 12); assert.ok(SLIP < WAKE); });
+test('put away while the thumb is still down, it turns nothing more, and is known until it lifts', () => { const s = new Swipe(); s.begin(5, 10, 10, 0); s.drop(); assert.ok(!s.on); assert.equal(s.id, 5); assert.deepEqual(s.move(90, 90, 400), [0, 0]); s.lift(); assert.equal(s.id, null); });
+test('two touches far apart on the two halves are two thumbs; near each other, or on one half, two fingers of one hand', () => {
+  assert.ok(thumbs([130, 300], [700, 300], 844)); assert.ok(thumbs([700, 300], [130, 300], 844)); assert.ok(thumbs([70, 640], [320, 640], 390)); assert.ok(!thumbs([200, 250], [320, 250], 844)); assert.ok(!thumbs([350, 200], [500, 200], 844)); assert.ok(!thumbs([500, 100], [800, 300], 844)); assert.ok(!thumbs([110, 300], [280, 480], 390), 'a wide pinch on a phone held upright');
+});
+test('nothing in it is left to chance or to the clock', () => assert.doesNotMatch(fs.readFileSync(new URL('../src/ui/swipe.js', import.meta.url), 'utf8'), /Math\.random|Date\.now|requestAnimationFrame|setInterval/));

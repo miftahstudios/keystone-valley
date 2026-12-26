@@ -64,6 +64,7 @@ export class World {
     add({ id: 'scarecrow', kind: 'scarecrow', name: 'Scarecrow', x: D.farm.scarecrow[0], z: D.farm.scarecrow[2], zone: 'fields' });
     for (const e of D.late) take({ ...e, late: true });   // whatever came after the approved valley: last, so that nothing already standing moves
     for (const e of R.added) take({ ...e, late: true });   // approved after the layout audit: last of all, so that each thing before them keeps its number and with it its look
+    for (const e of D.falcon.placed) take({ ...e, late: true });   // and the falconer's camp after those, by the same rule
     this.byId.workbench.kind = 'workbench'; Object.assign(this.byId.workbench, { hx: .9, hz: .45, solid: true, name: "Bilal's workbench" });
     for (const id of ['silt_1', 'silt_2', 'silt_3', 'silt_4', 'silt_5']) this.byId[id].work = 'silt';
     for (const id of ['fence', 'garden_fence', 'well_oasis_1', 'well_oasis_2', 'great_well', 'boat_frame']) this.byId[id].work = id;
