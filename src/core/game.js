@@ -186,7 +186,7 @@ export class Game {
   verbs(e) {
     if (e.cave) return this.caveVerbs(e); const D = this.D, out = [], v = (verb, label) => out.push({ verb, label }); let knock = false;
     if (e.kind === 'npc' && e.base !== undefined) v('pilgrim', 'Help'); else if (e.dresses) { v('dress', e.dresses === 'barber' ? 'Have your hair cut by' : 'Be dressed by'); if (e.dresses === 'tailor') v('outfits', 'Buy clothes from'); v('talk', 'Talk to'); }
-    else if (e.kind === 'npc') { if (e.shop && e.id !== 'omar') { v('trade', 'Trade with'); v('talk', 'Talk to'); } else { v('talk', 'Talk to'); if (e.shop) v('trade', 'Trade with'); } }
+    else if (e.kind === 'npc') { if (e.shop && e.id !== 'omar' && !this.awaits(e.id)) { v('trade', 'Trade with'); v('talk', 'Talk to'); } else { v('talk', 'Talk to'); if (e.shop) v('trade', 'Trade with'); } }
     if (e.kind === 'npc' && this.masterIn(e.id) && !this.s.commissions[this.D.board.commissions[this.commissionOf(e.id)].id]) v('commission', 'See the commission of');
     if (e.kind === 'npc' && D.people.regard.people[e.id]) v('friend', 'Give something to'); if (e.id === 'ledger_keeper' || e.kind === 'keeper_desk') v('alloc', e.kind === 'npc' ? 'Reconsider your trade with' : 'Open'); if (e.kind === 'cache') v('recover', 'Recover'); if (e.kind === 'fallen_palm') v('clear', 'Clear'); if (e.kind === 'repair_site') v('repair', this.repairDone() ? 'Look at' : 'Mend');
     if (this.world.homeAt[e.id]) { const some = this.inside(e.id).length; if (some && this.roomShut(this.world.homeAt[e.id].room)) v('knock', 'Knock at'); else knock = !!some; v('enter', 'Go into'); }

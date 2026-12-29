@@ -87,3 +87,15 @@ Each skill's page lists what its levels bring, and never leaves ten levels empty
 ## What only the owner's playtest can settle
 
 **Not verified:** whether the first two acts now feel too quick for a new player, and whether anyone reaches a region gate and feels stopped there, now that the quests before it no longer build up those levels.
+
+## 28 December 2026: Short Weights could not be started with a tap
+
+A player had sold 60 goods to Fadi and the quest did not move.
+
+**Why.** A tap or a click does the first thing that can be done with somebody. For Fadi and Huda, who keep shops, that was always to trade, even with a quest mark over their heads. "Talk to" stood only in the menu of a right-click or a long press. Short Weights is Fadi's own quest, so a player who only tapped him never took it on, and 60 sales counted for nothing. Its last step, telling Fadi, had the same fault. So did a step of The Guild's Notice, Huda's quest The Wells Again, two miniquests and three letters.
+
+**Now.** While there is a word waiting with a shopkeeper (a quest mark, a letter for them, or a welcome to a guest), a tap talks to them. At any other time it opens the shop, as before. The menu still offers both, and the stall beside each of them still trades.
+
+**Not changed.** Goods sold before the quest is taken on do not count towards its 60, as in every other quest that counts.
+
+Four new tests in `tests/shopkeepers.test.mjs` play this by taps alone. All four fail without the fix. The earlier tests and the timing bot had asked for "Talk to" by name, which is why none of them saw it.
